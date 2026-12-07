@@ -1,0 +1,7 @@
+corpus: 57315559 characters from /srv/qwen4/strata-v0.2.9
+  30k pos 0.0  FOUND  read   30576 tok @ 1745.7 tok/s, wrote  11 tok @ 146.9 tok/s,   17.7 s, GPU C [43, 54, 69] -> [43, 60, 74]  'GFG-2340-BRAMBLE'
+ 120k pos 0.0  FOUND  read  125272 tok @ 1605.2 tok/s, wrote  11 tok @ 125.6 tok/s,   78.3 s, GPU C [43, 54, 69] -> [43, 64, 78]  'NMM-1373-MARLIN'
+ 250k pos 0.0  FOUND  read  239251 tok @ 1365.6 tok/s, wrote  11 tok @  87.4 tok/s,  175.7 s, GPU C [43, 55, 69] -> [43, 66, 79]  'DZX-5224-BRAMBLE'
+ 250k pos 0.5  FOUND  read  239251 tok @ 1350.2 tok/s, wrote  11 tok @ 101.9 tok/s,  177.6 s, GPU C [43, 56, 69] -> [43, 66, 78]  'GWW-3713-MARLIN'
+ 500k pos 0.0  FOUND  read  459240 tok @ 1132.0 tok/s, wrote  12 tok @  99.7 tok/s,  406.6 s, GPU C [44, 57, 69] -> [44, 67, 78]  'JQR-2066-QUARTZ'
+ 700k pos 0.0  FOUND  read  646171 tok @  998.0 tok/s, wrote  11 tok @  69.8 tok/s,  648.6 s, GPU C [44, 55, 68] -> [43, 65, 79]  'JKQ-9733-BRAMBLE'

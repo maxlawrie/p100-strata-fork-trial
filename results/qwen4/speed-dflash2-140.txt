@@ -1,0 +1,22 @@
+start 11:56:44, GPU C: 40 57 64 
+p4k        prompt  3868 tok @ 1374.7 tok/s | gen    6 tok @ 131.3 tok/s | drafts 4/7 | '**180**'
+p16k       prompt 15683 tok @ 1775.5 tok/s | gen    6 tok @ 138.2 tok/s | drafts 4/7 | '**720**'
+p32k       prompt 31896 tok @ 1756.2 tok/s | gen    5 tok @ 118.2 tok/s | drafts 3/7 | '1440'
+gen        prompt    37 tok @  113.3 tok/s | gen  300 tok @ 119.9 tok/s | drafts 106/216 | '# The Last Light\n\nMaren climbed the one '
+gen        prompt     5 tok @  171.2 tok/s | gen  300 tok @ 123.9 tok/s | drafts 112/212 | '# The Last Light\n\nMaren had not spoken a'
+gen        prompt     5 tok @  171.2 tok/s | gen  300 tok @ 123.5 tok/s | drafts 112/214 | '# The Light at Endstone Point\n\nMaren had'
+tool       prompt   174 tok @  567.0 tok/s | gen   35 tok @ 151.8 tok/s | drafts 23/36 | [('get_weather', '{"city":"Brisbane"}')]
+dflash2-140 code parse_duration   PASS   225 tok @ 196.0 tok/s    1.7 s  think     0 ch  
+dflash2-140 code merge_intervals  PASS   156 tok @ 198.1 tok/s    1.2 s  think     0 ch  
+dflash2-140 code lru_cache        PASS   620 tok @ 199.3 tok/s    3.6 s  think     0 ch  
+dflash2-140 code roman            PASS   557 tok @ 204.0 tok/s    3.1 s  think     0 ch  
+dflash2-140 code toposort         PASS   531 tok @ 181.1 tok/s    3.4 s  think     0 ch  
+dflash2-140 code fix_bisect       PASS    90 tok @ 210.0 tok/s    0.8 s  think     0 ch  
+dflash2-140 code calc             PASS   942 tok @ 195.5 tok/s    5.2 s  think     0 ch  
+dflash2-140 code wrap             PASS   323 tok @ 197.4 tok/s    2.1 s  think     0 ch  
+dflash2-140 code total 8/8 passed, 3444 tokens, 21 s
+end 11:57:46
+GPU0 max 41C, max 28W, thermal slowdown 0/32
+GPU1 max 63C, max 157W, thermal slowdown 0/32
+GPU2 max 72C, max 162W, thermal slowdown 0/32
+DONE

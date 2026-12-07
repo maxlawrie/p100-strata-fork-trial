@@ -45,3 +45,25 @@ memory, [fnx-quick.sh](fnx-quick.sh) adds the speed set.
 
 What the patches change: two `static_assert(NCARD == 2)` become run-time checks (`prefill.cu`), the FF split works in
 units of 64 instead of 32 (`card_split.hpp`), and `FF_CARD_MAX` follows it (`model.hpp`). Nothing in the kernels.
+
+## Qwen4-35B-A3B (7 Dec 2026)
+
+The repository is now [Megla123/Scream-P100](https://github.com/Megla123/Scream-P100). Its Qwen4 engine is a build of
+its own (`MODEL=q35`), for two cards; at `20e8f0b`, with [Dockerfile.q35](Dockerfile.q35) (build context: a clone),
+image `local/scream-p100:q35-20e8f0b`. The compile took about 11 minutes with 6 jobs.
+Results: [results/qwen4/README.md](../results/qwen4/README.md).
+
+```
+sudo mkdir -p /srv/qwen4/models /srv/qwen4/logs && sudo chown -R $USER: /srv/qwen4
+docker build -f Dockerfile.q35 -t local/scream-p100:q35-20e8f0b .
+# once: Strata v0.2.9's server, the model (36 GB, SHA-256 checked), the tokenizer, the 768k run config
+docker run --rm --gpus '"device=1,2"' -u $(id -u):$(id -g) -e HOME=/data -v /srv/qwen4:/data \
+  local/scream-p100:q35-20e8f0b -c "export LD_LIBRARY_PATH=/usr/local/cuda/lib64; bash setup.sh /data --models /data/models --model qwen4_35b --no-pictures"
+# run it for a benchmark (stops the serving containers first); back to serving: docker rm -f qwen4-trial && docker start qwen4
+./qwen4-load.sh
+```
+
+[qwen4-load.sh](qwen4-load.sh) starts it on GPUs 1 and 2 under a 58 GB cap, on 127.0.0.1:8080 with no API key, and
+watches memory. The run config `setup.sh` wrote is [profiles/qwen4-768k.json](profiles/qwen4-768k.json);
+[profiles/qwen4-768k-dflash2.json](profiles/qwen4-768k-dflash2.json) adds the DFlash 2 drafter, and
+[qwen4-chain.sh](qwen4-chain.sh) ran the drafter, sustained and 175 W arms.

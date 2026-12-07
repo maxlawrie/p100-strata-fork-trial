@@ -1,0 +1,10 @@
+start 12:23:33, GPU C: 42 63 74 
+p4k        prompt  3868 tok @ 1447.2 tok/s | gen    6 tok @ 122.4 tok/s | drafts 3/3 | '**180**'
+p16k       prompt 15683 tok @ 1887.4 tok/s | gen    6 tok @ 115.4 tok/s | drafts 2/4 | '**720**'
+ABORT: a GPU reached 80C at 12:24:02
+p32k       prompt 31896 tok @ 1803.2 tok/s | gen    7 tok @ 128.9 tok/s | drafts 3/4 | '**1440**'
+end 12:24:02
+GPU0 max 42C, max 28W, thermal slowdown 0/15
+GPU1 max 68C, max 182W, thermal slowdown 0/15
+GPU2 max 79C, max 177W, thermal slowdown 2/15
+DONE

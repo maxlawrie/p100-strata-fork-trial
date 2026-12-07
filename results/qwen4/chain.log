@@ -1,0 +1,16 @@
+11:54:29 dflash2-140: load (profile-dflash2.json, 140 W), GPU C 41 41 47 
+11:55:23 dflash2-140: megla
+11:56:44 dflash2-140: bench
+11:57:46 dflash2-140: code1
+12:00:18 dflash2-140: done
+12:01:58 base-140: load (profile.json, 140 W), GPU C 41 47 60 
+12:02:52 base-140: megla
+12:04:13 base-140: bench
+12:05:19 base-140: sustain
+12:19:00 base-140: done
+12:21:20 base-175: load (profile.json, 175 W), GPU C 42 49 60 
+12:22:14 base-175: megla
+12:23:33 base-175: bench
+12:24:02 base-175: sustain
+12:37:54 base-175: done
+12:38:03 CHAIN-DONE, limit 140.00 W 140.00 W 140.00 W 

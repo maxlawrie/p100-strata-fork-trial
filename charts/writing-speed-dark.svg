@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 334" width="720" height="334" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif'>
+<title id="t">Writing speed, tokens per second</title>
+<desc id="d">Short prose answers, one request at a time. Each row is what the rig served from that date. llama.cpp, 3 cards (10 Oct · Qwen3.8-27B): 9.2–9.6; Strata 0.1, 3 cards (11 Oct · Flash-Next 125B IQ2_XS): 38–42; Strata 0.1–0.2.1, 3 cards (12 Oct · Flash-Next 125B IQ3_S): 32–36; Strata, qr0n's P100 fork, 3 cards (10 Nov · Flash-Next 125B IQ3_S): 41–45; Scream-P100, 2 cards (7 Dec · Qwen4-35B-A3B): 122–130</desc>
+<text fill="#e7e5de" x="0" y="20" font-size="16" font-weight="650">Writing speed, tokens per second</text>
+<text fill="#9d9b93" x="0" y="40" font-size="12.5">Short prose answers, one request at a time. Each row is what the rig served from that date.</text>
+<line stroke="#4a4842" x1="268.0" x2="268.0" y1="64" y2="300" stroke-width="1"/>
+<text fill="#9d9b93" x="268.0" y="318" font-size="11.5" text-anchor="middle">0</text>
+<line stroke="#2f2e2a" x1="342.8" x2="342.8" y1="64" y2="300" stroke-width="1"/>
+<text fill="#9d9b93" x="342.8" y="318" font-size="11.5" text-anchor="middle">25</text>
+<line stroke="#2f2e2a" x1="417.6" x2="417.6" y1="64" y2="300" stroke-width="1"/>
+<text fill="#9d9b93" x="417.6" y="318" font-size="11.5" text-anchor="middle">50</text>
+<line stroke="#2f2e2a" x1="492.4" x2="492.4" y1="64" y2="300" stroke-width="1"/>
+<text fill="#9d9b93" x="492.4" y="318" font-size="11.5" text-anchor="middle">75</text>
+<line stroke="#2f2e2a" x1="567.2" x2="567.2" y1="64" y2="300" stroke-width="1"/>
+<text fill="#9d9b93" x="567.2" y="318" font-size="11.5" text-anchor="middle">100</text>
+<line stroke="#2f2e2a" x1="642.0" x2="642.0" y1="64" y2="300" stroke-width="1"/>
+<text fill="#9d9b93" x="642.0" y="318" font-size="11.5" text-anchor="middle">125</text>
+<text fill="#e7e5de" x="256" y="91.0" font-size="13" font-weight="500" text-anchor="end">llama.cpp, 3 cards</text>
+<text fill="#9d9b93" x="256" y="106.0" font-size="11.5" text-anchor="end">10 Oct · Qwen3.8-27B</text>
+<path fill="#1757ac" d="M268.0 83.0H292.1Q296.1 83.0 296.1 87.0V99.0Q296.1 103.0 292.1 103.0H268.0Z"><title>llama.cpp, 3 cards, 10 Oct · Qwen3.8-27B: 9.2–9.6</title></path>
+<text fill="#e7e5de" x="304.1" y="97.5" font-size="13" font-weight="500">9.2–9.6</text>
+<text fill="#e7e5de" x="256" y="137.0" font-size="13" font-weight="500" text-anchor="end">Strata 0.1, 3 cards</text>
+<text fill="#9d9b93" x="256" y="152.0" font-size="11.5" text-anchor="end">11 Oct · Flash-Next 125B IQ2_XS</text>
+<path fill="#1757ac" d="M268.0 129.0H383.7Q387.7 129.0 387.7 133.0V145.0Q387.7 149.0 383.7 149.0H268.0Z"><title>Strata 0.1, 3 cards, 11 Oct · Flash-Next 125B IQ2_XS: 38–42</title></path>
+<text fill="#e7e5de" x="395.7" y="143.5" font-size="13" font-weight="500">38–42</text>
+<text fill="#e7e5de" x="256" y="183.0" font-size="13" font-weight="500" text-anchor="end">Strata 0.1–0.2.1, 3 cards</text>
+<text fill="#9d9b93" x="256" y="198.0" font-size="11.5" text-anchor="end">12 Oct · Flash-Next 125B IQ3_S</text>
+<path fill="#1757ac" d="M268.0 175.0H365.7Q369.7 175.0 369.7 179.0V191.0Q369.7 195.0 365.7 195.0H268.0Z"><title>Strata 0.1–0.2.1, 3 cards, 12 Oct · Flash-Next 125B IQ3_S: 32–36</title></path>
+<text fill="#e7e5de" x="377.7" y="189.5" font-size="13" font-weight="500">32–36</text>
+<text fill="#e7e5de" x="256" y="229.0" font-size="13" font-weight="500" text-anchor="end">Strata, qr0n's P100 fork, 3 cards</text>
+<text fill="#9d9b93" x="256" y="244.0" font-size="11.5" text-anchor="end">10 Nov · Flash-Next 125B IQ3_S</text>
+<path fill="#1757ac" d="M268.0 221.0H392.7Q396.7 221.0 396.7 225.0V237.0Q396.7 241.0 392.7 241.0H268.0Z"><title>Strata, qr0n's P100 fork, 3 cards, 10 Nov · Flash-Next 125B IQ3_S: 41–45</title></path>
+<text fill="#e7e5de" x="404.7" y="235.5" font-size="13" font-weight="500">41–45</text>
+<text fill="#e7e5de" x="256" y="275.0" font-size="13" font-weight="650" text-anchor="end">Scream-P100, 2 cards</text>
+<text fill="#9d9b93" x="256" y="290.0" font-size="11.5" text-anchor="end">7 Dec · Qwen4-35B-A3B</text>
+<path fill="#338ced" d="M268.0 267.0H641.0Q645.0 267.0 645.0 271.0V283.0Q645.0 287.0 641.0 287.0H268.0Z"><title>Scream-P100, 2 cards, 7 Dec · Qwen4-35B-A3B: 122–130</title></path>
+<text fill="#e7e5de" x="653.0" y="281.5" font-size="13" font-weight="650">122–130</text>
+</svg>

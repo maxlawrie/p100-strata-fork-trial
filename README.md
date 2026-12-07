@@ -17,6 +17,47 @@ A third round on 14–16 Nov (other quantizations, one-card and two-card engines
 port of this engine built for three cards) is under [More experiments, 14–16 Nov](#more-experiments-1416-nov). The
 rig still serves the same config, but three other setups now write prose and read prompts faster than it does.
 
+**7 Dec: the rig now serves a different model on a different engine.** Qwen4-35B-A3B on
+[Megla123/Scream-P100](https://github.com/Megla123/Scream-P100)'s two-card engine writes about three times as fast as
+the config above (stories 122–130 tok/s against 41–46), reads a 16K prompt at 1,791 tok/s against 375, and scored
+48 of 63 against 44 on the coding rounds, on two of the three cards with a 768K context. Results, a planted-code
+test up to 646K tokens, the DFlash 2 drafter and the sustained and 175 W runs:
+[results/qwen4/README.md](results/qwen4/README.md). Write-up:
+[Three times faster on one card fewer](https://lawrie.co.nz/posts/p100-qwen4.html).
+
+## Since the rig was built
+
+What the rig served at each step, from the first model in October to today. The cards, board and CPU are the same
+throughout; every change is an engine, a model, or both. Drawn by [`charts/make_charts.py`](charts/make_charts.py)
+from the numbers in this repo and in [the first post](https://lawrie.co.nz/posts/p100-rig.html); where a source
+gives a range the bar goes to its midpoint.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/writing-speed-dark.svg">
+  <img src="charts/writing-speed-light.svg" alt="Writing speed in tokens per second: llama.cpp with Qwen3.8-27B 9.2 to 9.6, Strata 0.1 with Flash-Next IQ2_XS 38 to 42, Strata with Flash-Next IQ3_S 32 to 36, qr0n fork 41 to 45, Scream-P100 with Qwen4-35B-A3B on two cards 122 to 130" width="720" height="334">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/reading-speed-dark.svg">
+  <img src="charts/reading-speed-light.svg" alt="Prompt reading speed in tokens per second for a 15K to 16K prompt: llama.cpp about 250, Strata 0.1 377, Strata IQ3_S 366, qr0n fork 366, Scream-P100 with Qwen4-35B-A3B 1,791" width="720" height="334">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/coding-set-time-dark.svg">
+  <img src="charts/coding-set-time-light.svg" alt="Seconds to answer eight coding tasks: Strata 0.2.1 76, qr0n fork 63, Scream-P100 with Qwen4-35B-A3B 24, the same with the DFlash 2 drafter 21" width="720" height="288">
+</picture>
+
+| Served from | Engine | Model | Cards | Writing, tok/s | Reading 15–16K, tok/s |
+|---|---|---|---|---|---|
+| 10 Oct | llama.cpp (sm_60 build) | Qwen3.8-27B | 3 | 9.2–9.6 | about 250 |
+| 11 Oct | Strata 0.1 | Flash-Next 125B IQ2_XS | 3 | 38–42 | 377 |
+| 12 Oct | Strata 0.1 to 0.2.1 | Flash-Next 125B IQ3_S, 256K | 3 | 32–36 | 366 |
+| 10 Nov | Strata 0.2.2, qr0n's fork | Flash-Next 125B IQ3_S, 256K | 3 | 41–45 | 366 |
+| 7 Dec | Scream-P100 `strata-split-2` | Qwen4-35B-A3B UD-Q4_K_XL, 768K | 2 | 122–130 | 1,791 |
+
+The first two rows are the decode speeds reported in the first post; the others are the three 300-token stories of
+[`bench/bench.sh`](bench/bench.sh). The eight-task timing was first recorded on 10 Nov.
+
 ## Hardware
 
 - 3× Tesla P100-PCIE-16GB, 140 W power limit each, passive cards in fan shrouds. Two on PCIe 3.0 x8 (CPU lanes),
@@ -374,7 +415,7 @@ CODING_SET=hard ONLY_CODE=1 ./bench/bench.sh fork http://127.0.0.1:8080 "$STRATA
 
 - [qr0n](https://github.com/qr0n/p100-strata) for the patches, and for measuring each one.
 - [Niko1221 and contributors](https://github.com/Niko1221/Strata) for Strata.
-- [Megla123](https://github.com/Megla123/qwen3.8-flash-next-2x-p100) for the two-card port.
+- [Megla123](https://github.com/Megla123/Scream-P100) for the two-card port and the Qwen4 engine.
 - [Junk GPU Lab](https://www.youtube.com/@junkgpulab), whose
   [video](https://www.youtube.com/watch?v=zT09gR54e9w) on Strata and these patches is where I found them.
 

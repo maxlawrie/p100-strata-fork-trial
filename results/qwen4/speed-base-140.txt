@@ -1,0 +1,22 @@
+start 12:04:13, GPU C: 41 59 71 
+p4k        prompt  3868 tok @ 1372.7 tok/s | gen    6 tok @ 124.7 tok/s | drafts 3/3 | '**180**'
+p16k       prompt 15683 tok @ 1771.6 tok/s | gen    6 tok @ 109.5 tok/s | drafts 2/4 | '**720**'
+p32k       prompt 31896 tok @ 1747.1 tok/s | gen    7 tok @ 126.6 tok/s | drafts 3/4 | '**1440**'
+gen        prompt    37 tok @  117.5 tok/s | gen  300 tok @ 122.8 tok/s | drafts 109/220 | '# The Keeper of Alderpoint\n\nMaren had no'
+gen        prompt     5 tok @  171.8 tok/s | gen  300 tok @ 125.0 tok/s | drafts 111/211 | '# The Last Light\n\nMaren climbed the one '
+gen        prompt     5 tok @  170.1 tok/s | gen  300 tok @ 123.2 tok/s | drafts 107/209 | '# The Last Light\n\nMaren climbed the one '
+tool       prompt   174 tok @  559.5 tok/s | gen   37 tok @ 148.4 tok/s | drafts 19/28 | [('get_weather', '{"city":"Brisbane"}')]
+base-140 code parse_duration   PASS   225 tok @ 158.0 tok/s    1.9 s  think     0 ch  
+base-140 code merge_intervals  PASS   156 tok @ 158.7 tok/s    1.4 s  think     0 ch  
+base-140 code lru_cache        PASS   620 tok @ 160.6 tok/s    4.3 s  think     0 ch  
+base-140 code roman            PASS   557 tok @ 168.7 tok/s    3.7 s  think     0 ch  
+base-140 code toposort         PASS   531 tok @ 158.1 tok/s    3.8 s  think     0 ch  
+base-140 code fix_bisect       PASS    90 tok @ 196.9 tok/s    0.8 s  think     0 ch  
+base-140 code calc             PASS   942 tok @ 163.9 tok/s    6.2 s  think     0 ch  
+base-140 code wrap             PASS   323 tok @ 172.8 tok/s    2.3 s  think     0 ch  
+base-140 code total 8/8 passed, 3444 tokens, 24 s
+end 12:05:19
+GPU0 max 41C, max 28W, thermal slowdown 0/33
+GPU1 max 65C, max 145W, thermal slowdown 0/33
+GPU2 max 78C, max 144W, thermal slowdown 0/33
+DONE
