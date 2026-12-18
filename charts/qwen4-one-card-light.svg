@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 242" width="720" height="242" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif'>
+<title id="t">Qwen4-35B-A3B writing speed, one card against two</title>
+<desc id="d">Three 300-token stories of bench/bench.sh, tokens per second. One run each. One Tesla P100 16 GB (11 Dec · Strata 0.2.29, UD-IQ4_XS): 57–60; One RTX 5050 8 GB (11 Dec · Strata 0.2.29, UD-IQ4_XS): 55–64; Two P100s, Scream-P100 (7 Dec · UD-Q4_K_XL): 122–130</desc>
+<text fill="#1d1d1b" x="0" y="20" font-size="16" font-weight="650">Qwen4-35B-A3B writing speed, one card against two</text>
+<text fill="#6b6a64" x="0" y="40" font-size="12.5">Three 300-token stories of bench/bench.sh, tokens per second. One run each.</text>
+<line stroke="#c9c5b9" x1="268.0" x2="268.0" y1="64" y2="208" stroke-width="1"/>
+<text fill="#6b6a64" x="268.0" y="226" font-size="11.5" text-anchor="middle">0</text>
+<line stroke="#e1ded5" x1="342.8" x2="342.8" y1="64" y2="208" stroke-width="1"/>
+<text fill="#6b6a64" x="342.8" y="226" font-size="11.5" text-anchor="middle">25</text>
+<line stroke="#e1ded5" x1="417.6" x2="417.6" y1="64" y2="208" stroke-width="1"/>
+<text fill="#6b6a64" x="417.6" y="226" font-size="11.5" text-anchor="middle">50</text>
+<line stroke="#e1ded5" x1="492.4" x2="492.4" y1="64" y2="208" stroke-width="1"/>
+<text fill="#6b6a64" x="492.4" y="226" font-size="11.5" text-anchor="middle">75</text>
+<line stroke="#e1ded5" x1="567.2" x2="567.2" y1="64" y2="208" stroke-width="1"/>
+<text fill="#6b6a64" x="567.2" y="226" font-size="11.5" text-anchor="middle">100</text>
+<line stroke="#e1ded5" x1="642.0" x2="642.0" y1="64" y2="208" stroke-width="1"/>
+<text fill="#6b6a64" x="642.0" y="226" font-size="11.5" text-anchor="middle">125</text>
+<text fill="#1d1d1b" x="256" y="91.0" font-size="13" font-weight="500" text-anchor="end">One Tesla P100 16 GB</text>
+<text fill="#6b6a64" x="256" y="106.0" font-size="11.5" text-anchor="end">11 Dec · Strata 0.2.29, UD-IQ4_XS</text>
+<path fill="#6aabf1" d="M268.0 83.0H439.0Q443.0 83.0 443.0 87.0V99.0Q443.0 103.0 439.0 103.0H268.0Z"><title>One Tesla P100 16 GB, 11 Dec · Strata 0.2.29, UD-IQ4_XS: 57–60</title></path>
+<text fill="#1d1d1b" x="451.0" y="97.5" font-size="13" font-weight="500">57–60</text>
+<text fill="#1d1d1b" x="256" y="137.0" font-size="13" font-weight="500" text-anchor="end">One RTX 5050 8 GB</text>
+<text fill="#6b6a64" x="256" y="152.0" font-size="11.5" text-anchor="end">11 Dec · Strata 0.2.29, UD-IQ4_XS</text>
+<path fill="#6aabf1" d="M268.0 129.0H442.0Q446.0 129.0 446.0 133.0V145.0Q446.0 149.0 442.0 149.0H268.0Z"><title>One RTX 5050 8 GB, 11 Dec · Strata 0.2.29, UD-IQ4_XS: 55–64</title></path>
+<text fill="#1d1d1b" x="454.0" y="143.5" font-size="13" font-weight="500">55–64</text>
+<text fill="#1d1d1b" x="256" y="183.0" font-size="13" font-weight="650" text-anchor="end">Two P100s, Scream-P100</text>
+<text fill="#6b6a64" x="256" y="198.0" font-size="11.5" text-anchor="end">7 Dec · UD-Q4_K_XL</text>
+<path fill="#257de0" d="M268.0 175.0H641.0Q645.0 175.0 645.0 179.0V191.0Q645.0 195.0 641.0 195.0H268.0Z"><title>Two P100s, Scream-P100, 7 Dec · UD-Q4_K_XL: 122–130</title></path>
+<text fill="#1d1d1b" x="653.0" y="189.5" font-size="13" font-weight="650">122–130</text>
+</svg>

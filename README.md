@@ -25,6 +25,12 @@ test up to 646K tokens, the DFlash 2 drafter and the sustained and 175 W runs:
 [results/qwen4/README.md](results/qwen4/README.md). Write-up:
 [Three times faster on one card fewer](https://lawrie.co.nz/posts/p100-qwen4.html).
 
+**8–11 Dec: nothing since has beaten that setup.** A smaller file of the same model, a newer commit of the engine,
+Qwen's MTP update and the author's second engine (q4e) were each measured against it, and so were one P100 and one
+RTX 5050 8 GB on upstream Strata. q4e runs three conversations at once, and in an hour's soak it also produced one
+garbage reply and three refusals. Tables: [After the switch, 8–11 Dec](#after-the-switch-811-dec). Write-up:
+[One card, 8 GB, and three chats at once](https://lawrie.co.nz/posts/p100-qwen4-week.html).
+
 ## Since the rig was built
 
 What the rig served at each step, from the first model in October to today. The cards, board and CPU are the same
@@ -57,6 +63,38 @@ gives a range the bar goes to its midpoint.
 
 The first two rows are the decode speeds reported in the first post; the others are the three 300-token stories of
 [`bench/bench.sh`](bench/bench.sh). The eight-task timing was first recorded on 10 Nov.
+
+## After the switch, 8–11 Dec
+
+Each part has its own notes with the full tables and the raw output beside them. One run of everything.
+
+| Part | Result | Notes |
+|---|---|---|
+| ISTA-DASLab's GSQ-RCO IQ3_XXS file (8 Dec) | Writes 13–17% slower, reads the same, 15 of 21 coding tasks against 16; with thinking at `xhigh`, 11 against 15. Not adopted | [results/qwen4-ista/](results/qwen4-ista/README.md) |
+| Scream-P100 at `e8cd05e`, and Qwen's MTP update (8 Dec) | Within 1–2% of the serving build, the same answers | [results/qwen4-head/](results/qwen4-head/README.md) |
+| q4e, one conversation (8 Dec) | Fresh writing +6%, edits +12%, reading 5–7% slower, 12 of 21 coding tasks against 16 | [results/qwen4-head/](results/qwen4-head/README.md) |
+| One P100, upstream Strata 0.2.29, UD-IQ4_XS (11 Dec) | Stories 57–60 tok/s, code 85–97, reading about 700: half the two-card service | [results/qwen4/](results/qwen4/README.md#one-card-with-upstream-strata-11-dec-2026) |
+| One RTX 5050 8 GB, the same install (11 Dec) | Stories 55–64 tok/s, code 78–95, reading 1,162–1,293, with 952 of 10,240 experts on the card | [results/qwen4/](results/qwen4/README.md#one-rtx-5050-8-gb-with-upstream-strata-11-dec-2026) |
+| q4e, 1 to 4 conversations at once (11 Dec) | 126 tok/s in all for one, 179 for two, 192 for three; prompts are read one at a time | [results/qwen4/](results/qwen4/README.md#q4e-several-conversations-at-once-11-dec-2026) |
+| q4e soak, three conversations for an hour (11 Dec) | 812 of 819 requests as expected, no hangs, no content crossing between conversations; one garbage reply, three refusals, 30 tok/s in all | [results/qwen4/](results/qwen4/README.md#q4e-soak-three-conversations-for-an-hour-11-dec-2026) |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/qwen4-one-card-dark.svg">
+  <img src="charts/qwen4-one-card-light.svg" alt="Qwen4-35B-A3B writing speed in tokens per second: one Tesla P100 on Strata 0.2.29 57 to 60, one RTX 5050 8 GB on Strata 0.2.29 55 to 64, two P100s on Scream-P100 122 to 130" width="720" height="242">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/q4e-conversations-dark.svg">
+  <img src="charts/q4e-conversations-light.svg" alt="q4e writing speed in tokens per second in all, 400-token stories sent together: one conversation 126, two at once 179, three at once 192, four sent with three slots 177" width="720" height="288">
+</picture>
+
+- **The rig still serves `strata-split-2` at `20e8f0b` with UD-Q4_K_XL**, one conversation at a time. Since 11 Dec it
+  runs without the DFlash 2 drafter: with it, the engine hung on the second request of an agent's hourly check four
+  times in a row. Without it the same check ran to the end. The hang is not explained and was not reported upstream.
+- **The cards were at 250 W, not 140 W, for the 11 Dec runs.** The limit set at boot had been lost, and I left it.
+  The 8 Dec runs were at 140 W.
+- **The serving file since 9 Dec is a refusal-removed copy of UD-Q4_K_XL** (78 tensors patched, same sizes). The
+  q4e runs of 11 Dec loaded it; the 8 Dec runs used the stock file.
 
 ## Hardware
 

@@ -49,6 +49,27 @@ CHARTS = {
             ("Scream-P100 with the DFlash 2 drafter", "7 Dec · Qwen4-35B-A3B", 21, "21 s", True),
         ],
     },
+    "qwen4-one-card": {
+        "title": "Qwen4-35B-A3B writing speed, one card against two",
+        "sub": "Three 300-token stories of bench/bench.sh, tokens per second. One run each.",
+        "ticks": [0, 25, 50, 75, 100, 125],
+        "rows": [
+            ("One Tesla P100 16 GB", "11 Dec · Strata 0.2.29, UD-IQ4_XS", 58.5, "57–60", False),
+            ("One RTX 5050 8 GB", "11 Dec · Strata 0.2.29, UD-IQ4_XS", 59.5, "55–64", False),
+            ("Two P100s, Scream-P100", "7 Dec · UD-Q4_K_XL", 126, "122–130", True),
+        ],
+    },
+    "q4e-conversations": {
+        "title": "Several conversations at once, tokens per second in all",
+        "sub": "400-token stories sent together to q4e on two P100s, 11 Dec. One run each.",
+        "ticks": [0, 50, 100, 150, 200],
+        "rows": [
+            ("One conversation", "133 tok/s", 126, "126", False),
+            ("Two at once", "91 and 95 tok/s each", 179, "179", False),
+            ("Three at once", "68, 73 and 77 tok/s each", 192, "192", True),
+            ("Four sent, three slots", "64, 71, 77; the fourth waits", 177, "177", False),
+        ],
+    },
 }
 
 W, LEFT, RIGHT, TOP, ROW, BAR = 720, 268, 78, 70, 46, 20

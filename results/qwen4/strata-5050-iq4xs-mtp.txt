@@ -1,0 +1,20 @@
+start 12:45:44, GPU C: 62 
+p4k        prompt  3868 tok @ 1162.2 tok/s | gen    4 tok @  39.3 tok/s | drafts 1/4 | '180'
+p16k       prompt 15683 tok @ 1285.5 tok/s | gen    4 tok @  76.3 tok/s | drafts 2/2 | '720'
+p32k       prompt 31896 tok @ 1293.1 tok/s | gen    5 tok @  58.5 tok/s | drafts 2/4 | '1440'
+gen        prompt    37 tok @   59.0 tok/s | gen  300 tok @  56.7 tok/s | drafts 124/228 | '# The Keeper of Solitary Point\n\nMaren ha'
+gen        prompt     5 tok @   89.8 tok/s | gen  300 tok @  55.2 tok/s | drafts 102/238 | '# The Last Light at Cormorant Point\n\nEdm'
+gen        prompt     5 tok @  106.2 tok/s | gen  300 tok @  64.4 tok/s | drafts 126/216 | '# The Keeper of Ardmore Light\n\nEvery eve'
+tool       prompt   174 tok @  264.9 tok/s | gen   37 tok @  66.6 tok/s | drafts 22/24 | [('get_weather', '{"city":"Brisbane"}')]
+5050-iq4xs-mtp code parse_duration   PASS   213 tok @  82.8 tok/s    3.6 s  think     0 ch  
+5050-iq4xs-mtp code merge_intervals  PASS   120 tok @  78.4 tok/s    2.1 s  think     0 ch  
+5050-iq4xs-mtp code lru_cache        PASS   431 tok @  82.5 tok/s    6.0 s  think     0 ch  
+5050-iq4xs-mtp code roman            PASS   534 tok @  84.8 tok/s    6.9 s  think     0 ch  
+5050-iq4xs-mtp code toposort         PASS   453 tok @  82.7 tok/s    6.1 s  think     0 ch  
+5050-iq4xs-mtp code fix_bisect       PASS    90 tok @  94.8 tok/s    1.7 s  think     0 ch  
+5050-iq4xs-mtp code calc             FAIL   876 tok @  89.2 tok/s   10.4 s  think     0 ch  TypeError: list indices must be integers or slices, not float
+5050-iq4xs-mtp code wrap             PASS   234 tok @  91.1 tok/s    3.2 s  think     0 ch  
+5050-iq4xs-mtp code total 7/8 passed, 2951 tokens, 40 s
+end 12:47:28
+GPU0 max 76C, max 107W, thermal slowdown 0/53
+DONE

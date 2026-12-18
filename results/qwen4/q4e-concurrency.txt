@@ -1,0 +1,60 @@
+# q4e, extra slots of 32,768 positions (2 conversation slots), 11 Dec 2026. conc.py URL N PROMPT_TOKENS MAX_TOKENS
+# the first block's two 20K lines reused a parked prompt (same seed): see the rerun below it
+  conv 0: prompt     37 tok @   281.6 | reply  400 tok @  132.6 tok/s |    3.2 s 
+n=1 prompt~0: 400 reply tokens in 3.2 s = 126.2 tok/s in all, 126.2 a conversation; sum of own rates 132.6
+  conv 0: prompt     37 tok @   111.1 | reply  400 tok @   90.5 tok/s |    4.5 s 
+  conv 1: prompt     37 tok @   310.4 | reply  400 tok @   95.2 tok/s |    4.4 s 
+n=2 prompt~0: 800 reply tokens in 4.5 s = 179.1 tok/s in all, 89.5 a conversation; sum of own rates 185.7
+  conv 0: prompt     37 tok @   313.0 | reply  400 tok @  127.8 tok/s |    7.7 s 
+  conv 1: prompt     37 tok @   310.7 | reply  400 tok @   95.6 tok/s |    4.5 s 
+  conv 2: prompt     37 tok @   312.2 | reply  400 tok @   89.4 tok/s |    4.6 s 
+n=3 prompt~0: 1200 reply tokens in 7.7 s = 155.1 tok/s in all, 51.7 a conversation; sum of own rates 312.8
+--- 20K prompts
+  conv 0: prompt  20787 tok @  1740.7 | reply  300 tok @  114.0 tok/s |   14.6 s 
+n=1 prompt~20000: 300 reply tokens in 14.6 s = 20.5 tok/s in all, 20.5 a conversation; sum of own rates 114.0
+  conv 0: prompt  20787 tok @    96.2 | reply  300 tok @   19.2 tok/s |   15.7 s 
+  conv 1: prompt  20767 tok @  1721.6 | reply  300 tok @   86.8 tok/s |   15.7 s 
+n=2 prompt~20000: 600 reply tokens in 15.7 s = 38.1 tok/s in all, 19.1 a conversation; sum of own rates 106.0
+0, 44, 34.01 W 1, 55, 50.35 W 2, 60, 48.46 W   conv 0: prompt  20783 tok @  1737.9 | reply  300 tok @  121.4 tok/s |   14.5 s 
+n=1 prompt~20000: 300 reply tokens in 14.5 s = 20.6 tok/s in all, 20.6 a conversation; sum of own rates 121.4
+  conv 0: prompt  20782 tok @  1723.5 | reply  300 tok @   89.5 tok/s |   27.6 s 
+  conv 1: prompt  20780 tok @  1740.8 | reply  300 tok @   19.3 tok/s |   27.7 s 
+n=2 prompt~20000: 600 reply tokens in 27.7 s = 21.7 tok/s in all, 10.8 a conversation; sum of own rates 108.8
+  conv 0: prompt  42538 tok @  1675.1 | reply  300 tok @  113.3 tok/s |   28.3 s 
+  conv 1: prompt  42527 tok @  1334.6 | reply  300 tok @  107.2 tok/s |   63.0 s 
+n=2 prompt~40000: 600 reply tokens in 63.0 s = 9.5 tok/s in all, 4.8 a conversation; sum of own rates 220.5
+q4e serve: slot 1 done: 300 tokens in 3352 ms (length), 202 windows, drafts 97 of 115
+q4e serve: slot 0 done: 297 tokens in 15543 ms (length), 213 windows, drafts 83 of 97
+q4e: slot 0's conversation (21081 tokens, 344.9 MB a card) parked in 45.4 ms; 14 parked, 3.88 GB
+q4e serve: slot 1 admitted: prompt 42541 = 42540 reused + 1 read in 11 ms; 1 slots decoding
+q4e serve: slot 1 done: 297 tokens in 2632 ms (length), 208 windows, drafts 88 of 112
+q4e: slot 0's conversation (42837 tokens, 666.5 MB a card) parked in 89.1 ms; 9 parked, 3.41 GB
+q4e serve: slot 1 admitted: prompt 42527 = 0 reused + 42527 read in 31864 ms; 1 slots decoding
+q4e serve: slot 1 done: 300 tokens in 2799 ms (length), 213 windows, drafts 86 of 109
+
+# slot counts at 64K / 128K / 16K, then the 16K load: 3 and 4 at once, 3 with 10K prompts
+== 64k
+q4e: K/V: 2.99 GB free on the cards, 0.55 GB pooled keys, 1 slots (0.83 GB each beside slot 0), 1.57 GB kept
+q4e: K/V for 786432 positions (11 layers): in host memory, a cache of 76624 on the cards
+q4e serve: --batch 4: 1 slots fit (0.82 GB a slot of 65536 positions, 0.29 GB free)
+== 128k
+== 16k
+q4e: K/V: 2.99 GB free on the cards, 0.55 GB pooled keys, 3 slots (0.25 GB each beside slot 0), 1.57 GB kept
+q4e: K/V for 786432 positions (11 layers): in host memory, a cache of 32872 on the cards
+q4e serve: --batch 4: 3 slots fit (0.23 GB a slot of 16384 positions, 0.75 GB free)
+q4e: 3 conversation slots (the extra ones 16384 positions), 0.29 GB left on card 1
+  conv 0: prompt     37 tok @   301.5 | reply  400 tok @   67.6 tok/s |    6.2 s 
+  conv 1: prompt     37 tok @   275.7 | reply  400 tok @   72.6 tok/s |    5.7 s 
+  conv 2: prompt     37 tok @   303.3 | reply  400 tok @   77.2 tok/s |    5.6 s 
+n=3 prompt~0: 1200 reply tokens in 6.2 s = 192.4 tok/s in all, 64.1 a conversation; sum of own rates 217.4
+  conv 0: prompt     37 tok @   313.0 | reply  400 tok @   63.9 tok/s |    6.4 s 
+  conv 1: prompt     37 tok @   295.3 | reply  400 tok @   70.7 tok/s |    6.0 s 
+  conv 2: prompt     37 tok @   294.8 | reply  400 tok @   76.9 tok/s |    5.6 s 
+  conv 3: prompt     37 tok @   313.3 | reply  400 tok @  123.0 tok/s |    9.0 s 
+n=4 prompt~0: 1600 reply tokens in 9.0 s = 177.2 tok/s in all, 44.3 a conversation; sum of own rates 334.5
+  conv 0: prompt  10354 tok @  1717.7 | reply  300 tok @   29.5 tok/s |   22.3 s 
+  conv 1: prompt  10360 tok @  1718.9 | reply  300 tok @   66.7 tok/s |   22.7 s 
+  conv 2: prompt  10349 tok @  1738.5 | reply  300 tok @   18.1 tok/s |   22.6 s 
+n=3 prompt~10000: 900 reply tokens in 22.7 s = 39.7 tok/s in all, 13.2 a conversation; sum of own rates 114.3
+0, 46 1, 59 2, 71 
+# UD-IQ4_XS: q4e serve: gguf_min: tensor type 23 is not known here

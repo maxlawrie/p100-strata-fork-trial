@@ -1,0 +1,24 @@
+head-mtp   run 1 code  semver_sort          PASS   613 tok @ 161.5 tok/s    4.2 s  
+head-mtp   run 1 code  cron_next            PASS  2511 tok @ 202.5 tok/s   12.8 s  
+head-mtp   run 1 code  json_parse           FAIL  1725 tok @ 187.8 tok/s    9.5 s  ValueError: Expected ',' or ']' at position 133
+head-mtp   run 1 code  regex_match          FAIL  1580 tok @ 179.9 tok/s    9.2 s  AssertionError: 493 wrong, e.g. [('(a*)*', 'aaaa', True), ('(a|)+', 'aaa', True), ('\\.+', '..', Tru
+head-mtp   run 1 code  osa_distance         PASS   413 tok @ 196.4 tok/s    2.6 s  
+head-mtp   run 1 code  parse_csv            PASS   951 tok @ 173.5 tok/s    5.8 s  
+head-mtp   run 1 code  run_limited          PASS   405 tok @ 166.8 tok/s    3.0 s  
+head-mtp   run 1 code  lex_shortest_path    PASS   690 tok @ 180.0 tok/s    4.2 s  
+head-mtp   run 1 code  b64                  PASS  1042 tok @ 187.4 tok/s    5.9 s  
+head-mtp   run 1 code  glob_match           PASS  4186 tok @ 188.5 tok/s   22.6 s  
+head-mtp   run 1 code  fraction_to_decimal  FAIL   276 tok @ 191.9 tok/s    2.0 s  AssertionError: (1, 2, '0.', '0.5')
+head-mtp   run 1 code  knapsack_pick        FAIL   299 tok @ 195.3 tok/s    1.9 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+head-mtp   run 1 code  kth_permutation      FAIL   346 tok @ 181.7 tok/s    2.4 s  AssertionError: ('aab', 1, 'b', 'aba')
+head-mtp   run 1 code  text_justify         PASS   378 tok @ 213.4 tok/s    2.1 s  
+head-mtp   run 1 code  add_days             PASS   973 tok @ 179.6 tok/s    5.8 s  
+head-mtp   run 1 code  crc32                PASS   284 tok @ 185.0 tok/s    1.9 s  
+head-mtp   run 1 code  weighted_intervals   PASS   544 tok @ 172.9 tok/s    3.5 s  
+head-mtp   run 1 code  normpath             PASS   208 tok @ 189.6 tok/s    1.4 s  
+head-mtp   run 1 code  min_window           PASS   293 tok @ 202.1 tok/s    2.0 s  
+head-mtp   run 1 code  int_to_words         PASS   499 tok @ 205.5 tok/s    2.8 s  
+head-mtp   run 1 code  big_mul              PASS   321 tok @ 182.5 tok/s    2.1 s  
+head-mtp   code total 16/21 (76%); per run: 16; always 16, never 5, mixed 0 of 21 tasks
+head-mtp   code by task: semver_sort 1/1  cron_next 1/1  json_parse 0/1  regex_match 0/1  osa_distance 1/1  parse_csv 1/1  run_limited 1/1  lex_shortest_path 1/1  b64 1/1  glob_match 1/1  fraction_to_decimal 0/1  knapsack_pick 0/1  kth_permutation 0/1  text_justify 1/1  add_days 1/1  crc32 1/1  weighted_intervals 1/1  normpath 1/1  min_window 1/1  int_to_words 1/1  big_mul 1/1
+QUALITY-DONE

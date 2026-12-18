@@ -1,0 +1,7 @@
+19:21:22 after 51 s
+health: {"status": "ok", "max_context": 786432, "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs", "images": false, "api_key": false, "image_generation": false, "loaded": true, "service": "strata"}
+qwen4-trial Up 50 seconds
+19:21:16 used 27710 avail 34449 25.83GiB / 58GiB gpu 0, 44 15961, 48 15961, 59 
+19:21:16 used 27710 avail 34449 25.83GiB / 58GiB gpu 0, 44 15961, 48 15961, 59 
+run.sh: Strata's server on http://127.0.0.1:8080 with /data/profile-ista-dflash2.json (the engine loads in about 5 minutes)
+ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 786432 tokens)

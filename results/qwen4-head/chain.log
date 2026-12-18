@@ -1,0 +1,17 @@
+20:38:31 head-oldmtp: load (profile-dflash2.json), GPU C 44 48 60 
+20:39:24 head-oldmtp: megla
+20:40:46 head-oldmtp: bench
+20:41:24 head-oldmtp: done
+20:43:44 head-mtp: load (profile-mtp-dflash2.json), GPU C 43 46 60 
+20:44:38 head-mtp: megla
+20:45:59 head-mtp: bench
+20:47:04 head-mtp: code1
+20:51:16 head-mtp: needle
+20:55:51 head-mtp: done
+20:58:21 q4e: load (profile-q4e.json), GPU C 43 45 60 
+20:59:55 q4e: megla
+21:01:11 q4e: bench
+21:02:16 q4e: code1
+21:06:55 q4e: needle
+21:11:56 q4e: done
+21:12:07 serving started again: CHAIN-DONE

@@ -7,7 +7,8 @@
 #   RUNS=3        rounds (default 3)
 #   ONLY=code|arith
 #   THINK=1       thinking on for the arithmetic problems (coding stays off: 16K-token thinking per task takes hours)
-#   THINK_CODE=1  thinking on for the coding tasks too, with 16,000 extra tokens per answer
+#   THINK_CODE=1  thinking on for the coding tasks too, with 16,000 extra tokens per answer (THINK_TOKENS=N: another allowance)
+#   EFFORT=xhigh  reasoning_effort sent with every request that has thinking on (Qwen4's template: low, high, xhigh)
 #   COOL=76       before each request wait until every GPU is below this (default 76; 0 = don't wait)
 # Writes <out>/quality-<label>.jsonl (one line per answer) and prints a summary; OUT_DIR defaults to ~/bench.
 import json, os, re, subprocess, sys, tempfile, time, urllib.request
@@ -20,6 +21,7 @@ URL, KEY, LABEL = sys.argv[1], sys.argv[2], sys.argv[3]
 RUNS, ONLY = int(os.environ.get("RUNS") or 3), os.environ.get("ONLY", "")
 THINK, COOL = os.environ.get("THINK") == "1", int(os.environ.get("COOL", "76"))
 THINK_CODE = os.environ.get("THINK_CODE") == "1"
+EFFORT, THINK_TOKENS = os.environ.get("EFFORT", ""), int(os.environ.get("THINK_TOKENS") or 16000)
 SANDBOX = os.environ.get("SANDBOX_IMAGE", "python:3.12-slim")
 OUT = os.path.join(os.path.expanduser(os.environ.get("OUT_DIR", "~/bench")), "quality-%s.jsonl" % LABEL)
 CODE_SYSTEM = "You are a careful Python programmer. Reply with one ```python code block containing the complete code, no tests."
@@ -29,6 +31,8 @@ def ask(system, prompt, max_tokens, think):
     body = {"model": "x", "max_tokens": max_tokens, "temperature": 0, "cache_prompt": False,
             "chat_template_kwargs": {"enable_thinking": think},
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
+    if think and EFFORT:
+        body["reasoning_effort"] = EFFORT
     req = urllib.request.Request(URL + "/v1/chat/completions", json.dumps(body).encode(),
                                  {"Content-Type": "application/json", "Authorization": "Bearer " + KEY})
     t0 = time.time()
@@ -75,7 +79,7 @@ with open(OUT, "a") as log:
             wait_cool()
             try:
                 if kind == "code":
-                    answer, tm, secs, think = ask(CODE_SYSTEM, t["prompt"], 6000 + (16000 if THINK_CODE else 0), THINK_CODE)
+                    answer, tm, secs, think = ask(CODE_SYSTEM, t["prompt"], 6000 + (THINK_TOKENS if THINK_CODE else 0), THINK_CODE)
                     ok, why = grade_code(answer, t["tests"])
                 else:
                     answer, tm, secs, think = ask(arith.SYSTEM, t["prompt"], 1500 + (8000 if THINK else 0), THINK)

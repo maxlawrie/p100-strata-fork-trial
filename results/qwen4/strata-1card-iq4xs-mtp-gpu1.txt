@@ -1,0 +1,22 @@
+start 09:09:06, GPU C: 43 37 40 
+p4k        prompt  3868 tok @  697.0 tok/s | gen    4 tok @  64.5 tok/s | drafts 2/2 | '180'
+p16k       prompt 15683 tok @  713.7 tok/s | gen    4 tok @  59.8 tok/s | drafts 2/2 | '720'
+p32k       prompt 31896 tok @  699.9 tok/s | gen    5 tok @  48.9 tok/s | drafts 2/4 | '1440'
+gen        prompt    37 tok @   74.8 tok/s | gen  300 tok @  58.0 tok/s | drafts 112/215 | '# The Light at Brander Point\n\nMaren had '
+gen        prompt     5 tok @   87.6 tok/s | gen  300 tok @  59.6 tok/s | drafts 117/233 | '# The Last Light on Carrick Head\n\nMaren '
+gen        prompt     5 tok @   99.8 tok/s | gen  300 tok @  57.4 tok/s | drafts 106/228 | '# The Last Light\n\nMaren had not spoken a'
+tool       prompt   174 tok @  286.5 tok/s | gen   33 tok @  84.2 tok/s | drafts 20/20 | [('get_weather', '{"city":"Brisbane"}')]
+1card-iq4xs-mtp-gpu1 code parse_duration   PASS   225 tok @  84.6 tok/s    3.3 s  think     0 ch  
+1card-iq4xs-mtp-gpu1 code merge_intervals  PASS   149 tok @  85.5 tok/s    2.3 s  think     0 ch  
+1card-iq4xs-mtp-gpu1 code lru_cache        PASS   414 tok @  91.0 tok/s    5.1 s  think     0 ch  
+1card-iq4xs-mtp-gpu1 code roman            PASS   579 tok @  90.8 tok/s    6.9 s  think     0 ch  
+1card-iq4xs-mtp-gpu1 code toposort         PASS   466 tok @  86.3 tok/s    5.9 s  think     0 ch  
+1card-iq4xs-mtp-gpu1 code fix_bisect       PASS    90 tok @  96.7 tok/s    1.5 s  think     0 ch  
+1card-iq4xs-mtp-gpu1 code calc             PASS   870 tok @  91.1 tok/s   10.1 s  think     0 ch  
+1card-iq4xs-mtp-gpu1 code wrap             PASS   185 tok @  92.2 tok/s    2.5 s  think     0 ch  
+1card-iq4xs-mtp-gpu1 code total 8/8 passed, 2978 tokens, 38 s
+end 09:11:18
+GPU0 max 43C, max 34W, thermal slowdown 0/66
+GPU1 max 72C, max 236W, thermal slowdown 0/66
+GPU2 max 40C, max 27W, thermal slowdown 0/66
+DONE

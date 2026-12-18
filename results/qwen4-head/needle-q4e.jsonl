@@ -1,0 +1,2 @@
+{"label": "q4e", "ktok": 30, "pos": 0.0, "code": "GFG-2340-BRAMBLE", "answer": "GFG-2340-BRAMBLE", "ok": true, "prompt_n": 30576, "prompt_tok_s": 1628.6, "gen_n": 11, "gen_tok_s": 194.0, "secs": 18.9, "gpu_c_start": [43, 50, 66], "gpu_c_end": [43, 57, 73]}
+{"label": "q4e", "ktok": 250, "pos": 0.0, "code": "NMM-1373-MARLIN", "answer": "NMM-1373-MARLIN", "ok": true, "prompt_n": 239251, "prompt_tok_s": 1202.0, "gen_n": 11, "gen_tok_s": 116.0, "secs": 199.6, "gpu_c_start": [43, 53, 69], "gpu_c_end": [43, 68, 79]}

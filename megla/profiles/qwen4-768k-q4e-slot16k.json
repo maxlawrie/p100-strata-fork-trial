@@ -1,0 +1,35 @@
+{
+ "tokenizer": "/data/prep/tokenizer",
+ "model_name": "qwen4-35b-a3b-ud-q4_k_xl",
+ "family": "qwen4",
+ "port": 8080,
+ "gpu": "0,1",
+ "drafting": "mtp",
+ "lib_dirs": [],
+ "exe": "/data/q4e/q4e",
+ "cwd": "/opt/scream/engine-q4e",
+ "log": "/data/logs/q4e.log",
+ "args": [
+  "--native",
+  "/data/models-abl/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+  "--mtp",
+  "nextn",
+  "--draft-vocab",
+  "/opt/scream/engine/data/draft_vocab_sl.bin",
+  "--max-context",
+  "786432",
+  "--spec",
+  "2",
+  "--lookup",
+  "15",
+  "--conversation-cache-mib",
+  "0",
+  "--batch",
+  "4"
+ ],
+ "env": {
+  "Q4E_SLOT_CTX": "16384",
+  "Q4E_KV_KEEP_TIER_MIB": "1500",
+  "Q4E_KV_MIN_CACHE": "20480"
+ }
+}

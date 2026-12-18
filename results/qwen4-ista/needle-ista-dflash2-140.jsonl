@@ -1,0 +1,2 @@
+{"label": "ista-dflash2-140", "ktok": 30, "pos": 0.0, "code": "GFG-2340-BRAMBLE", "answer": "GFG-2340-BRAMBLE", "ok": true, "prompt_n": 30576, "prompt_tok_s": 1755.3, "gen_n": 11, "gen_tok_s": 97.5, "secs": 17.6, "gpu_c_start": [44, 52, 69], "gpu_c_end": [44, 58, 75]}
+{"label": "ista-dflash2-140", "ktok": 250, "pos": 0.0, "code": "NMM-1373-MARLIN", "answer": "NMM-1373-MARLIN", "ok": true, "prompt_n": 239251, "prompt_tok_s": 1302.3, "gen_n": 11, "gen_tok_s": 90.1, "secs": 184.3, "gpu_c_start": [44, 52, 69], "gpu_c_end": [44, 65, 78]}

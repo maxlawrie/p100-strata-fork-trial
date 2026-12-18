@@ -1,5 +1,53 @@
 # To do
 
+## Found on GitHub, 18 Dec (not run yet)
+
+The rig serves Qwen4-35B-A3B on Scream-P100 `20e8f0b` (6 Dec). What has appeared since, in the order I would try it.
+The figures are the authors' own.
+
+- [ ] **Scream-P100 at `d1fbd26` (17 Dec), q4e again.** 44 commits since the build tested here. The ones that bear
+      on the 11 Dec results: writing conversations take turns between a long prompt read's chunks
+      (`Q4E_READ_SLICE_MS`, 12 Dec), aimed at what held the soak to 30 tok/s; no card allocation at a request's
+      first use (13 Dec); `Q4E_PF_QSA2=1` (a 36k read 1,857 → 2,239 tok/s, one chat, 17 Dec); `Q4E_READ_POWER`
+      raises the power limit only while a long read runs; a one-chat profile (36k read 1,727 → 1,836); two agents
+      with slots of their own size (10 Dec); `setup.sh --quant q5_k_xl | q3_k_xl | abliterated`. Rerun
+      `bench/conc.py` and `bench/soak.py` and see whether the garbage reply and the refusals come back.
+- [ ] **[JahadTK/Project-Neo](https://github.com/JahadTK/Project-Neo):** a from-scratch sm_60 engine for Qwen4-35B-A3B
+      on one P100, a full copy of the model per card (ISTA's IQ3_XXS, or UkisAI's Swift fine-tune that thinks for
+      fewer tokens). Three cards would be three independent conversations, GPU 0 included. Against the one-card
+      Strata run (57–60 tok/s) and q4e's shared slots.
+- [ ] **Upstream Strata 0.2.33** (0.2.29 was tested): Qwen4 v3 tiers, the main engine instead of `q4_lite` where a
+      tier does not fit the card, DFlash 2 on the `.strata` tiers, ISTA's four K-quant builds (0.2.32), UD-Q4_K_M and
+      the UkisAI Swift builds (0.2.31). Rerun the one-P100 and the RTX 5050 runs.
+- [ ] **[zzzprojectpage/P100-Strata-Special-Kernels](https://github.com/zzzprojectpage/P100-Strata-Special-Kernels):**
+      sm_60 kernel patches on Strata 0.2.25 for one P100: Qwen4 UD-Q4_K_XL / UD-Q6_K_XL / Q8_0 and a QAT Q6_K
+      (the page gives 108–109 tok/s for Q4/Q6), Inkling-2-Mini IQ3_S, Qwen3.8-Flash-Next NVFP4.
+- [ ] **For the RTX 5050 8 GB:** [chang416/Qwen4-Max-Astra](https://github.com/chang416/Qwen4-Max-Astra) (Basalt
+      engine tuned for 8 GB, measured on an RTX 5060; its weights are a merged uncensored fine-tune, so not a like
+      for like), [luisfelrib/qwen4-turing-lab](https://github.com/luisfelrib/qwen4-turing-lab) (llama.cpp setup for
+      6–12 GB cards), [raspy135/SmallTide](https://github.com/raspy135/SmallTide) (12 GB and up, may not fit).
+- [ ] **Other models on P100s:** Inkling-2-Mini (Scream-P100 and the kernels repo both run it), Sage-A1.5 35B and
+      Nemotron 3.5 Lightning 30B ([ptown99/dual-tesla-p100-llm](https://github.com/ptown99/dual-tesla-p100-llm),
+      llama.cpp patches; its build script stops at patch 0038), Nanbeige4.3-3B on one card
+      ([tappeh/nanbeige-p100-study](https://github.com/tappeh/nanbeige-p100-study)) as a GPU 0 helper.
+- [ ] **Numbers to compare against:** [TheTriumphantFox/p100-model-tests](https://github.com/TheTriumphantFox/p100-model-tests)
+      (two P100s, accuracy and agent tests), [BlackPavilion/q4e-server](https://github.com/BlackPavilion/q4e-server)
+      (q4e in a published Docker image, 158–160 tok/s),
+      [banaple725-glitch/P100-Reborn](https://github.com/banaple725-glitch/P100-Reborn) (ten P100s, unquantized,
+      85.6 tok/s).
+- Not for this hardware: seppia, Quasar and tortoise (Blackwell cards), Crimson and citron (Radeon), the Mac engines.
+
+## Since 7 Dec
+
+- [x] **ISTA's GSQ-RCO IQ3_XXS file, Scream-P100 `e8cd05e`, the MTP update, q4e for one conversation** (8 Dec): none
+      adopted. [results/qwen4-ista/](results/qwen4-ista/README.md), [results/qwen4-head/](results/qwen4-head/README.md).
+- [x] **One P100 and one RTX 5050 8 GB on upstream Strata, q4e with 1 to 4 conversations, an hour's soak** (11 Dec):
+      [results/qwen4/](results/qwen4/README.md).
+- [ ] **The DFlash 2 drafter hang:** off in serving since 11 Dec. Find a prompt that reproduces it and report it.
+- [ ] **Sustained and 140 W runs** of the one-card setups; the hard coding set on the RTX 5050.
+
+The sections below are from November, when the rig served Flash-Next on three cards.
+
 Open work on the 3× P100 rig, in rough order. The rig is back in service; the model tests below need the desk
 fan on until the duct works on its own.
 

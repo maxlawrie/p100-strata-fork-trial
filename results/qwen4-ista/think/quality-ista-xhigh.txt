@@ -1,0 +1,24 @@
+ista-xhigh run 1 code  semver_sort          PASS  3391 tok @ 134.9 tok/s   25.6 s  
+ista-xhigh run 1 code  cron_next            FAIL  8610 tok @ 138.8 tok/s   62.4 s  AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+ista-xhigh run 1 code  json_parse           FAIL 15964 tok @ 137.2 tok/s  116.7 s  AssertionError: ('[\n  false,\n  [\n    [\n      {\n        "k0": false,\n        "1', [False, [[{'k
+ista-xhigh run 1 code  regex_match          FAIL  8047 tok @ 137.9 tok/s   58.8 s  used a forbidden module: ['re']
+ista-xhigh run 1 code  osa_distance         PASS  1195 tok @ 160.3 tok/s    8.1 s  
+ista-xhigh run 1 code  parse_csv            FAIL  4136 tok @ 138.4 tok/s   30.2 s  ValueError: text after closing quote at offset 9 (character 'a')
+ista-xhigh run 1 code  run_limited          PASS  3492 tok @ 137.6 tok/s   26.0 s  
+ista-xhigh run 1 code  lex_shortest_path    PASS  6739 tok @ 131.7 tok/s   51.5 s  
+ista-xhigh run 1 code  b64                  FAIL  2446 tok @ 153.8 tok/s   16.3 s  IndexError: string index out of range
+ista-xhigh run 1 code  glob_match           FAIL  6392 tok @ 143.6 tok/s   44.9 s  used a forbidden module: ['re']
+ista-xhigh run 1 code  fraction_to_decimal  PASS  1229 tok @ 149.2 tok/s    8.7 s  
+ista-xhigh run 1 code  knapsack_pick        PASS  9640 tok @ 132.8 tok/s   72.9 s  
+ista-xhigh run 1 code  kth_permutation      FAIL  1742 tok @ 144.9 tok/s   12.7 s  AssertionError: ('ab', 1, 'ab', 'ba')
+ista-xhigh run 1 code  text_justify         FAIL  1064 tok @ 154.6 tok/s    7.3 s  AssertionError
+ista-xhigh run 1 code  add_days             PASS  3826 tok @ 155.7 tok/s   25.0 s  
+ista-xhigh run 1 code  crc32                PASS  1871 tok @ 143.2 tok/s   13.5 s  
+ista-xhigh run 1 code  weighted_intervals   PASS  1865 tok @ 158.8 tok/s   12.2 s  
+ista-xhigh run 1 code  normpath             FAIL  1271 tok @ 140.3 tok/s    9.4 s  AssertionError: ('./../..', '.', '../..')
+ista-xhigh run 1 code  min_window           PASS   786 tok @ 161.0 tok/s    5.6 s  
+ista-xhigh run 1 code  int_to_words         PASS   877 tok @ 161.0 tok/s    5.8 s  
+ista-xhigh run 1 code  big_mul              FAIL  6628 tok @ 139.8 tok/s   47.8 s  AssertionError: ('1795381479163983645360384614', '892584375341419793316220900675218388', '1602529456
+ista-xhigh code total 11/21 (52%); per run: 11; always 11, never 10, mixed 0 of 21 tasks
+ista-xhigh code by task: semver_sort 1/1  cron_next 0/1  json_parse 0/1  regex_match 0/1  osa_distance 1/1  parse_csv 0/1  run_limited 1/1  lex_shortest_path 1/1  b64 0/1  glob_match 0/1  fraction_to_decimal 1/1  knapsack_pick 1/1  kth_permutation 0/1  text_justify 0/1  add_days 1/1  crc32 1/1  weighted_intervals 1/1  normpath 0/1  min_window 1/1  int_to_words 1/1  big_mul 0/1
+QUALITY-DONE
