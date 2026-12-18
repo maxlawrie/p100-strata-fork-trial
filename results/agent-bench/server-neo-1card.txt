@@ -1,0 +1,400 @@
+09:21:25 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:21:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1454 tokens with the last sequence (3545 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 1454 of 1714 tokens kept
+09:21:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1714 tokens with the last sequence (2841 tokens; then token 46348 there, 248069 here): continuing from a snapshot, 1714 of 2017 tokens kept
+09:21:59 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:05 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2489 tokens with the last sequence (3219 tokens; then token 6820 there, 248069 here): continuing from a snapshot, 2489 of 3223 tokens kept
+09:22:11 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 3223 tokens with the last sequence (3712 tokens; then token 2324 there, 248069 here): continuing from a snapshot, 3223 of 3777 tokens kept
+09:22:18 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:21 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 4891 tokens with the last sequence (5018 tokens; then token 2324 there, 248069 here): continuing from a snapshot, 4891 of 5416 tokens kept
+09:22:28 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 173 tokens with the last sequence (6034 tokens; then token 4775 there, 29166 here): 0 of 401 tokens kept
+09:22:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 401 tokens with the last sequence (442 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 401 of 651 tokens kept
+09:22:32 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 651 tokens with the last sequence (896 tokens; then token 40 there, 248069 here): continuing from a snapshot, 651 of 2570 tokens kept
+09:22:35 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2570 tokens with the last sequence (2631 tokens; then token 2665 there, 248069 here): continuing from a snapshot, 2570 of 4508 tokens kept
+09:22:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:41 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:46 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:22:53 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 17929 tokens with the last sequence (18002 tokens; then token 6441 there, 248069 here): continuing from a snapshot, 17929 of 19891 tokens kept
+09:22:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 19891 tokens with the last sequence (19954 tokens; then token 15207 there, 248069 here): continuing from a snapshot, 19891 of 21843 tokens kept
+09:22:59 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 21843 tokens with the last sequence (21998 tokens; then token 35750 there, 248069 here): continuing from a snapshot, 21843 of 23784 tokens kept
+09:23:01 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:06 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:08 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:13 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 401 tokens with the last sequence (31782 tokens; then token 248069 there, -1 here): 0 of 401 tokens kept
+09:23:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 401 tokens with the last sequence (442 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 401 of 859 tokens kept
+09:23:15 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 859 tokens with the last sequence (960 tokens; then token 40 there, 248069 here): continuing from a snapshot, 859 of 3836 tokens kept
+09:23:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 3836 tokens with the last sequence (3897 tokens; then token 2665 there, 248069 here): continuing from a snapshot, 3836 of 6793 tokens kept
+09:23:22 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:26 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 861 tokens, last used 548.19 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:23:29 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:33 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 15670 tokens with the last sequence (15743 tokens; then token 6441 there, 248069 here): continuing from a snapshot, 15670 of 18647 tokens kept
+09:23:36 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:43 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:46 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 990 tokens, last used 565.94 s ago, card 0, by this card's slab_for: dropped (memory 6.11 GB used, 0.00 GB being written, budget 6.16 GB)
+09:23:49 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:53 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:23:57 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 36378 tokens with the last sequence (36490 tokens; then token 15207 there, 248069 here): continuing from a snapshot, 36378 of 39367 tokens kept
+09:24:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:11 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 799 tokens, last used 589.10 s ago, card 0, by this card's slab_for: dropped (memory 6.13 GB used, 0.00 GB being written, budget 6.16 GB)
+09:24:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:18 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:21 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 917 tokens, last used 600.27 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.16 GB)
+09:24:28 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:31 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 68865 tokens with the last sequence (69107 tokens; then token 35750 there, 248069 here): continuing from a snapshot, 68865 of 71842 tokens kept
+09:24:41 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:51 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 1272 tokens, last used 621.32 s ago, card 0, by this card's slab_for: dropped (memory 6.12 GB used, 0.00 GB being written, budget 6.16 GB)
+09:24:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:24:58 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:25:02 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:25:06 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:25:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 1064 tokens, last used 636.65 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:25:15 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 442 tokens with the last sequence (540 tokens; then token 1596 there, 248069 here): continuing from a snapshot, 442 of 996 tokens kept
+09:25:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 996 tokens with the last sequence (1085 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 996 of 1339 tokens kept
+09:25:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1339 tokens with the last sequence (1555 tokens; then token 44712 there, 248069 here): continuing from a snapshot, 1339 of 1518 tokens kept
+09:25:23 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 377 tokens with the last sequence (2028 tokens; then token 864 there, 383 here): 0 of 466 tokens kept
+neo: evicted: parked conversation of 1315 tokens, last used 643.93 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:25:25 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 466 tokens with the last sequence (545 tokens; then token 1596 there, 248069 here): continuing from a snapshot, 466 of 970 tokens kept
+09:25:26 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 970 tokens with the last sequence (1075 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 970 of 1297 tokens kept
+09:25:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1297 tokens with the last sequence (1717 tokens; then token 32558 there, 248069 here): continuing from a snapshot, 1297 of 1781 tokens kept
+09:25:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 1155 tokens, last used 652.22 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:25:38 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 762 tokens with the last sequence (811 tokens; then token 760 there, 248069 here): continuing from a snapshot, 762 of 806 tokens kept
+09:25:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 737 tokens with the last sequence (861 tokens; then token 3710 there, 1882 here): 0 of 770 tokens kept
+neo: evicted: parked conversation of 2268 tokens, last used 641.16 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:25:41 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 770 tokens with the last sequence (880 tokens; then token 760 there, 248069 here): continuing from a snapshot, 770 of 901 tokens kept
+09:25:42 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 737 tokens with the last sequence (990 tokens; then token 1882 there, 3710 here): 0 of 756 tokens kept
+neo: evicted: parked conversation of 1494 tokens, last used 637.55 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:25:43 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 740 tokens with the last sequence (799 tokens; then token 6511 there, 8831 here): 0 of 755 tokens kept
+09:25:45 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 755 tokens with the last sequence (819 tokens; then token 760 there, 248069 here): continuing from a snapshot, 755 of 818 tokens kept
+neo: evicted: parked conversation of 2250 tokens, last used 626.54 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:25:45 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:25:46 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 738 tokens with the last sequence (917 tokens; then token 369 there, 635 here): 0 of 761 tokens kept
+09:25:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 761 tokens with the last sequence (824 tokens; then token 40 there, 248069 here): continuing from a snapshot, 761 of 820 tokens kept
+neo: evicted: parked conversation of 2448 tokens, last used 603.69 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:25:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:25:49 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 909 tokens with the last sequence (1127 tokens; then token 760 there, 248069 here): continuing from a snapshot, 909 of 1012 tokens kept
+09:25:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:25:52 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 737 tokens with the last sequence (1272 tokens; then token 3710 there, 18528 here): 0 of 798 tokens kept
+09:25:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 798 tokens with the last sequence (1103 tokens; then token 760 there, 248069 here): continuing from a snapshot, 798 of 946 tokens kept
+neo: evicted: parked conversation of 4100 tokens, last used 561.88 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:25:56 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 636 tokens with the last sequence (1064 tokens; then token 510 there, 4754 here): 0 of 1201 tokens kept
+09:25:58 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1201 tokens with the last sequence (1265 tokens; then token 760 there, 248069 here): continuing from a snapshot, 1201 of 1268 tokens kept
+09:25:59 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 14295 tokens, last used 525.99 s ago, card 0, by this card's slab_for: dropped (memory 6.16 GB used, 0.00 GB being written, budget 6.16 GB)
+neo: the prompt shares 636 tokens with the last sequence (1315 tokens; then token 4754 there, 510 here): 0 of 829 tokens kept
+09:26:02 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 829 tokens with the last sequence (1134 tokens; then token 760 there, 248069 here): continuing from a snapshot, 829 of 920 tokens kept
+09:26:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 14846 tokens, last used 412.85 s ago, card 0, by this card's slab_for: dropped (memory 6.12 GB used, 0.00 GB being written, budget 6.16 GB)
+09:26:05 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:26:06 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:26:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 972 tokens with the last sequence (1119 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 972 of 1289 tokens kept
+09:26:11 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1289 tokens with the last sequence (1614 tokens; then token 11280 there, 248069 here): continuing from a snapshot, 1289 of 1588 tokens kept
+09:26:12 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:26:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1800 tokens with the last sequence (1972 tokens; then token 20003 there, 248069 here): continuing from a snapshot, 1800 of 2026 tokens kept
+09:26:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 590 tokens with the last sequence (2268 tokens; then token 760 there, 623 here): 0 of 628 tokens kept
+09:26:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 628 tokens with the last sequence (656 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 628 of 715 tokens kept
+09:26:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:26:22 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1234 tokens with the last sequence (1362 tokens; then token 9353 there, 248069 here): continuing from a snapshot, 1234 of 1344 tokens kept
+09:26:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 6258 tokens, last used 353.80 s ago, card 0, by this card's slab_for: dropped (memory 6.16 GB used, 0.00 GB being written, budget 6.16 GB)
+neo: the prompt shares 590 tokens with the last sequence (1494 tokens; then token 623 there, 85703 here): 0 of 653 tokens kept
+09:26:25 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 653 tokens with the last sequence (675 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 653 of 736 tokens kept
+09:26:26 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 736 tokens with the last sequence (879 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 736 of 1178 tokens kept
+09:26:31 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1178 tokens with the last sequence (1710 tokens; then token 6820 there, 248069 here): continuing from a snapshot, 1178 of 1694 tokens kept
+09:26:32 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:26:33 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1787 tokens with the last sequence (1858 tokens; then token 36940 there, 248069 here): continuing from a snapshot, 1787 of 2024 tokens kept
+09:26:35 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2024 tokens with the last sequence (2110 tokens; then token 760 there, 248069 here): continuing from a snapshot, 2024 of 2081 tokens kept
+09:26:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 13156 tokens, last used 315.98 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.16 GB)
+neo: the prompt shares 590 tokens with the last sequence (2250 tokens; then token 85703 there, 2143 here): 0 of 680 tokens kept
+09:26:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 680 tokens with the last sequence (728 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 680 of 828 tokens kept
+09:26:40 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:26:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 926 tokens with the last sequence (1794 tokens; then token 6820 there, 248069 here): continuing from a snapshot, 926 of 1209 tokens kept
+09:26:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:26:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:26:53 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1731 tokens with the last sequence (1879 tokens; then token 2324 there, 248069 here): continuing from a snapshot, 1731 of 1861 tokens kept
+09:26:56 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1861 tokens with the last sequence (2163 tokens; then token 760 there, 248069 here): continuing from a snapshot, 1861 of 2037 tokens kept
+09:26:59 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2037 tokens with the last sequence (2272 tokens; then token 2324 there, 248069 here): continuing from a snapshot, 2037 of 2166 tokens kept
+09:27:03 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 590 tokens with the last sequence (2448 tokens; then token 2143 there, 23095 here): 0 of 650 tokens kept
+09:27:05 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:27:06 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 6034 tokens, last used 278.17 s ago, card 0, by this card's slab_for: dropped (memory 6.13 GB used, 0.00 GB being written, budget 6.16 GB)
+09:27:16 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1193 tokens with the last sequence (2335 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 1193 of 1626 tokens kept
+09:27:33 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1626 tokens with the last sequence (3308 tokens; then token 760 there, 248069 here): continuing from a snapshot, 1626 of 2140 tokens kept
+09:27:36 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2140 tokens with the last sequence (2473 tokens; then token 6820 there, 248069 here): continuing from a snapshot, 2140 of 2310 tokens kept
+09:27:42 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:27:46 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 3130 tokens with the last sequence (3427 tokens; then token 2324 there, 248069 here): continuing from a snapshot, 3130 of 3334 tokens kept
+09:27:53 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 590 tokens with the last sequence (4100 tokens; then token 23095 there, 3710 here): 0 of 679 tokens kept
+09:27:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 31782 tokens, last used 291.70 s ago, card 0, by this card's slab_for: dropped (memory 6.17 GB used, 0.00 GB being written, budget 6.16 GB)
+09:28:06 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 9867 tokens with the last sequence (9993 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 9867 of 10060 tokens kept
+09:28:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 10060 tokens with the last sequence (10122 tokens; then token 760 there, 248069 here): continuing from a snapshot, 10060 of 10128 tokens kept
+09:28:12 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 10128 tokens with the last sequence (10605 tokens; then token 760 there, 248069 here): continuing from a snapshot, 10128 of 10594 tokens kept
+09:28:13 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:28:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 10670 tokens with the last sequence (10739 tokens; then token 760 there, 248069 here): continuing from a snapshot, 10670 of 11094 tokens kept
+09:28:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 11094 tokens with the last sequence (11693 tokens; then token 13784 there, 248069 here): continuing from a snapshot, 11094 of 11513 tokens kept
+09:28:21 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:28:25 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 11718 tokens with the last sequence (12018 tokens; then token 26637 there, 248069 here): continuing from a snapshot, 11718 of 11973 tokens kept
+09:28:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 11973 tokens with the last sequence (12221 tokens; then token 20003 there, 248069 here): continuing from a snapshot, 11973 of 13427 tokens kept
+09:28:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 13427 tokens with the last sequence (13554 tokens; then token 21 there, 248069 here): continuing from a snapshot, 13427 of 13729 tokens kept
+09:28:35 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 590 tokens with the last sequence (14095 tokens; then token 3710 there, 60856 here): 0 of 626 tokens kept
+09:28:36 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 626 tokens with the last sequence (673 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 626 of 1030 tokens kept
+09:28:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1123 tokens with the last sequence (3824 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 1123 of 2024 tokens kept
+09:29:16 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2024 tokens with the last sequence (3903 tokens; then token 6820 there, 248069 here): continuing from a snapshot, 2024 of 3791 tokens kept
+09:29:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 4098 tokens with the last sequence (4580 tokens; then token 3733 there, 248069 here): continuing from a snapshot, 4098 of 4273 tokens kept
+09:29:25 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:28 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:38 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:41 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:45 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:46 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:49 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 8866 tokens with the last sequence (9371 tokens; then token 760 there, 248069 here): continuing from a snapshot, 8866 of 9065 tokens kept
+09:29:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:29:58 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:02 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:05 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:05 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:08 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:12 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:12 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 13091 tokens with the last sequence (13880 tokens; then token 2324 there, 248069 here): continuing from a snapshot, 13091 of 14151 tokens kept
+09:30:35 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 96002 tokens, last used 322.13 s ago, card 0, by this card's slab_for: dropped (memory 6.14 GB used, 0.00 GB being written, budget 6.16 GB)
+neo: the prompt shares 590 tokens with the last sequence (14846 tokens; then token 60856 there, 29838 here): 0 of 646 tokens kept
+09:30:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:38 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:30:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1221 tokens with the last sequence (3113 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 1221 of 1632 tokens kept
+09:31:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1632 tokens with the last sequence (2752 tokens; then token 81404 there, 248069 here): continuing from a snapshot, 1632 of 1818 tokens kept
+09:31:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1818 tokens with the last sequence (2220 tokens; then token 69246 there, 248069 here): continuing from a snapshot, 1818 of 2127 tokens kept
+09:31:15 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2127 tokens with the last sequence (2584 tokens; then token 6820 there, 248069 here): continuing from a snapshot, 2127 of 2435 tokens kept
+09:31:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2435 tokens with the last sequence (4607 tokens; then token 13784 there, 248069 here): continuing from a snapshot, 2435 of 4561 tokens kept
+09:31:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 4561 tokens with the last sequence (4862 tokens; then token 33807 there, 248069 here): continuing from a snapshot, 4561 of 5103 tokens kept
+09:31:43 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 5103 tokens with the last sequence (5397 tokens; then token 2324 there, 248069 here): continuing from a snapshot, 5103 of 5249 tokens kept
+09:31:53 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 590 tokens with the last sequence (6305 tokens; then token 29838 there, 7734 here): 0 of 628 tokens kept
+09:31:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 628 tokens with the last sequence (675 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 628 of 971 tokens kept
+09:31:56 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 971 tokens with the last sequence (1042 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 971 of 3666 tokens kept
+09:32:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 3666 tokens with the last sequence (3744 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 3666 of 6366 tokens kept
+09:32:03 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:32:45 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 590 tokens with the last sequence (13156 tokens; then token 7734 there, 60856 here): 0 of 662 tokens kept
+09:32:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:32:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:33:08 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1454 tokens with the last sequence (3545 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 1454 of 1714 tokens kept
+09:33:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1714 tokens with the last sequence (2841 tokens; then token 46348 there, 248069 here): continuing from a snapshot, 1714 of 2017 tokens kept
+09:33:23 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:33:29 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2489 tokens with the last sequence (3219 tokens; then token 6820 there, 248069 here): continuing from a snapshot, 2489 of 3223 tokens kept
+09:33:35 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 3223 tokens with the last sequence (3712 tokens; then token 2324 there, 248069 here): continuing from a snapshot, 3223 of 3777 tokens kept
+09:33:42 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:33:42 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:33:45 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 4891 tokens with the last sequence (5018 tokens; then token 2324 there, 248069 here): continuing from a snapshot, 4891 of 5416 tokens kept
+09:33:51 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 173 tokens with the last sequence (5948 tokens; then token 4775 there, 29166 here): 0 of 401 tokens kept
+09:33:53 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 401 tokens with the last sequence (442 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 401 of 651 tokens kept
+09:33:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 651 tokens with the last sequence (896 tokens; then token 40 there, 248069 here): continuing from a snapshot, 651 of 2570 tokens kept
+09:33:58 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 2570 tokens with the last sequence (2631 tokens; then token 2665 there, 248069 here): continuing from a snapshot, 2570 of 4508 tokens kept
+09:34:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:02 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:09 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:11 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:13 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:16 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 17929 tokens with the last sequence (18002 tokens; then token 6441 there, 248069 here): continuing from a snapshot, 17929 of 19891 tokens kept
+09:34:18 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 19891 tokens with the last sequence (19954 tokens; then token 15207 there, 248069 here): continuing from a snapshot, 19891 of 21843 tokens kept
+neo: evicted: parked conversation of 2028 tokens, last used 536.96 s ago, card 0, by this card's slab_for: dropped (memory 6.13 GB used, 0.00 GB being written, budget 6.16 GB)
+09:34:22 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 21843 tokens with the last sequence (21998 tokens; then token 35750 there, 248069 here): continuing from a snapshot, 21843 of 23784 tokens kept
+09:34:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:26 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:29 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:31 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:36 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 401 tokens with the last sequence (31782 tokens; then token 248069 there, -1 here): 0 of 401 tokens kept
+neo: evicted: parked conversation of 2465 tokens, last used 539.48 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.16 GB)
+09:34:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 401 tokens with the last sequence (442 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 401 of 859 tokens kept
+09:34:38 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 859 tokens with the last sequence (960 tokens; then token 40 there, 248069 here): continuing from a snapshot, 859 of 3836 tokens kept
+09:34:42 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 3836 tokens with the last sequence (3897 tokens; then token 2665 there, 248069 here): continuing from a snapshot, 3836 of 6793 tokens kept
+09:34:45 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 861 tokens, last used 552.43 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:34:52 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:34:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 15670 tokens with the last sequence (15743 tokens; then token 6441 there, 248069 here): continuing from a snapshot, 15670 of 18647 tokens kept
+09:34:59 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:02 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:05 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:09 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 990 tokens, last used 570.19 s ago, card 0, by this card's slab_for: dropped (memory 6.11 GB used, 0.00 GB being written, budget 6.16 GB)
+09:35:12 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:16 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 36378 tokens with the last sequence (36490 tokens; then token 15207 there, 248069 here): continuing from a snapshot, 36378 of 39367 tokens kept
+09:35:23 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:33 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 799 tokens, last used 593.42 s ago, card 0, by this card's slab_for: dropped (memory 6.13 GB used, 0.00 GB being written, budget 6.16 GB)
+09:35:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:40 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 917 tokens, last used 604.74 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.16 GB)
+09:35:51 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:35:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:36:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 68865 tokens with the last sequence (69107 tokens; then token 35750 there, 248069 here): continuing from a snapshot, 68865 of 71842 tokens kept
+09:36:03 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:36:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:36:11 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:36:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 1272 tokens, last used 625.65 s ago, card 0, by this card's slab_for: dropped (memory 6.12 GB used, 0.00 GB being written, budget 6.16 GB)
+09:36:18 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:36:21 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:36:25 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:36:28 "POST /v1/chat/completions HTTP/1.1" 200 -
+09:36:36 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 1064 tokens, last used 640.86 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:36:38 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 442 tokens with the last sequence (540 tokens; then token 1596 there, 248069 here): continuing from a snapshot, 442 of 996 tokens kept
+09:36:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 996 tokens with the last sequence (1085 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 996 of 1339 tokens kept
+09:36:42 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1339 tokens with the last sequence (1555 tokens; then token 44712 there, 248069 here): continuing from a snapshot, 1339 of 1518 tokens kept
+09:36:46 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 377 tokens with the last sequence (2028 tokens; then token 864 there, 383 here): 0 of 466 tokens kept
+neo: evicted: parked conversation of 1315 tokens, last used 648.21 s ago, card 0, by this card's slab_for: dropped (memory 6.15 GB used, 0.00 GB being written, budget 6.16 GB)
+09:36:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 466 tokens with the last sequence (545 tokens; then token 1596 there, 248069 here): continuing from a snapshot, 466 of 970 tokens kept
+09:36:49 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 970 tokens with the last sequence (1075 tokens; then token 9764 there, 248069 here): continuing from a snapshot, 970 of 1297 tokens kept
+09:36:53 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1297 tokens with the last sequence (1717 tokens; then token 32558 there, 248069 here): continuing from a snapshot, 1297 of 1781 tokens kept
+09:37:00 "POST /v1/chat/completions HTTP/1.1" 200 -

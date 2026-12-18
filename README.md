@@ -34,7 +34,8 @@ garbage reply and three refusals. Tables: [After the switch, 8–11 Dec](#after-
 **18 Dec: a day of what had appeared on GitHub since.** Twelve tests, on the rig and on one RTX 5050. The drafter
 hang of 9 Dec is fixed upstream; [Project-Neo](https://github.com/JahadTK/Project-Neo) puts a whole copy of the model
 on each P100 and gives three conversations 92 tok/s each; an NVFP4 file on Basalt makes the 8 GB RTX 5050 write at
-85 tok/s. The rig still serves the 6 Dec build while an agent benchmark decides between the candidates. Table:
+85 tok/s. An [agent benchmark](results/agent-bench/) run the same day (tool calls, small projects, long reading, research)
+had the two-card engine the rig already serves finish first, with no engine scoring meaningfully better. Table:
 [18 Dec](#18-dec). Write-up:
 [A copy of the model on each card](https://lawrie.co.nz/posts/p100-neo-day.html).
 
@@ -127,7 +128,9 @@ with the full tables, the script that ran it and the raw output.
 - **For one conversation the fastest setup is still two cards on `strata-split-2`**, now with a commit where the
   drafter can be switched back on. For several at once it is Project-Neo on three cards, at one card's speed each.
 - **Every engine was built from source in a container**; none of the authors' binaries were run.
-- **Not settled:** which of these serves an agent best. Nothing above measures tool calls or multi-step work.
+- **For one agent:** [44 agent tasks](results/agent-bench/) on five setups. All call tools without a malformed call
+  and pass 40 to 44. `strata-split-2` on two cards took 518 s, q4e 627 s, Special-Kernels on one card 982 s,
+  Project-Neo on one card 1,359 s. The drafter changed neither the answers nor the time.
 
 ## Hardware
 

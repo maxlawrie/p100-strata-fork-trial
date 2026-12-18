@@ -1,0 +1,12 @@
+18:34:51 power limit: 140.00 W 140.00 W 140.00 W 
+18:34:51 split-nodraft: load (local/scream-p100:q35-20e8f0b, p18-split-nodraft.json)
+18:44:25 split-nodraft: split-nodraft total    42/44 passed, 518 s, 0 malformed calls; max C 79
+18:46:24 split-dflash2: load (local/scream-p100:q35-d1fbd26, profile-abl.json)
+18:56:17 split-dflash2: split-dflash2 total    42/44 passed, 526 s, 0 malformed calls; max C 80
+18:58:17 q4e: load (local/scream-p100:q35-d1fbd26, p18-q4e-one.json)
+19:10:20 q4e: q4e total    42/44 passed, 627 s, 0 malformed calls; max C 80
+19:13:58 neo-1card ready=1 after 36 s
+19:37:00 neo-1card: neo-1card total    40/44 passed, 1359 s, 0 malformed calls; max C 76
+19:38:45 sk-1card ready=1 after 42 s
+19:55:28 sk-1card: sk-1card total    44/44 passed, 982 s, 0 malformed calls; max C 72
+19:56:31 CHAIN6-DONE serving: Up 55 seconds (health: starting); limits 140.00 W 140.00 W 140.00 W 

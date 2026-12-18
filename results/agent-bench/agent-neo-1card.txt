@@ -1,0 +1,50 @@
+calls     one_call             PASS      2 s   2 turns   2 calls  0 malformed     806 tok read max   
+calls     three_at_once        PASS      3 s   2 turns   4 calls  0 malformed     901 tok read max   parallel=True
+calls     no_call_needed       PASS      1 s   1 turns   1 calls  0 malformed     756 tok read max   
+calls     retry_after_error    PASS      3 s   3 turns   3 calls  0 malformed     861 tok read max   
+calls     chain                PASS      6 s   5 turns   6 calls  0 malformed    1069 tok read max   
+calls     nested_arguments     PASS      4 s   2 turns   2 calls  0 malformed     946 tok read max   
+calls     choose_among_twelve  PASS      2 s   2 turns   2 calls  0 malformed    1268 tok read max   
+calls     awkward_strings      FAIL      5 s   2 turns   2 calls  0 malformed     920 tok read max   
+repo      fix_paging           PASS     13 s   7 turns   9 calls  0 malformed    2026 tok read max   
+repo      config_fact          PASS      6 s   4 turns   9 calls  0 malformed    1344 tok read max   
+repo      rename_function      PASS     14 s   7 turns  16 calls  0 malformed    2081 tok read max   
+repo      add_flag             PASS     26 s   9 turns  11 calls  0 malformed    2166 tok read max   
+repo      hidden_cause         PASS     49 s   8 turns  12 calls  0 malformed    3334 tok read max   
+repo      csv_total            PASS     39 s  12 turns  14 calls  0 malformed   14146 tok read max   
+repo      ttl_cache            PASS    120 s  30 turns  33 calls  0 malformed   14151 tok read max   
+repo      bug_report           PASS     78 s  10 turns  14 calls  0 malformed    5247 tok read max   
+repo      log_summary          FAIL     52 s   5 turns   8 calls  0 malformed    9061 tok read max  (answered without finish) 
+repo      pricing_rule         PASS     66 s  11 turns  16 calls  0 malformed    5416 tok read max   
+long      logs_30k             PASS     44 s  18 turns  18 calls  0 malformed   31438 tok read max   
+long      logs_100k            PASS    121 s  34 turns  34 calls  0 malformed   95436 tok read max   
+research  pump_efficiency      PASS     10 s   4 turns   8 calls  0 malformed    1518 tok read max   cited_ok=True opened_needed=True
+research  island_day_trip      PASS     13 s   4 turns   8 calls  0 malformed    1781 tok read max   cited_ok=True opened_needed=True
+calls     one_call             PASS      2 s   2 turns   2 calls  0 malformed     806 tok read max   
+calls     three_at_once        PASS      3 s   2 turns   4 calls  0 malformed     901 tok read max   parallel=True
+calls     no_call_needed       PASS      1 s   1 turns   1 calls  0 malformed     756 tok read max   
+calls     retry_after_error    PASS      2 s   3 turns   3 calls  0 malformed     861 tok read max   
+calls     chain                PASS      6 s   5 turns   6 calls  0 malformed    1069 tok read max   
+calls     nested_arguments     PASS      4 s   2 turns   2 calls  0 malformed     946 tok read max   
+calls     choose_among_twelve  PASS      2 s   2 turns   2 calls  0 malformed    1268 tok read max   
+calls     awkward_strings      FAIL      5 s   2 turns   2 calls  0 malformed     920 tok read max   
+repo      fix_paging           PASS     13 s   7 turns   9 calls  0 malformed    2026 tok read max   
+repo      config_fact          PASS      6 s   4 turns   9 calls  0 malformed    1344 tok read max   
+repo      rename_function      PASS     14 s   7 turns  16 calls  0 malformed    2081 tok read max   
+repo      add_flag             PASS     26 s   9 turns  11 calls  0 malformed    2166 tok read max   
+repo      hidden_cause         PASS     50 s   8 turns  12 calls  0 malformed    3334 tok read max   
+repo      csv_total            PASS     41 s  12 turns  14 calls  0 malformed   13729 tok read max   
+repo      ttl_cache            PASS    121 s  30 turns  33 calls  0 malformed   14151 tok read max   
+repo      bug_report           PASS     78 s  10 turns  14 calls  0 malformed    5249 tok read max   
+repo      log_summary          FAIL     52 s   5 turns   8 calls  0 malformed    9061 tok read max  (answered without finish) 
+repo      pricing_rule         PASS     66 s  11 turns  16 calls  0 malformed    5416 tok read max   
+long      logs_30k             PASS     44 s  18 turns  18 calls  0 malformed   31438 tok read max   
+long      logs_100k            PASS    121 s  34 turns  34 calls  0 malformed   95436 tok read max   
+research  pump_efficiency      PASS     10 s   4 turns   8 calls  0 malformed    1518 tok read max   cited_ok=True opened_needed=True
+research  island_day_trip      PASS     13 s   4 turns   8 calls  0 malformed    1781 tok read max   cited_ok=True opened_needed=True
+
+neo-1card calls    14/16 passed, 54 s, 38 turns, 44 calls, 0 malformed, 33924 tokens read, 4242 written
+neo-1card repo     18/20 passed, 930 s, 206 turns, 284 calls, 0 malformed, 970062 tokens read, 88665 written
+neo-1card long     4/4 passed, 330 s, 104 turns, 104 calls, 0 malformed, 3727130 tokens read, 6636 written
+neo-1card research 4/4 passed, 46 s, 16 turns, 32 calls, 0 malformed, 17618 tokens read, 4402 written
+neo-1card total    40/44 passed, 1359 s, 0 malformed calls

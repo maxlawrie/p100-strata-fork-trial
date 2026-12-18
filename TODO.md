@@ -4,9 +4,10 @@
 
 Everything found on GitHub on 18 Dec was run that day: [README, 18 Dec](README.md#18-dec). What is left:
 
-- [ ] **An agent benchmark:** tool calls, multi-step tasks scored on the outcome, sessions past 30K and 100K tokens,
-      a research task. Run it on `strata-split-2` at `20e8f0b`, at `d1fbd26` with DFlash 2, q4e, and Project-Neo on
-      one and three cards, and pick what the rig serves from that.
+- [x] **An agent benchmark:** done 18 Dec, [results/agent-bench](results/agent-bench/). It does not rank the
+      engines on quality (40 to 44 of 44); it needs harder and longer tasks, and several seeds.
+- [ ] **Project-Neo ignores the thinking budget?** It wrote three times the tokens of the Strata engines on the
+      same agent tasks. Check, and rerun with its reasoning held to the same budget.
 - [ ] **Project-Neo on three cards at 140 W**, a soak, tool calls, and a second conversation arriving at a busy card.
 - [ ] **`d1fbd26` with the drafter for longer than 20 minutes** before serving with it.
 - [ ] **Why Inkling-2-Mini answers differently on two cards (11 of 21) and one (14).**
