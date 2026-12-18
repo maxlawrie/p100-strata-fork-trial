@@ -35,7 +35,8 @@ garbage reply and three refusals. Tables: [After the switch, 8–11 Dec](#after-
 hang of 9 Dec is fixed upstream; [Project-Neo](https://github.com/JahadTK/Project-Neo) puts a whole copy of the model
 on each P100 and gives three conversations 92 tok/s each; an NVFP4 file on Basalt makes the 8 GB RTX 5050 write at
 85 tok/s. The rig still serves the 6 Dec build while an agent benchmark decides between the candidates. Table:
-[18 Dec](#18-dec).
+[18 Dec](#18-dec). Write-up:
+[A copy of the model on each card](https://lawrie.co.nz/posts/p100-neo-day.html).
 
 ## Since the rig was built
 
