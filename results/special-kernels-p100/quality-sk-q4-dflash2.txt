@@ -1,0 +1,24 @@
+sk-q4-dflash2 run 1 code  semver_sort          PASS   567 tok @ 114.9 tok/s    5.5 s  
+sk-q4-dflash2 run 1 code  cron_next            FAIL  1702 tok @ 124.1 tok/s   14.3 s  AssertionError: ('*/15 9-17 * * 1-5', datetime.datetime(2027, 12, 31, 23, 59), datetime.datetime(202
+sk-q4-dflash2 run 1 code  json_parse           FAIL  1716 tok @ 137.7 tok/s   13.1 s  ValueError: Expected ',' or ']' at position 133
+sk-q4-dflash2 run 1 code  regex_match          FAIL  1558 tok @ 142.1 tok/s   11.6 s  TypeError: '<' not supported between instances of 'tuple' and 'int'
+sk-q4-dflash2 run 1 code  osa_distance         PASS   376 tok @ 149.4 tok/s    3.1 s  
+sk-q4-dflash2 run 1 code  parse_csv            PASS   515 tok @ 138.2 tok/s    4.3 s  
+sk-q4-dflash2 run 1 code  run_limited          FAIL   382 tok @ 122.0 tok/s    3.7 s  KeyError: 1
+sk-q4-dflash2 run 1 code  lex_shortest_path    PASS   377 tok @ 130.6 tok/s    3.5 s  
+sk-q4-dflash2 run 1 code  b64                  PASS   924 tok @ 135.2 tok/s    7.4 s  
+sk-q4-dflash2 run 1 code  glob_match           FAIL  3911 tok @ 126.1 tok/s   31.6 s  AssertionError: ('**[ab][]a]*c*', ']]cc]]c', True, False)
+sk-q4-dflash2 run 1 code  fraction_to_decimal  PASS   240 tok @ 132.4 tok/s    2.5 s  
+sk-q4-dflash2 run 1 code  knapsack_pick        FAIL   319 tok @ 133.1 tok/s    3.0 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+sk-q4-dflash2 run 1 code  kth_permutation      FAIL   360 tok @ 119.9 tok/s    3.5 s  AssertionError: ('ab', 0, 'aa', 'ab')
+sk-q4-dflash2 run 1 code  text_justify         PASS   425 tok @ 137.8 tok/s    3.7 s  
+sk-q4-dflash2 run 1 code  add_days             PASS   607 tok @ 143.5 tok/s    4.8 s  
+sk-q4-dflash2 run 1 code  crc32                PASS   287 tok @ 130.0 tok/s    2.8 s  
+sk-q4-dflash2 run 1 code  weighted_intervals   PASS   508 tok @ 139.7 tok/s    4.2 s  
+sk-q4-dflash2 run 1 code  normpath             PASS   323 tok @ 118.0 tok/s    3.3 s  
+sk-q4-dflash2 run 1 code  min_window           PASS   265 tok @ 145.3 tok/s    2.4 s  
+sk-q4-dflash2 run 1 code  int_to_words         PASS   474 tok @ 145.5 tok/s    3.9 s  
+sk-q4-dflash2 run 1 code  big_mul              FAIL  1228 tok @ 136.7 tok/s    9.6 s  IndexError: list index out of range
+sk-q4-dflash2 code total 13/21 (62%); per run: 13; always 13, never 8, mixed 0 of 21 tasks
+sk-q4-dflash2 code by task: semver_sort 1/1  cron_next 0/1  json_parse 0/1  regex_match 0/1  osa_distance 1/1  parse_csv 1/1  run_limited 0/1  lex_shortest_path 1/1  b64 1/1  glob_match 0/1  fraction_to_decimal 1/1  knapsack_pick 0/1  kth_permutation 0/1  text_justify 1/1  add_days 1/1  crc32 1/1  weighted_intervals 1/1  normpath 1/1  min_window 1/1  int_to_words 1/1  big_mul 0/1
+QUALITY-DONE

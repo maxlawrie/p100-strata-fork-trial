@@ -1,0 +1,24 @@
+ink2-2card-128k run 1 code  semver_sort          PASS   680 tok @ 106.0 tok/s    6.8 s  
+ink2-2card-128k run 1 code  cron_next            PASS  1150 tok @ 108.2 tok/s   11.0 s  
+ink2-2card-128k run 1 code  json_parse           PASS  2134 tok @ 111.8 tok/s   19.4 s  
+ink2-2card-128k run 1 code  regex_match          FAIL  4993 tok @ 102.4 tok/s   49.2 s  IndentationError: unexpected indent
+ink2-2card-128k run 1 code  osa_distance         PASS   365 tok @ 122.9 tok/s    3.3 s  
+ink2-2card-128k run 1 code  parse_csv            FAIL  1214 tok @ 103.2 tok/s   12.1 s  ValueError: text after closing quote
+ink2-2card-128k run 1 code  run_limited          PASS   352 tok @ 109.9 tok/s    3.5 s  
+ink2-2card-128k run 1 code  lex_shortest_path    FAIL   536 tok @  99.2 tok/s    5.7 s  AssertionError
+ink2-2card-128k run 1 code  b64                  FAIL   356 tok @  58.4 tok/s    6.4 s  no code block
+ink2-2card-128k run 1 code  glob_match           PASS  1984 tok @ 109.1 tok/s   18.6 s  
+ink2-2card-128k run 1 code  fraction_to_decimal  FAIL   272 tok @ 114.9 tok/s    2.8 s  AssertionError: (1, 2, '0.5(0)', '0.5')
+ink2-2card-128k run 1 code  knapsack_pick        FAIL   336 tok @ 117.4 tok/s    3.2 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+ink2-2card-128k run 1 code  kth_permutation      FAIL   339 tok @ 109.5 tok/s    3.4 s  AssertionError: ('ab', 0, 'aa', 'ab')
+ink2-2card-128k run 1 code  text_justify         FAIL   452 tok @ 110.2 tok/s    4.5 s  AssertionError
+ink2-2card-128k run 1 code  add_days             PASS   679 tok @ 121.7 tok/s    5.9 s  
+ink2-2card-128k run 1 code  crc32                PASS   121 tok @ 113.5 tok/s    1.4 s  
+ink2-2card-128k run 1 code  weighted_intervals   PASS   655 tok @ 103.1 tok/s    6.7 s  
+ink2-2card-128k run 1 code  normpath             FAIL   296 tok @ 110.6 tok/s    3.0 s  AssertionError: ('/', '.', '/')
+ink2-2card-128k run 1 code  min_window           PASS   290 tok @ 120.5 tok/s    2.7 s  
+ink2-2card-128k run 1 code  int_to_words         PASS   586 tok @ 120.9 tok/s    5.2 s  
+ink2-2card-128k run 1 code  big_mul              FAIL   551 tok @ 108.5 tok/s    5.4 s  AssertionError: ('1795381479163983645360384614', '892584375341419793316220900675218388', '2433383183
+ink2-2card-128k code total 11/21 (52%); per run: 11; always 11, never 10, mixed 0 of 21 tasks
+ink2-2card-128k code by task: semver_sort 1/1  cron_next 1/1  json_parse 1/1  regex_match 0/1  osa_distance 1/1  parse_csv 0/1  run_limited 1/1  lex_shortest_path 0/1  b64 0/1  glob_match 1/1  fraction_to_decimal 0/1  knapsack_pick 0/1  kth_permutation 0/1  text_justify 0/1  add_days 1/1  crc32 1/1  weighted_intervals 1/1  normpath 0/1  min_window 1/1  int_to_words 1/1  big_mul 0/1
+QUALITY-DONE

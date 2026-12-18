@@ -1,0 +1,66 @@
+hard3-q4e  run 1 code  semver_sort          PASS   625 tok @ 153.2 tok/s    4.4 s  
+hard3-q4e  run 1 code  cron_next            FAIL  1004 tok @ 165.6 tok/s    6.3 s  ValueError: hour must be in 0..23
+hard3-q4e  run 1 code  json_parse           FAIL  1780 tok @ 167.0 tok/s   10.9 s  ValueError: Invalid hex digits in \u escape: 'ude0'
+hard3-q4e  run 1 code  regex_match          FAIL  1497 tok @ 172.4 tok/s    9.0 s  AssertionError: 139 wrong, e.g. [('a|b|', '', True), ('|.*c', '', True), ('b*.?(|(c+|a+a?|)+c*[^b])'
+hard3-q4e  run 1 code  osa_distance         PASS   382 tok @ 167.7 tok/s    2.5 s  
+hard3-q4e  run 1 code  parse_csv            PASS   535 tok @ 170.3 tok/s    3.4 s  
+hard3-q4e  run 1 code  run_limited          FAIL   355 tok @ 167.7 tok/s    2.4 s  AssertionError: {'now': 0, 'peak': 3, 'started': [0, 1, 2], 'cancelled': 0}
+hard3-q4e  run 1 code  lex_shortest_path    PASS   597 tok @ 166.1 tok/s    3.9 s  
+hard3-q4e  run 1 code  b64                  PASS  1098 tok @ 179.0 tok/s    6.4 s  
+hard3-q4e  run 1 code  glob_match           FAIL   801 tok @ 171.2 tok/s    5.0 s  AssertionError: ('***[!a]', 'cb]', False, True)
+hard3-q4e  run 1 code  fraction_to_decimal  FAIL   245 tok @ 167.7 tok/s    1.7 s  AssertionError: (1, 2, '0.', '0.5')
+hard3-q4e  run 1 code  knapsack_pick        FAIL   315 tok @ 168.4 tok/s    2.1 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+hard3-q4e  run 1 code  kth_permutation      FAIL   314 tok @ 167.9 tok/s    2.1 s  ValueError: factorial() not defined for negative values
+hard3-q4e  run 1 code  text_justify         PASS   410 tok @ 174.7 tok/s    2.6 s  
+hard3-q4e  run 1 code  add_days             FAIL  1626 tok @ 160.4 tok/s   10.4 s  AssertionError: (('2024-02-28', 1), ('2024-03-01', 'Thursday'), ('2024-02-29', 'Thursday'))
+hard3-q4e  run 1 code  crc32                PASS   320 tok @ 167.0 tok/s    2.2 s  
+hard3-q4e  run 1 code  weighted_intervals   PASS  1097 tok @ 168.1 tok/s    6.8 s  
+hard3-q4e  run 1 code  normpath             PASS   319 tok @ 164.4 tok/s    2.2 s  
+hard3-q4e  run 1 code  min_window           PASS   293 tok @ 172.2 tok/s    2.0 s  
+hard3-q4e  run 1 code  int_to_words         PASS   533 tok @ 171.6 tok/s    3.4 s  
+hard3-q4e  run 1 code  big_mul              PASS   270 tok @ 172.1 tok/s    1.8 s  
+hard3-q4e  run 2 code  semver_sort          PASS   625 tok @ 153.0 tok/s    4.4 s  
+hard3-q4e  run 2 code  cron_next            FAIL  1004 tok @ 165.2 tok/s    6.3 s  ValueError: hour must be in 0..23
+hard3-q4e  run 2 code  json_parse           FAIL  1780 tok @ 165.8 tok/s   11.0 s  ValueError: Invalid hex digits in \u escape: 'ude0'
+hard3-q4e  run 2 code  regex_match          FAIL  1497 tok @ 171.2 tok/s    9.0 s  AssertionError: 139 wrong, e.g. [('a|b|', '', True), ('|.*c', '', True), ('b*.?(|(c+|a+a?|)+c*[^b])'
+hard3-q4e  run 2 code  osa_distance         PASS   382 tok @ 167.0 tok/s    2.5 s  
+hard3-q4e  run 2 code  parse_csv            PASS   535 tok @ 169.6 tok/s    3.4 s  
+hard3-q4e  run 2 code  run_limited          FAIL   355 tok @ 167.1 tok/s    2.4 s  AssertionError: {'now': 0, 'peak': 3, 'started': [0, 1, 2], 'cancelled': 0}
+hard3-q4e  run 2 code  lex_shortest_path    PASS   597 tok @ 165.3 tok/s    3.9 s  
+hard3-q4e  run 2 code  b64                  PASS  1098 tok @ 176.8 tok/s    6.5 s  
+hard3-q4e  run 2 code  glob_match           FAIL   801 tok @ 170.5 tok/s    5.0 s  AssertionError: ('***[!a]', 'cb]', False, True)
+hard3-q4e  run 2 code  fraction_to_decimal  FAIL   245 tok @ 166.8 tok/s    1.7 s  AssertionError: (1, 2, '0.', '0.5')
+hard3-q4e  run 2 code  knapsack_pick        FAIL   315 tok @ 168.0 tok/s    2.1 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+hard3-q4e  run 2 code  kth_permutation      FAIL   314 tok @ 167.4 tok/s    2.1 s  ValueError: factorial() not defined for negative values
+hard3-q4e  run 2 code  text_justify         PASS   410 tok @ 174.1 tok/s    2.6 s  
+hard3-q4e  run 2 code  add_days             FAIL  1626 tok @ 159.7 tok/s   10.5 s  AssertionError: (('2024-02-28', 1), ('2024-03-01', 'Thursday'), ('2024-02-29', 'Thursday'))
+hard3-q4e  run 2 code  crc32                PASS   320 tok @ 166.7 tok/s    2.2 s  
+hard3-q4e  run 2 code  weighted_intervals   PASS  1097 tok @ 167.2 tok/s    6.8 s  
+hard3-q4e  run 2 code  normpath             PASS   319 tok @ 163.9 tok/s    2.2 s  
+hard3-q4e  run 2 code  min_window           PASS   293 tok @ 172.1 tok/s    2.0 s  
+hard3-q4e  run 2 code  int_to_words         PASS   533 tok @ 171.3 tok/s    3.4 s  
+hard3-q4e  run 2 code  big_mul              PASS   270 tok @ 171.8 tok/s    1.8 s  
+hard3-q4e  run 3 code  semver_sort          PASS   625 tok @ 152.9 tok/s    4.3 s  
+hard3-q4e  run 3 code  cron_next            FAIL  1004 tok @ 165.0 tok/s    6.4 s  ValueError: hour must be in 0..23
+hard3-q4e  run 3 code  json_parse           FAIL  1780 tok @ 165.4 tok/s   11.0 s  ValueError: Invalid hex digits in \u escape: 'ude0'
+hard3-q4e  run 3 code  regex_match          FAIL  1497 tok @ 171.1 tok/s    9.0 s  AssertionError: 139 wrong, e.g. [('a|b|', '', True), ('|.*c', '', True), ('b*.?(|(c+|a+a?|)+c*[^b])'
+hard3-q4e  run 3 code  osa_distance         PASS   382 tok @ 167.0 tok/s    2.6 s  
+hard3-q4e  run 3 code  parse_csv            PASS   535 tok @ 169.5 tok/s    3.4 s  
+hard3-q4e  run 3 code  run_limited          FAIL   355 tok @ 167.0 tok/s    2.4 s  AssertionError: {'now': 0, 'peak': 3, 'started': [0, 1, 2], 'cancelled': 0}
+hard3-q4e  run 3 code  lex_shortest_path    PASS   597 tok @ 165.3 tok/s    3.9 s  
+hard3-q4e  run 3 code  b64                  PASS  1098 tok @ 177.1 tok/s    6.5 s  
+hard3-q4e  run 3 code  glob_match           FAIL   801 tok @ 170.3 tok/s    5.0 s  AssertionError: ('***[!a]', 'cb]', False, True)
+hard3-q4e  run 3 code  fraction_to_decimal  FAIL   245 tok @ 167.3 tok/s    1.7 s  AssertionError: (1, 2, '0.', '0.5')
+hard3-q4e  run 3 code  knapsack_pick        FAIL   315 tok @ 167.5 tok/s    2.1 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+hard3-q4e  run 3 code  kth_permutation      FAIL   314 tok @ 167.5 tok/s    2.1 s  ValueError: factorial() not defined for negative values
+hard3-q4e  run 3 code  text_justify         PASS   410 tok @ 173.8 tok/s    2.6 s  
+hard3-q4e  run 3 code  add_days             FAIL  1626 tok @ 159.5 tok/s   10.5 s  AssertionError: (('2024-02-28', 1), ('2024-03-01', 'Thursday'), ('2024-02-29', 'Thursday'))
+hard3-q4e  run 3 code  crc32                PASS   320 tok @ 166.6 tok/s    2.2 s  
+hard3-q4e  run 3 code  weighted_intervals   PASS  1097 tok @ 167.2 tok/s    6.8 s  
+hard3-q4e  run 3 code  normpath             PASS   319 tok @ 164.1 tok/s    2.2 s  
+hard3-q4e  run 3 code  min_window           PASS   293 tok @ 171.5 tok/s    2.0 s  
+hard3-q4e  run 3 code  int_to_words         PASS   533 tok @ 170.9 tok/s    3.4 s  
+hard3-q4e  run 3 code  big_mul              PASS   270 tok @ 171.8 tok/s    1.8 s  
+hard3-q4e  code total 36/63 (57%); per run: 12 12 12; always 12, never 9, mixed 0 of 21 tasks
+hard3-q4e  code by task: semver_sort 3/3  cron_next 0/3  json_parse 0/3  regex_match 0/3  osa_distance 3/3  parse_csv 3/3  run_limited 0/3  lex_shortest_path 3/3  b64 3/3  glob_match 0/3  fraction_to_decimal 0/3  knapsack_pick 0/3  kth_permutation 0/3  text_justify 3/3  add_days 0/3  crc32 3/3  weighted_intervals 3/3  normpath 3/3  min_window 3/3  int_to_words 3/3  big_mul 3/3
+QUALITY-DONE

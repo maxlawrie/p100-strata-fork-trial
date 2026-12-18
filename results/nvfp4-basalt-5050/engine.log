@@ -1,0 +1,2066 @@
+12-18 01:40:49 basalt: system: Linux, CUDA driver 13.4 / runtime 13.4
+12-18 01:40:49 basalt: gpus: RTX 5050 (nvidia-smi 0)
+12-18 01:40:50 basalt generate: experts NVFP4/NVFP4, layers 0-39: decode device-planned tail + grouped kernels, prefill MMQ, CPU tier dot
+12-18 01:40:50 basalt generate: PCIe probe: 6.7 GB/s host->device (best of 6.7 6.7 6.7 6.7) -> pcie_frac 0.18 (default 0.55)
+12-18 01:40:50 basalt generate: warning: this CPU has no AVX-512: the expert kernels run on AVX-2 (multi-token for the i-quant gate/up rows)
+12-18 01:40:50 basalt load: planning
+12-18 01:40:50 basalt generate: /models/Qwen4-35B-A3B-NVFP4.basalt experts (largest blob 1.77 MB), token embedding Q8_0 in mapped host memory (515 MiB, 0.3 s), its first 8192 rows in VRAM (17.0 MiB)
+12-18 01:40:50 basalt generate: profile /opt/basalt/data/profiles/qwen4exp-40x256.prof: 10240 ranked pairs, built for 10240 slots
+12-18 01:40:50 basalt generate: 124 MiB of weights from /models/Qwen4-35B-A3B-NVFP4.basalt laid out in 0.0 s (414 tensors skipped: served from the source tensors)
+12-18 01:40:50 basalt hc8: 162 hyper-connection matrices held only as 8-bit copies (347 MiB of copies) in 0.0 s
+12-18 01:40:50 basalt generate: 250 native projection matrices, 1099.22 MiB of weights, in 0.0 s
+12-18 01:40:51 basalt generate: the SSD is kept awake while rows are read: one page of the table after 40 ms without a read, until 60 s after the last request 
+12-18 01:40:51 basalt generate: PLE on, table 160003584 rows of /models/Qwen4-35B-A3B-NVFP4.basalt
+12-18 01:40:51 basalt generate: --batch: slot 0 on CUDA0 is the solo session (0.07 GiB)
+12-18 01:40:51 basalt generate: --batch: 1 slot sessions on CUDA0 (0.00 GiB in all); 5.07 GiB free
+12-18 01:40:51 basalt load: kv slot cuda0 117829120 131072 1044770304
+12-18 01:40:51 basalt generate: --batch 1: 0.06 GiB of KV cache and state per slot (131072 tokens), 0.06 GiB in all; the slots beyond the solo one take 0.00 GiB of VRAM on CUDA0 that the expert cache would otherwise hold
+12-18 01:40:51 basalt generate: native head: Q8_0, 540344320 bytes, in 0.0 s
+12-18 01:40:51 basalt generate: GPU 0: NVIDIA GeForce RTX 5050, compute capability 12.0
+12-18 01:40:51 basalt generate: experts via mmap (--mmap-experts)
+12-18 01:40:51 basalt hc8: 8-bit hyper-connection copies, 347 MiB of VRAM
+12-18 01:40:52 basalt generate: expert cache auto: 4.51 GiB free, 256 MiB reserved (+0 MiB for the draft head, +184 MiB for what loads after) -> 2472 slots
+12-18 01:40:52 basalt generate: elastic KV: 4096 cells backed per session, the other 0.86 GiB of KV are the expert cache's last 524 slots until a request needs them
+12-18 01:40:52 basalt generate: expert cache 2472 slots, 4.07 GiB of VRAM; policy is
+12-18 01:40:52 basalt generate: the GPU computes the experts in the cache; it rounds differently from the CPU,
+12-18 01:40:52                  so a reply can differ slightly from a run without the cache (same quality).
+12-18 01:40:52                  PROFILE, ranked by routing frequency, no eviction.
+12-18 01:40:52 basalt generate: pre-filled 2472 of 2472 slots from the profile (4374 MB, read in the start's pass; slot 0 verified after it)
+12-18 01:40:52 basalt generate: R4 hit path ON - resident experts are computed on the GPU
+12-18 01:40:52 basalt generate: session is up (engine 0.6.2)
+12-18 01:40:52 basalt generate: token graph hit path: 2472 resident experts, decided on the device
+12-18 01:40:53 basalt generate: 5 expert-pool workers + the host thread
+12-18 01:40:53 basalt: FileExpertSource: allocating 17.55 GiB page-locked cache complement
+12-18 01:40:53 basalt: FileExpertSource: 384 free places for the adaptive swaps (1 blob sizes, 650 MiB)
+12-18 01:40:53 basalt load: total 20846793216
+12-18 01:40:53 basalt load: weights 0 20846793216
+12-18 01:40:53 basalt load: share cuda0 0 6561066112
+12-18 01:40:53 basalt load: share ram 0 14285727104
+12-18 01:40:53 basalt load: stages cuda0 ram
+12-18 01:40:53 basalt load: into cuda0
+12-18 01:40:53 basalt load: weights 59936768 20846793216
+12-18 01:40:53 basalt load: share cuda0 9605120 6561066112
+12-18 01:40:54 basalt load: weights 211742720 20846793216
+12-18 01:40:54 basalt load: share cuda0 27193344 6561066112
+12-18 01:40:54 basalt load: weights 425140352 20846793216
+12-18 01:40:54 basalt load: share cuda0 72818816 6561066112
+12-18 01:40:54 basalt load: weights 608367360 20846793216
+12-18 01:40:54 basalt load: share cuda0 84800256 6561066112
+12-18 01:40:54 basalt load: weights 795243008 20846793216
+12-18 01:40:54 basalt load: share cuda0 254898688 6561066112
+12-18 01:40:55 basalt load: weights 984478208 20846793216
+12-18 01:40:55 basalt load: share cuda0 444133888 6561066112
+12-18 01:40:55 basalt load: weights 1169412608 20846793216
+12-18 01:40:55 basalt load: share cuda0 629068288 6561066112
+12-18 01:40:55 basalt load: weights 1356067328 20846793216
+12-18 01:40:55 basalt load: share cuda0 815723008 6561066112
+12-18 01:40:55 basalt load: weights 1541861888 20846793216
+12-18 01:40:55 basalt load: share cuda0 1001517568 6561066112
+12-18 01:40:56 basalt load: weights 1739698688 20846793216
+12-18 01:40:56 basalt load: share cuda0 1199354368 6561066112
+12-18 01:40:56 basalt load: weights 1890243072 20846793216
+12-18 01:40:56 basalt load: share cuda0 1349898752 6561066112
+12-18 01:40:56 basalt load: weights 2108346880 20846793216
+12-18 01:40:56 basalt load: share cuda0 1568002560 6561066112
+12-18 01:40:56 basalt load: weights 2292896256 20846793216
+12-18 01:40:56 basalt load: share cuda0 1752551936 6561066112
+12-18 01:40:57 basalt load: weights 2499729104 20846793216
+12-18 01:40:57 basalt load: share cuda0 1959384784 6561066112
+12-18 01:40:57 basalt load: weights 2687294832 20846793216
+12-18 01:40:57 basalt load: share cuda0 2146950512 6561066112
+12-18 01:40:57 basalt load: weights 2873091072 20846793216
+12-18 01:40:57 basalt load: share cuda0 2332746752 6561066112
+12-18 01:40:57 basalt load: weights 3058887312 20846793216
+12-18 01:40:57 basalt load: share cuda0 2518542992 6561066112
+12-18 01:40:58 basalt load: weights 3244683552 20846793216
+12-18 01:40:58 basalt load: share cuda0 2704339232 6561066112
+12-18 01:40:58 basalt load: weights 3434018768 20846793216
+12-18 01:40:58 basalt load: share cuda0 2893674448 6561066112
+12-18 01:40:58 basalt load: weights 3619815008 20846793216
+12-18 01:40:58 basalt load: share cuda0 3079470688 6561066112
+12-18 01:40:58 basalt load: weights 3805611248 20846793216
+12-18 01:40:58 basalt load: share cuda0 3265266928 6561066112
+12-18 01:40:59 basalt load: weights 3991407488 20846793216
+12-18 01:40:59 basalt load: share cuda0 3451063168 6561066112
+12-18 01:40:59 basalt load: weights 4178973216 20846793216
+12-18 01:40:59 basalt load: share cuda0 3638628896 6561066112
+12-18 01:40:59 basalt load: weights 4364769456 20846793216
+12-18 01:40:59 basalt load: share cuda0 3824425136 6561066112
+12-18 01:40:59 basalt load: weights 4550565696 20846793216
+12-18 01:40:59 basalt load: share cuda0 4010221376 6561066112
+12-18 01:41:00 basalt load: weights 4736361936 20846793216
+12-18 01:41:00 basalt load: share cuda0 4196017616 6561066112
+12-18 01:41:00 basalt load: weights 4922158176 20846793216
+12-18 01:41:00 basalt load: share cuda0 4381813856 6561066112
+12-18 01:41:00 basalt load: weights 5107954416 20846793216
+12-18 01:41:00 basalt load: share cuda0 4567610096 6561066112
+12-18 01:41:00 basalt load: weights 5293750656 20846793216
+12-18 01:41:00 basalt load: share cuda0 4753406336 6561066112
+12-18 01:41:01 basalt load: weights 5481316384 20846793216
+12-18 01:41:01 basalt load: share cuda0 4940972064 6561066112
+12-18 01:41:01 basalt load: weights 5667112624 20846793216
+12-18 01:41:01 basalt load: share cuda0 5126768304 6561066112
+12-18 01:41:01 basalt load: weights 5852908864 20846793216
+12-18 01:41:01 basalt load: share cuda0 5312564544 6561066112
+12-18 01:41:01 basalt load: weights 6040474592 20846793216
+12-18 01:41:01 basalt load: share cuda0 5500130272 6561066112
+12-18 01:41:02 basalt load: weights 6228040320 20846793216
+12-18 01:41:02 basalt load: share cuda0 5687696000 6561066112
+12-18 01:41:02 basalt load: weights 6415606048 20846793216
+12-18 01:41:02 basalt load: share cuda0 5875261728 6561066112
+12-18 01:41:02 basalt load: weights 6601402288 20846793216
+12-18 01:41:02 basalt load: share cuda0 6061057968 6561066112
+12-18 01:41:02 basalt load: into ram
+12-18 01:41:02 basalt loader: the cards' share is read (5.77 GiB in 9.1 s); RAM next
+12-18 01:41:02 basalt load: weights 6776581600 20846793216
+12-18 01:41:02 basalt load: share ram 579273056 14285727104
+12-18 01:41:03 basalt load: weights 6909293200 20846793216
+12-18 01:41:03 basalt load: share ram 711984656 14285727104
+12-18 01:41:03 basalt load: weights 7034926848 20846793216
+12-18 01:41:03 basalt load: share ram 837618304 14285727104
+12-18 01:41:03 basalt load: weights 7172946912 20846793216
+12-18 01:41:03 basalt load: share ram 975638368 14285727104
+12-18 01:41:03 basalt load: weights 7309197488 20846793216
+12-18 01:41:03 basalt load: share ram 1111888944 14285727104
+12-18 01:41:04 basalt load: weights 7450756528 20846793216
+12-18 01:41:04 basalt load: share ram 1253447984 14285727104
+12-18 01:41:04 basalt load: weights 7576390176 20846793216
+12-18 01:41:04 basalt load: share ram 1379081632 14285727104
+12-18 01:41:04 basalt load: weights 7694945872 20846793216
+12-18 01:41:04 basalt load: share ram 1497637328 14285727104
+12-18 01:41:04 basalt load: weights 7832965936 20846793216
+12-18 01:41:04 basalt load: share ram 1635657392 14285727104
+12-18 01:41:05 basalt load: weights 7979833440 20846793216
+12-18 01:41:05 basalt load: share ram 1782524896 14285727104
+12-18 01:41:05 basalt load: weights 8123161968 20846793216
+12-18 01:41:05 basalt load: share ram 1925853424 14285727104
+12-18 01:41:05 basalt load: weights 8255873568 20846793216
+12-18 01:41:05 basalt load: share ram 2058565024 14285727104
+12-18 01:41:05 basalt load: weights 8385046192 20846793216
+12-18 01:41:05 basalt load: share ram 2187737648 14285727104
+12-18 01:41:06 basalt load: weights 8519527280 20846793216
+12-18 01:41:06 basalt load: share ram 2322218736 14285727104
+12-18 01:41:06 basalt load: weights 8648699904 20846793216
+12-18 01:41:06 basalt load: share ram 2451391360 14285727104
+12-18 01:41:06 basalt load: weights 8788489456 20846793216
+12-18 01:41:06 basalt load: share ram 2591180912 14285727104
+12-18 01:41:06 basalt load: weights 8924740032 20846793216
+12-18 01:41:06 basalt load: share ram 2727431488 14285727104
+12-18 01:41:07 basalt load: weights 9066299072 20846793216
+12-18 01:41:07 basalt load: share ram 2868990528 14285727104
+12-18 01:41:07 basalt load: weights 9209627600 20846793216
+12-18 01:41:07 basalt load: share ram 3012319056 14285727104
+12-18 01:41:07 basalt load: weights 9340569712 20846793216
+12-18 01:41:07 basalt load: share ram 3143261168 14285727104
+12-18 01:41:07 basalt load: weights 9483898240 20846793216
+12-18 01:41:07 basalt load: share ram 3286589696 14285727104
+12-18 01:41:08 basalt load: weights 9623687792 20846793216
+12-18 01:41:08 basalt load: share ram 3426379248 14285727104
+12-18 01:41:08 basalt load: weights 9759938368 20846793216
+12-18 01:41:08 basalt load: share ram 3562629824 14285727104
+12-18 01:41:08 basalt load: weights 9910344848 20846793216
+12-18 01:41:08 basalt load: share ram 3713036304 14285727104
+12-18 01:41:08 basalt load: weights 10048364912 20846793216
+12-18 01:41:08 basalt load: share ram 3851056368 14285727104
+12-18 01:41:09 basalt load: weights 10202310368 20846793216
+12-18 01:41:09 basalt load: share ram 4005001824 14285727104
+12-18 01:41:09 basalt load: weights 10349177872 20846793216
+12-18 01:41:09 basalt load: share ram 4151869328 14285727104
+12-18 01:41:09 basalt load: weights 10501353840 20846793216
+12-18 01:41:09 basalt load: share ram 4304045296 14285727104
+12-18 01:41:09 basalt load: weights 10648221344 20846793216
+12-18 01:41:09 basalt load: share ram 4450912800 14285727104
+12-18 01:41:10 basalt load: weights 10789780384 20846793216
+12-18 01:41:10 basalt load: share ram 4592471840 14285727104
+12-18 01:41:10 basalt load: weights 10934878400 20846793216
+12-18 01:41:10 basalt load: share ram 4737569856 14285727104
+12-18 01:41:10 basalt load: weights 11083515392 20846793216
+12-18 01:41:10 basalt load: share ram 4886206848 14285727104
+12-18 01:41:10 basalt load: weights 11219765968 20846793216
+12-18 01:41:10 basalt load: share ram 5022457424 14285727104
+12-18 01:41:11 basalt load: weights 11377250400 20846793216
+12-18 01:41:11 basalt load: share ram 5179941856 14285727104
+12-18 01:41:11 basalt load: weights 11520578928 20846793216
+12-18 01:41:11 basalt load: share ram 5323270384 14285727104
+12-18 01:41:11 basalt load: weights 11679832848 20846793216
+12-18 01:41:11 basalt load: share ram 5482524304 14285727104
+12-18 01:41:11 basalt load: weights 11817852912 20846793216
+12-18 01:41:11 basalt load: share ram 5620544368 14285727104
+12-18 01:41:12 basalt load: weights 11959411952 20846793216
+12-18 01:41:12 basalt load: share ram 5762103408 14285727104
+12-18 01:41:12 basalt load: weights 12122204848 20846793216
+12-18 01:41:12 basalt load: share ram 5924896304 14285727104
+12-18 01:41:12 basalt load: weights 12263763888 20846793216
+12-18 01:41:12 basalt load: share ram 6066455344 14285727104
+12-18 01:41:12 basalt load: weights 12415939856 20846793216
+12-18 01:41:12 basalt load: share ram 6218631312 14285727104
+12-18 01:41:13 basalt load: weights 12569885312 20846793216
+12-18 01:41:13 basalt load: share ram 6372576768 14285727104
+12-18 01:41:13 basalt load: weights 12718522304 20846793216
+12-18 01:41:13 basalt load: share ram 6521213760 14285727104
+12-18 01:41:13 basalt load: weights 12860081344 20846793216
+12-18 01:41:13 basalt load: share ram 6662772800 14285727104
+12-18 01:41:13 basalt load: weights 13005179360 20846793216
+12-18 01:41:13 basalt load: share ram 6807870816 14285727104
+12-18 01:41:14 basalt load: weights 13141429936 20846793216
+12-18 01:41:14 basalt load: share ram 6944121392 14285727104
+12-18 01:41:14 basalt load: weights 13286527952 20846793216
+12-18 01:41:14 basalt load: share ram 7089219408 14285727104
+12-18 01:41:14 basalt load: weights 13436934432 20846793216
+12-18 01:41:14 basalt load: share ram 7239625888 14285727104
+12-18 01:41:14 basalt load: weights 13580262960 20846793216
+12-18 01:41:14 basalt load: share ram 7382954416 14285727104
+12-18 01:41:15 basalt load: weights 13727130464 20846793216
+12-18 01:41:15 basalt load: share ram 7529821920 14285727104
+12-18 01:41:15 basalt load: weights 13872228480 20846793216
+12-18 01:41:15 basalt load: share ram 7674919936 14285727104
+12-18 01:41:15 basalt load: weights 14019095984 20846793216
+12-18 01:41:15 basalt load: share ram 7821787440 14285727104
+12-18 01:41:15 basalt load: weights 14158885536 20846793216
+12-18 01:41:15 basalt load: share ram 7961576992 14285727104
+12-18 01:41:16 basalt load: weights 14295136112 20846793216
+12-18 01:41:16 basalt load: share ram 8097827568 14285727104
+12-18 01:41:16 basalt load: weights 14440234128 20846793216
+12-18 01:41:16 basalt load: share ram 8242925584 14285727104
+12-18 01:41:16 basalt load: weights 14594179584 20846793216
+12-18 01:41:16 basalt load: share ram 8396871040 14285727104
+12-18 01:41:16 basalt load: weights 14741047088 20846793216
+12-18 01:41:16 basalt load: share ram 8543738544 14285727104
+12-18 01:41:17 basalt load: weights 14889684080 20846793216
+12-18 01:41:17 basalt load: share ram 8692375536 14285727104
+12-18 01:41:17 basalt load: weights 15033012608 20846793216
+12-18 01:41:17 basalt load: share ram 8835704064 14285727104
+12-18 01:41:17 basalt load: weights 15179880112 20846793216
+12-18 01:41:17 basalt load: share ram 8982571568 14285727104
+12-18 01:41:17 basalt load: weights 15319669664 20846793216
+12-18 01:41:17 basalt load: share ram 9122361120 14285727104
+12-18 01:41:18 basalt load: weights 15452381264 20846793216
+12-18 01:41:18 basalt load: share ram 9255072720 14285727104
+12-18 01:41:18 basalt load: weights 15593940304 20846793216
+12-18 01:41:18 basalt load: share ram 9396631760 14285727104
+12-18 01:41:18 basalt load: weights 15735499344 20846793216
+12-18 01:41:18 basalt load: share ram 9538190800 14285727104
+12-18 01:41:18 basalt load: weights 15873519408 20846793216
+12-18 01:41:18 basalt load: share ram 9676210864 14285727104
+12-18 01:41:19 basalt load: weights 16002692032 20846793216
+12-18 01:41:19 basalt load: share ram 9805383488 14285727104
+12-18 01:41:19 basalt load: weights 16138942608 20846793216
+12-18 01:41:19 basalt load: share ram 9941634064 14285727104
+12-18 01:41:19 basalt load: weights 16284040624 20846793216
+12-18 01:41:19 basalt load: share ram 10086732080 14285727104
+12-18 01:41:19 basalt load: weights 16409674272 20846793216
+12-18 01:41:19 basalt load: share ram 10212365728 14285727104
+12-18 01:41:20 basalt load: weights 16563619728 20846793216
+12-18 01:41:20 basalt load: share ram 10366311184 14285727104
+12-18 01:41:20 basalt load: weights 16694561840 20846793216
+12-18 01:41:20 basalt load: share ram 10497253296 14285727104
+12-18 01:41:20 basalt load: weights 16830812416 20846793216
+12-18 01:41:20 basalt load: share ram 10633503872 14285727104
+12-18 01:41:20 basalt load: weights 16963524016 20846793216
+12-18 01:41:20 basalt load: share ram 10766215472 14285727104
+12-18 01:41:21 basalt load: weights 17101544080 20846793216
+12-18 01:41:21 basalt load: share ram 10904235536 14285727104
+12-18 01:41:21 basalt load: weights 17241333632 20846793216
+12-18 01:41:21 basalt load: share ram 11044025088 14285727104
+12-18 01:41:21 basalt load: weights 17379353696 20846793216
+12-18 01:41:21 basalt load: share ram 11182045152 14285727104
+12-18 01:41:21 basalt load: weights 17522682224 20846793216
+12-18 01:41:21 basalt load: share ram 11325373680 14285727104
+12-18 01:41:22 basalt load: weights 17664241264 20846793216
+12-18 01:41:22 basalt load: share ram 11466932720 14285727104
+12-18 01:41:22 basalt load: weights 17800491840 20846793216
+12-18 01:41:22 basalt load: share ram 11603183296 14285727104
+12-18 01:41:22 basalt load: weights 17945589856 20846793216
+12-18 01:41:22 basalt load: share ram 11748281312 14285727104
+12-18 01:41:22 basalt load: weights 18080070944 20846793216
+12-18 01:41:22 basalt load: share ram 11882762400 14285727104
+12-18 01:41:23 basalt load: weights 18218091008 20846793216
+12-18 01:41:23 basalt load: share ram 12020782464 14285727104
+12-18 01:41:23 basalt load: weights 18350802608 20846793216
+12-18 01:41:23 basalt load: share ram 12153494064 14285727104
+12-18 01:41:23 basalt load: weights 18488822672 20846793216
+12-18 01:41:23 basalt load: share ram 12291514128 14285727104
+12-18 01:41:23 basalt load: weights 18644537616 20846793216
+12-18 01:41:23 basalt load: share ram 12447229072 14285727104
+12-18 01:41:24 basalt load: weights 18779018704 20846793216
+12-18 01:41:24 basalt load: share ram 12581710160 14285727104
+12-18 01:41:24 basalt load: weights 18920577744 20846793216
+12-18 01:41:24 basalt load: share ram 12723269200 14285727104
+12-18 01:41:24 basalt load: weights 19051519856 20846793216
+12-18 01:41:24 basalt load: share ram 12854211312 14285727104
+12-18 01:41:24 basalt load: weights 19189539920 20846793216
+12-18 01:41:24 basalt load: share ram 12992231376 14285727104
+12-18 01:41:25 basalt load: weights 19336407424 20846793216
+12-18 01:41:25 basalt load: share ram 13139098880 14285727104
+12-18 01:41:25 basalt load: weights 19492122368 20846793216
+12-18 01:41:25 basalt load: share ram 13294813824 14285727104
+12-18 01:41:25 basalt load: weights 19635450896 20846793216
+12-18 01:41:25 basalt load: share ram 13438142352 14285727104
+12-18 01:41:25 basalt load: weights 19785857376 20846793216
+12-18 01:41:25 basalt load: share ram 13588548832 14285727104
+12-18 01:41:26 basalt load: weights 19918568976 20846793216
+12-18 01:41:26 basalt load: share ram 13721260432 14285727104
+12-18 01:41:26 basalt load: weights 20065436480 20846793216
+12-18 01:41:26 basalt load: share ram 13868127936 14285727104
+12-18 01:41:26 basalt load: weights 20201687056 20846793216
+12-18 01:41:26 basalt load: share ram 14004378512 14285727104
+12-18 01:41:26 basalt load: weights 20332629168 20846793216
+12-18 01:41:26 basalt load: share ram 14135320624 14285727104
+12-18 01:41:27 basalt load: weights 20463571280 20846793216
+12-18 01:41:27 basalt load: share ram 14266262736 14285727104
+12-18 01:41:27 basalt load: share ram 14285727104 14285727104
+12-18 01:41:29 basalt load: weights 20483035648 20846793216
+12-18 01:41:29 basalt load: weights 20692750848 20846793216
+12-18 01:41:29 basalt load: share cuda0 6561066112 6561066112
+12-18 01:41:29 basalt: FileExpertSource: cache complement: allocation 0.0 s, registration 2.0 s, 18.12 GB read in the start's pass (unbuffered)
+12-18 01:41:29 basalt: FileExpertSource: mapped pinned cache complement ready: resident 17.55 GiB, pinned 17.55 GiB in 36 s; page-locked and mapped
+12-18 01:41:29 basalt: FileExpertSource: 2472 of the prompt path's 2472 lendable slots keep their experts in RAM too
+12-18 01:41:29 basalt generate: resident RAM mode: 17.55 GiB of experts in RAM (page-locked), 2472 in the GPU cache; adaptive swaps exchange them with the GPU cache (no file reads)
+12-18 01:41:29 basalt generate: prompt path lends at most 90% of the cache (100% of the expert bytes pinned)
+12-18 01:41:29 basalt serve: prompt chunk auto: 17408 tokens, a 384-slot ring
+12-18 01:41:29 basalt serve: the prompt path borrows 2207 CUDA0 cache slots (3.64 GiB)
+12-18 01:41:29 basalt hc: CUDA0: the hyper-connection read runs as staged (the norm per token and stream, the down projection's activations staged ahead by cp.async); checked bit for bit against the plain read on this card
+12-18 01:41:29 basalt verify: side branches at stream priority -5
+12-18 01:41:29 basalt verify: the MoE tail planned on the device
+12-18 01:41:29 basalt verify: the CPU pool warms its likeliest next-layer expert between doorbells
+12-18 01:41:29 basalt verify: window up to 2 tokens, 89.6 MiB of device buffers
+12-18 01:41:29 basalt generate: experts live in VRAM 4.1 GiB (24%), peer GPU 0.0 GiB (0%), RAM 12.8 GiB (76%), file (SSD) 0.0 GiB (0%); 16.9 GiB in all
+12-18 01:41:29 basalt serve: RAM 7.42 GiB free
+12-18 01:41:30 basalt verify: warning: fallback: glue off for the layer's experts (types 40 / 40)
+12-18 01:41:30 basalt verify: captured the 1-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:41:30 basalt verify: captured the 2-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:41:30 basalt serve: elastic KV: about 131072 cells fit in the 1 session (131072 at full context) before the expert cache reaches the 334 slots a prompt chunk needs
+12-18 01:41:30 basalt load: weights 20846793216 20846793216
+12-18 01:41:30 basalt serve: 283 MiB of VRAM free with everything loaded
+12-18 01:41:31 basalt serve: checkpoint pool: 14 checkpoints of 63.1 MiB and one for a save, 947 MiB page-locked
+12-18 01:41:31 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2472 -> 2472 slots, in 0.2 ms
+12-18 01:41:34 basalt serve: batch window graphs: +48 MiB, the expert cache 2472 -> 2444 slots, in 1.4 ms
+12-18 01:41:34 basalt verify: captured the 1-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:41:34 basalt verify: captured the 2-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:41:34 basalt batch: slot 0 takes 3868 tokens (copied in 0.0 ms)
+12-18 01:41:34 basalt serve: prompt 3868 tokens = 0 reused + 3868 read in 2634 ms (1468.4 tok/s), 4 generated in 79 ms (50.7 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:41:34 basalt serve: decode expert cache hit rate: 43.5% (557 hits / 1280 lookups)
+12-18 01:41:34 basalt serve: elastic KV: 16016 cells backed (+64 MiB), the expert cache 2444 -> 2403 slots, in 3.4 ms
+12-18 01:41:34 basalt: prompt experts on the fused flat NVFP4 kernels (GPU-grouped)
+12-18 01:41:41 basalt batch: slot 0 takes 15683 tokens (copied in 0.0 ms)
+12-18 01:41:41 basalt serve: prompt 15683 tokens = 0 reused + 15683 read in 7143 ms (2195.5 tok/s), 4 generated in 76 ms (52.7 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:41:41 basalt serve: decode expert cache hit rate: 52.7% (675 hits / 1280 lookups)
+12-18 01:41:41 basalt serve: elastic KV: 32036 cells backed (+112 MiB), the expert cache 2403 -> 2339 slots, in 5.9 ms
+12-18 01:41:56 basalt batch: slot 0 takes 31896 tokens (copied in 0.0 ms)
+12-18 01:41:56 basalt serve: prompt 31896 tokens = 0 reused + 31896 read in 14374 ms (2219.0 tok/s), 5 generated in 89 ms (56.3 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:41:56 basalt serve: decode expert cache hit rate: 59.8% (957 hits / 1600 lookups)
+12-18 01:41:56 basalt serve: elastic KV: 32036 -> 4368 cells backed, the expert cache 2339 -> 2339 slots, in 2.2 ms
+12-18 01:41:57 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:42:01 basalt serve: prompt 37 tokens = 0 reused + 37 read in 588 ms (62.9 tok/s), 300 generated in 4280 ms (70.1 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:42:01 basalt serve: decode expert cache hit rate: 85.7% (82310 hits / 96000 lookups)
+12-18 01:42:01 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 0.0 ms
+12-18 01:42:01 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:42:05 basalt serve: prompt 37 tokens = 32 reused + 5 read in 78 ms (63.8 tok/s), 300 generated in 4121 ms (72.8 tok/s), drafts accepted 0 of 0, 2 checkpoints
+12-18 01:42:05 basalt serve: decode expert cache hit rate: 90.1% (86513 hits / 96000 lookups)
+12-18 01:42:05 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 0.0 ms
+12-18 01:42:05 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:42:09 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (87.3 tok/s), 300 generated in 4129 ms (72.7 tok/s), drafts accepted 0 of 0, 2 checkpoints
+12-18 01:42:09 basalt serve: decode expert cache hit rate: 89.3% (85761 hits / 96000 lookups)
+12-18 01:42:09 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 0.6 ms
+12-18 01:42:10 basalt grammar: 1 windows checked, 0 masked resamples, 0.000 ms in grammar code (0.33 us/window)
+12-18 01:42:10 basalt batch: slot 0 takes 174 tokens (copied in 0.0 ms)
+12-18 01:42:11 basalt serve: prompt 174 tokens = 0 reused + 174 read in 817 ms (213.0 tok/s), 35 generated in 640 ms (54.7 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:42:11 basalt serve: decode expert cache hit rate: 52.7% (5901 hits / 11200 lookups)
+12-18 01:42:11 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 0.6 ms
+12-18 01:42:12 basalt batch: slot 0 takes 141 tokens (copied in 0.0 ms)
+12-18 01:42:15 basalt serve: prompt 141 tokens = 0 reused + 141 read in 742 ms (190.0 tok/s), 212 generated in 3304 ms (64.2 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:42:15 basalt serve: decode expert cache hit rate: 74.0% (50187 hits / 67840 lookups)
+12-18 01:42:15 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 17.2 ms
+12-18 01:42:16 basalt batch: slot 0 takes 98 tokens (copied in 0.0 ms)
+12-18 01:42:18 basalt serve: prompt 98 tokens = 0 reused + 98 read in 704 ms (139.2 tok/s), 151 generated in 2262 ms (66.8 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:42:18 basalt serve: decode expert cache hit rate: 79.0% (38192 hits / 48320 lookups)
+12-18 01:42:18 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 19.9 ms
+12-18 01:42:19 basalt batch: slot 0 takes 120 tokens (copied in 0.0 ms)
+12-18 01:42:25 basalt serve: prompt 120 tokens = 0 reused + 120 read in 735 ms (163.3 tok/s), 410 generated in 5961 ms (68.8 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:42:25 basalt serve: decode expert cache hit rate: 82.5% (108298 hits / 131200 lookups)
+12-18 01:42:25 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 13.0 ms
+12-18 01:42:26 basalt batch: slot 0 takes 111 tokens (copied in 0.0 ms)
+12-18 01:42:30 basalt batch adapt: window 2000: 28904 swaps in 630 rounds, VRAM hits 6.83 and CPU experts 1.50 per layer-window
+12-18 01:42:35 basalt serve: prompt 111 tokens = 0 reused + 111 read in 751 ms (147.9 tok/s), 628 generated in 9422 ms (66.7 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:42:35 basalt serve: decode expert cache hit rate: 79.0% (158852 hits / 200960 lookups)
+12-18 01:42:36 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 22.9 ms
+12-18 01:42:36 basalt batch: slot 0 takes 113 tokens (copied in 0.0 ms)
+12-18 01:42:41 basalt serve: prompt 113 tokens = 0 reused + 113 read in 746 ms (151.4 tok/s), 286 generated in 4255 ms (67.2 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:42:41 basalt serve: decode expert cache hit rate: 79.7% (72897 hits / 91520 lookups)
+12-18 01:42:41 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 19.6 ms
+12-18 01:42:42 basalt batch: slot 0 takes 172 tokens (copied in 0.0 ms)
+12-18 01:42:43 basalt serve: prompt 172 tokens = 0 reused + 172 read in 765 ms (224.9 tok/s), 90 generated in 1338 ms (67.3 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:42:43 basalt serve: decode expert cache hit rate: 78.0% (22471 hits / 28800 lookups)
+12-18 01:42:43 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 0.6 ms
+12-18 01:42:44 basalt batch: slot 0 takes 106 tokens (copied in 0.0 ms)
+12-18 01:42:57 basalt serve: prompt 106 tokens = 0 reused + 106 read in 677 ms (156.6 tok/s), 893 generated in 12929 ms (69.1 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:42:57 basalt serve: decode expert cache hit rate: 83.0% (237067 hits / 285760 lookups)
+12-18 01:42:57 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 0.6 ms
+12-18 01:42:58 basalt batch: slot 0 takes 114 tokens (copied in 0.0 ms)
+12-18 01:43:00 basalt serve: prompt 114 tokens = 0 reused + 114 read in 692 ms (164.8 tok/s), 184 generated in 2657 ms (69.3 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:43:00 basalt serve: decode expert cache hit rate: 83.0% (48874 hits / 58880 lookups)
+12-18 01:43:31 basalt: system: Linux, CUDA driver 13.4 / runtime 13.4
+12-18 01:43:31 basalt: gpus: RTX 5050 (nvidia-smi 0)
+12-18 01:43:32 basalt generate: experts NVFP4/NVFP4, layers 0-39: decode device-planned tail + grouped kernels, prefill MMQ, CPU tier dot
+12-18 01:43:33 basalt generate: PCIe probe: 6.7 GB/s host->device (best of 6.7 6.7 6.7 6.7) -> pcie_frac 0.18 (default 0.55)
+12-18 01:43:33 basalt generate: warning: this CPU has no AVX-512: the expert kernels run on AVX-2 (multi-token for the i-quant gate/up rows)
+12-18 01:43:33 basalt load: planning
+12-18 01:43:33 basalt generate: /models/Qwen4-35B-A3B-NVFP4.basalt experts (largest blob 1.77 MB), token embedding Q8_0 in mapped host memory (515 MiB, 0.3 s), its first 8192 rows in VRAM (17.0 MiB)
+12-18 01:43:33 basalt generate: profile /opt/basalt/data/profiles/qwen4exp-40x256.prof: 10240 ranked pairs, built for 10240 slots
+12-18 01:43:33 basalt generate: 124 MiB of weights from /models/Qwen4-35B-A3B-NVFP4.basalt laid out in 0.0 s (414 tensors skipped: served from the source tensors)
+12-18 01:43:33 basalt hc8: 162 hyper-connection matrices held only as 8-bit copies (347 MiB of copies) in 0.0 s
+12-18 01:43:33 basalt generate: 250 native projection matrices, 1099.22 MiB of weights, in 0.0 s
+12-18 01:43:33 basalt generate: the SSD is kept awake while rows are read: one page of the table after 40 ms without a read, until 60 s after the last request 
+12-18 01:43:33 basalt generate: PLE on, table 160003584 rows of /models/Qwen4-35B-A3B-NVFP4.basalt
+12-18 01:43:33 basalt generate: --batch: slot 0 on CUDA0 is the solo session (0.07 GiB)
+12-18 01:43:33 basalt generate: --batch: 1 slot sessions on CUDA0 (0.00 GiB in all); 5.07 GiB free
+12-18 01:43:33 basalt load: kv slot cuda0 117829120 131072 1044770304
+12-18 01:43:33 basalt generate: --batch 1: 0.06 GiB of KV cache and state per slot (131072 tokens), 0.06 GiB in all; the slots beyond the solo one take 0.00 GiB of VRAM on CUDA0 that the expert cache would otherwise hold
+12-18 01:43:34 basalt generate: native head: Q8_0, 540344320 bytes, in 0.0 s
+12-18 01:43:34 basalt generate: GPU 0: NVIDIA GeForce RTX 5050, compute capability 12.0
+12-18 01:43:34 basalt generate: experts via mmap (--mmap-experts)
+12-18 01:43:34 basalt hc8: 8-bit hyper-connection copies, 347 MiB of VRAM
+12-18 01:43:35 basalt generate: expert cache auto: 4.50 GiB free, 256 MiB reserved (+0 MiB for the draft head, +184 MiB for what loads after) -> 2469 slots
+12-18 01:43:35 basalt generate: elastic KV: 4096 cells backed per session, the other 0.86 GiB of KV are the expert cache's last 524 slots until a request needs them
+12-18 01:43:35 basalt generate: expert cache 2469 slots, 4.07 GiB of VRAM; policy is
+12-18 01:43:35 basalt generate: the GPU computes the experts in the cache; it rounds differently from the CPU,
+12-18 01:43:35                  so a reply can differ slightly from a run without the cache (same quality).
+12-18 01:43:35                  PROFILE, ranked by routing frequency, no eviction.
+12-18 01:43:35 basalt generate: pre-filled 2469 of 2469 slots from the profile (4369 MB, read in the start's pass; slot 0 verified after it)
+12-18 01:43:35 basalt generate: R4 hit path ON - resident experts are computed on the GPU
+12-18 01:43:35 basalt generate: session is up (engine 0.6.2)
+12-18 01:43:35 basalt generate: token graph hit path: 2469 resident experts, decided on the device
+12-18 01:43:36 basalt generate: 5 expert-pool workers + the host thread
+12-18 01:43:36 basalt: FileExpertSource: allocating 17.55 GiB page-locked cache complement
+12-18 01:43:36 basalt: FileExpertSource: 384 free places for the adaptive swaps (1 blob sizes, 650 MiB)
+12-18 01:43:36 basalt load: total 20846793216
+12-18 01:43:36 basalt load: weights 0 20846793216
+12-18 01:43:36 basalt load: share cuda0 0 6555757648
+12-18 01:43:36 basalt load: share ram 0 14291035568
+12-18 01:43:36 basalt load: stages cuda0 ram
+12-18 01:43:36 basalt load: into cuda0
+12-18 01:43:36 basalt load: weights 61054976 20846793216
+12-18 01:43:36 basalt load: share cuda0 10723328 6555757648
+12-18 01:43:36 basalt load: weights 203325440 20846793216
+12-18 01:43:36 basalt load: share cuda0 18776064 6555757648
+12-18 01:43:36 basalt load: weights 414326912 20846793216
+12-18 01:43:36 basalt load: share cuda0 78782592 6555757648
+12-18 01:43:37 basalt load: weights 607389056 20846793216
+12-18 01:43:37 basalt load: share cuda0 104072576 6555757648
+12-18 01:43:37 basalt load: weights 795243008 20846793216
+12-18 01:43:37 basalt load: share cuda0 254898688 6555757648
+12-18 01:43:37 basalt load: weights 984478208 20846793216
+12-18 01:43:37 basalt load: share cuda0 444133888 6555757648
+12-18 01:43:37 basalt load: weights 1183175168 20846793216
+12-18 01:43:37 basalt load: share cuda0 642830848 6555757648
+12-18 01:43:38 basalt load: weights 1371550208 20846793216
+12-18 01:43:38 basalt load: share cuda0 831205888 6555757648
+12-18 01:43:38 basalt load: weights 1547022848 20846793216
+12-18 01:43:38 basalt load: share cuda0 1006678528 6555757648
+12-18 01:43:38 basalt load: weights 1743999488 20846793216
+12-18 01:43:38 basalt load: share cuda0 1203655168 6555757648
+12-18 01:43:38 basalt load: weights 1907020288 20846793216
+12-18 01:43:38 basalt load: share cuda0 1366675968 6555757648
+12-18 01:43:39 basalt load: weights 2108346880 20846793216
+12-18 01:43:39 basalt load: share cuda0 1568002560 6555757648
+12-18 01:43:39 basalt load: weights 2294665744 20846793216
+12-18 01:43:39 basalt load: share cuda0 1754321424 6555757648
+12-18 01:43:39 basalt load: weights 2503268080 20846793216
+12-18 01:43:39 basalt load: share cuda0 1962923760 6555757648
+12-18 01:43:39 basalt load: weights 2689064320 20846793216
+12-18 01:43:39 basalt load: share cuda0 2148720000 6555757648
+12-18 01:43:40 basalt load: weights 2874860560 20846793216
+12-18 01:43:40 basalt load: share cuda0 2334516240 6555757648
+12-18 01:43:40 basalt load: weights 3060656800 20846793216
+12-18 01:43:40 basalt load: share cuda0 2520312480 6555757648
+12-18 01:43:40 basalt load: weights 3248222528 20846793216
+12-18 01:43:40 basalt load: share cuda0 2707878208 6555757648
+12-18 01:43:40 basalt load: weights 3434018768 20846793216
+12-18 01:43:40 basalt load: share cuda0 2893674448 6555757648
+12-18 01:43:41 basalt load: weights 3621584496 20846793216
+12-18 01:43:41 basalt load: share cuda0 3081240176 6555757648
+12-18 01:43:41 basalt load: weights 3810919712 20846793216
+12-18 01:43:41 basalt load: share cuda0 3270575392 6555757648
+12-18 01:43:41 basalt load: weights 3996715952 20846793216
+12-18 01:43:41 basalt load: share cuda0 3456371632 6555757648
+12-18 01:43:41 basalt load: weights 4177203728 20846793216
+12-18 01:43:41 basalt load: share cuda0 3636859408 6555757648
+12-18 01:43:42 basalt load: weights 4362999968 20846793216
+12-18 01:43:42 basalt load: share cuda0 3822655648 6555757648
+12-18 01:43:42 basalt load: weights 4548796208 20846793216
+12-18 01:43:42 basalt load: share cuda0 4008451888 6555757648
+12-18 01:43:42 basalt load: weights 4734592448 20846793216
+12-18 01:43:42 basalt load: share cuda0 4194248128 6555757648
+12-18 01:43:42 basalt load: weights 4920388688 20846793216
+12-18 01:43:42 basalt load: share cuda0 4380044368 6555757648
+12-18 01:43:43 basalt load: weights 5106184928 20846793216
+12-18 01:43:43 basalt load: share cuda0 4565840608 6555757648
+12-18 01:43:43 basalt load: weights 5291981168 20846793216
+12-18 01:43:43 basalt load: share cuda0 4751636848 6555757648
+12-18 01:43:43 basalt load: weights 5477777408 20846793216
+12-18 01:43:43 basalt load: share cuda0 4937433088 6555757648
+12-18 01:43:43 basalt load: weights 5665343136 20846793216
+12-18 01:43:43 basalt load: share cuda0 5124998816 6555757648
+12-18 01:43:44 basalt load: weights 5851139376 20846793216
+12-18 01:43:44 basalt load: share cuda0 5310795056 6555757648
+12-18 01:43:44 basalt load: weights 6036935616 20846793216
+12-18 01:43:44 basalt load: share cuda0 5496591296 6555757648
+12-18 01:43:44 basalt load: weights 6222731856 20846793216
+12-18 01:43:44 basalt load: share cuda0 5682387536 6555757648
+12-18 01:43:44 basalt load: weights 6408528096 20846793216
+12-18 01:43:44 basalt load: share cuda0 5868183776 6555757648
+12-18 01:43:45 basalt load: weights 6594324336 20846793216
+12-18 01:43:45 basalt load: share cuda0 6053980016 6555757648
+12-18 01:43:45 basalt load: into ram
+12-18 01:43:45 basalt loader: the cards' share is read (5.77 GiB in 9.1 s); RAM next
+12-18 01:43:45 basalt load: weights 6771273136 20846793216
+12-18 01:43:45 basalt load: share ram 579273056 14291035568
+12-18 01:43:45 basalt load: weights 6907523712 20846793216
+12-18 01:43:45 basalt load: share ram 715523632 14291035568
+12-18 01:43:45 basalt load: weights 7040235312 20846793216
+12-18 01:43:45 basalt load: share ram 848235232 14291035568
+12-18 01:43:46 basalt load: weights 7178255376 20846793216
+12-18 01:43:46 basalt load: share ram 986255296 14291035568
+12-18 01:43:46 basalt load: weights 7312736464 20846793216
+12-18 01:43:46 basalt load: share ram 1120736384 14291035568
+12-18 01:43:46 basalt load: weights 7452526016 20846793216
+12-18 01:43:46 basalt load: share ram 1260525936 14291035568
+12-18 01:43:46 basalt load: weights 7578159664 20846793216
+12-18 01:43:46 basalt load: share ram 1386159584 14291035568
+12-18 01:43:47 basalt load: weights 7694945872 20846793216
+12-18 01:43:47 basalt load: share ram 1502945792 14291035568
+12-18 01:43:47 basalt load: weights 7832965936 20846793216
+12-18 01:43:47 basalt load: share ram 1640965856 14291035568
+12-18 01:43:47 basalt load: weights 7979833440 20846793216
+12-18 01:43:47 basalt load: share ram 1787833360 14291035568
+12-18 01:43:47 basalt load: weights 8123161968 20846793216
+12-18 01:43:47 basalt load: share ram 1931161888 14291035568
+12-18 01:43:48 basalt load: weights 8254104080 20846793216
+12-18 01:43:48 basalt load: share ram 2062104000 14291035568
+12-18 01:43:48 basalt load: weights 8383276704 20846793216
+12-18 01:43:48 basalt load: share ram 2191276624 14291035568
+12-18 01:43:48 basalt load: weights 8521296768 20846793216
+12-18 01:43:48 basalt load: share ram 2329296688 14291035568
+12-18 01:43:48 basalt load: weights 8654008368 20846793216
+12-18 01:43:48 basalt load: share ram 2462008288 14291035568
+12-18 01:43:49 basalt load: weights 8793797920 20846793216
+12-18 01:43:49 basalt load: share ram 2601797840 14291035568
+12-18 01:43:49 basalt load: weights 8931817984 20846793216
+12-18 01:43:49 basalt load: share ram 2739817904 14291035568
+12-18 01:43:49 basalt load: weights 9078685488 20846793216
+12-18 01:43:49 basalt load: share ram 2886685408 14291035568
+12-18 01:43:49 basalt load: weights 9216705552 20846793216
+12-18 01:43:49 basalt load: share ram 3024705472 14291035568
+12-18 01:43:50 basalt load: weights 9349417152 20846793216
+12-18 01:43:50 basalt load: share ram 3157417072 14291035568
+12-18 01:43:50 basalt load: weights 9492745680 20846793216
+12-18 01:43:50 basalt load: share ram 3300745600 14291035568
+12-18 01:43:50 basalt load: weights 9630765744 20846793216
+12-18 01:43:50 basalt load: share ram 3438765664 14291035568
+12-18 01:43:50 basalt load: weights 9772324784 20846793216
+12-18 01:43:50 basalt load: share ram 3580324704 14291035568
+12-18 01:43:51 basalt load: weights 9917422800 20846793216
+12-18 01:43:51 basalt load: share ram 3725422720 14291035568
+12-18 01:43:51 basalt load: weights 10057212352 20846793216
+12-18 01:43:51 basalt load: share ram 3865212272 14291035568
+12-18 01:43:51 basalt load: weights 10212927296 20846793216
+12-18 01:43:51 basalt load: share ram 4020927216 14291035568
+12-18 01:43:51 basalt load: weights 10356255824 20846793216
+12-18 01:43:51 basalt load: share ram 4164255744 14291035568
+12-18 01:43:52 basalt load: weights 10510201280 20846793216
+12-18 01:43:52 basalt load: share ram 4318201200 14291035568
+12-18 01:43:52 basalt load: weights 10658838272 20846793216
+12-18 01:43:52 basalt load: share ram 4466838192 14291035568
+12-18 01:43:52 basalt load: weights 10800397312 20846793216
+12-18 01:43:52 basalt load: share ram 4608397232 14291035568
+12-18 01:43:52 basalt load: weights 10945495328 20846793216
+12-18 01:43:52 basalt load: share ram 4753495248 14291035568
+12-18 01:43:53 basalt load: weights 11094132320 20846793216
+12-18 01:43:53 basalt load: share ram 4902132240 14291035568
+12-18 01:43:53 basalt load: weights 11228613408 20846793216
+12-18 01:43:53 basalt load: share ram 5036613328 14291035568
+12-18 01:43:53 basalt load: weights 11389636816 20846793216
+12-18 01:43:53 basalt load: share ram 5197636736 14291035568
+12-18 01:43:54 basalt load: weights 11532965344 20846793216
+12-18 01:43:54 basalt load: share ram 5340965264 14291035568
+12-18 01:43:54 basalt load: weights 11686910800 20846793216
+12-18 01:43:54 basalt load: share ram 5494910720 14291035568
+12-18 01:43:54 basalt load: weights 11828469840 20846793216
+12-18 01:43:54 basalt load: share ram 5636469760 14291035568
+12-18 01:43:54 basalt load: weights 11968259392 20846793216
+12-18 01:43:54 basalt load: share ram 5776259312 14291035568
+12-18 01:43:55 basalt load: weights 12127513312 20846793216
+12-18 01:43:55 basalt load: share ram 5935513232 14291035568
+12-18 01:43:55 basalt load: weights 12277919792 20846793216
+12-18 01:43:55 basalt load: share ram 6085919712 14291035568
+12-18 01:43:55 basalt load: weights 12426556784 20846793216
+12-18 01:43:55 basalt load: share ram 6234556704 14291035568
+12-18 01:43:55 basalt load: weights 12584041216 20846793216
+12-18 01:43:55 basalt load: share ram 6392041136 14291035568
+12-18 01:43:56 basalt load: weights 12739756160 20846793216
+12-18 01:43:56 basalt load: share ram 6547756080 14291035568
+12-18 01:43:56 basalt load: weights 12876006736 20846793216
+12-18 01:43:56 basalt load: share ram 6684006656 14291035568
+12-18 01:43:56 basalt load: weights 13019335264 20846793216
+12-18 01:43:56 basalt load: share ram 6827335184 14291035568
+12-18 01:43:56 basalt load: weights 13159124816 20846793216
+12-18 01:43:56 basalt load: share ram 6967124736 14291035568
+12-18 01:43:57 basalt load: weights 13307761808 20846793216
+12-18 01:43:57 basalt load: share ram 7115761728 14291035568
+12-18 01:43:57 basalt load: weights 13452859824 20846793216
+12-18 01:43:57 basalt load: share ram 7260859744 14291035568
+12-18 01:43:57 basalt load: weights 13594418864 20846793216
+12-18 01:43:57 basalt load: share ram 7402418784 14291035568
+12-18 01:43:57 basalt load: weights 13743055856 20846793216
+12-18 01:43:57 basalt load: share ram 7551055776 14291035568
+12-18 01:43:58 basalt load: weights 13893462336 20846793216
+12-18 01:43:58 basalt load: share ram 7701462256 14291035568
+12-18 01:43:58 basalt load: weights 14042099328 20846793216
+12-18 01:43:58 basalt load: share ram 7850099248 14291035568
+12-18 01:43:58 basalt load: weights 14176580416 20846793216
+12-18 01:43:58 basalt load: share ram 7984580336 14291035568
+12-18 01:43:58 basalt load: weights 14312830992 20846793216
+12-18 01:43:58 basalt load: share ram 8120830912 14291035568
+12-18 01:43:59 basalt load: weights 14463237472 20846793216
+12-18 01:43:59 basalt load: share ram 8271237392 14291035568
+12-18 01:43:59 basalt load: weights 14613643952 20846793216
+12-18 01:43:59 basalt load: share ram 8421643872 14291035568
+12-18 01:43:59 basalt load: weights 14762280944 20846793216
+12-18 01:43:59 basalt load: share ram 8570280864 14291035568
+12-18 01:43:59 basalt load: weights 14912687424 20846793216
+12-18 01:43:59 basalt load: share ram 8720687344 14291035568
+12-18 01:44:00 basalt load: weights 15052476976 20846793216
+12-18 01:44:00 basalt load: share ram 8860476896 14291035568
+12-18 01:44:00 basalt load: weights 15192266528 20846793216
+12-18 01:44:00 basalt load: share ram 9000266448 14291035568
+12-18 01:44:00 basalt load: weights 15333825568 20846793216
+12-18 01:44:00 basalt load: share ram 9141825488 14291035568
+12-18 01:44:00 basalt load: weights 15473615120 20846793216
+12-18 01:44:00 basalt load: share ram 9281615040 14291035568
+12-18 01:44:01 basalt load: weights 15609865696 20846793216
+12-18 01:44:01 basalt load: share ram 9417865616 14291035568
+12-18 01:44:01 basalt load: weights 15753194224 20846793216
+12-18 01:44:01 basalt load: share ram 9561194144 14291035568
+12-18 01:44:01 basalt load: weights 15887675312 20846793216
+12-18 01:44:01 basalt load: share ram 9695675232 14291035568
+12-18 01:44:01 basalt load: weights 16018617424 20846793216
+12-18 01:44:01 basalt load: share ram 9826617344 14291035568
+12-18 01:44:02 basalt load: weights 16154868000 20846793216
+12-18 01:44:02 basalt load: share ram 9962867920 14291035568
+12-18 01:44:02 basalt load: weights 16299966016 20846793216
+12-18 01:44:02 basalt load: share ram 10107965936 14291035568
+12-18 01:44:02 basalt load: weights 16427369152 20846793216
+12-18 01:44:02 basalt load: share ram 10235369072 14291035568
+12-18 01:44:02 basalt load: weights 16579545120 20846793216
+12-18 01:44:02 basalt load: share ram 10387545040 14291035568
+12-18 01:44:03 basalt load: weights 16710487232 20846793216
+12-18 01:44:03 basalt load: share ram 10518487152 14291035568
+12-18 01:44:03 basalt load: weights 16843198832 20846793216
+12-18 01:44:03 basalt load: share ram 10651198752 14291035568
+12-18 01:44:03 basalt load: weights 16975910432 20846793216
+12-18 01:44:03 basalt load: share ram 10783910352 14291035568
+12-18 01:44:03 basalt load: weights 17113930496 20846793216
+12-18 01:44:03 basalt load: share ram 10921930416 14291035568
+12-18 01:44:04 basalt load: weights 17257259024 20846793216
+12-18 01:44:04 basalt load: share ram 11065258944 14291035568
+12-18 01:44:04 basalt load: weights 17386431648 20846793216
+12-18 01:44:04 basalt load: share ram 11194431568 14291035568
+12-18 01:44:04 basalt load: weights 17531529664 20846793216
+12-18 01:44:04 basalt load: share ram 11339529584 14291035568
+12-18 01:44:04 basalt load: weights 17676627680 20846793216
+12-18 01:44:04 basalt load: share ram 11484627600 14291035568
+12-18 01:44:05 basalt load: weights 17818186720 20846793216
+12-18 01:44:05 basalt load: share ram 11626186640 14291035568
+12-18 01:44:05 basalt load: weights 17965054224 20846793216
+12-18 01:44:05 basalt load: share ram 11773054144 14291035568
+12-18 01:44:05 basalt load: weights 18099535312 20846793216
+12-18 01:44:05 basalt load: share ram 11907535232 14291035568
+12-18 01:44:05 basalt load: weights 18239324864 20846793216
+12-18 01:44:05 basalt load: share ram 12047324784 14291035568
+12-18 01:44:06 basalt load: weights 18368497488 20846793216
+12-18 01:44:06 basalt load: share ram 12176497408 14291035568
+12-18 01:44:06 basalt load: weights 18508287040 20846793216
+12-18 01:44:06 basalt load: share ram 12316286960 14291035568
+12-18 01:44:06 basalt load: weights 18658693520 20846793216
+12-18 01:44:06 basalt load: share ram 12466693440 14291035568
+12-18 01:44:06 basalt load: weights 18794944096 20846793216
+12-18 01:44:06 basalt load: share ram 12602944016 14291035568
+12-18 01:44:07 basalt load: weights 18931194672 20846793216
+12-18 01:44:07 basalt load: share ram 12739194592 14291035568
+12-18 01:44:07 basalt load: weights 19069214736 20846793216
+12-18 01:44:07 basalt load: share ram 12877214656 14291035568
+12-18 01:44:07 basalt load: weights 19205465312 20846793216
+12-18 01:44:07 basalt load: share ram 13013465232 14291035568
+12-18 01:44:07 basalt load: weights 19352332816 20846793216
+12-18 01:44:07 basalt load: share ram 13160332736 14291035568
+12-18 01:44:08 basalt load: weights 19504508784 20846793216
+12-18 01:44:08 basalt load: share ram 13312508704 14291035568
+12-18 01:44:08 basalt load: weights 19651376288 20846793216
+12-18 01:44:08 basalt load: share ram 13459376208 14291035568
+12-18 01:44:08 basalt load: weights 19794704816 20846793216
+12-18 01:44:08 basalt load: share ram 13602704736 14291035568
+12-18 01:44:08 basalt load: weights 19936263856 20846793216
+12-18 01:44:08 basalt load: share ram 13744263776 14291035568
+12-18 01:44:09 basalt load: weights 20077822896 20846793216
+12-18 01:44:09 basalt load: share ram 13885822816 14291035568
+12-18 01:44:09 basalt load: weights 20217612448 20846793216
+12-18 01:44:09 basalt load: share ram 14025612368 14291035568
+12-18 01:44:09 basalt load: weights 20352093536 20846793216
+12-18 01:44:09 basalt load: share ram 14160093456 14291035568
+12-18 01:44:09 basalt load: share ram 14291035568 14291035568
+12-18 01:44:10 basalt load: weights 20483035648 20846793216
+12-18 01:44:10 basalt load: weights 20692488704 20846793216
+12-18 01:44:10 basalt load: share cuda0 6555757648 6555757648
+12-18 01:44:10 basalt: FileExpertSource: cache complement: allocation 0.0 s, registration 0.8 s, 18.12 GB read in the start's pass (unbuffered)
+12-18 01:44:10 basalt: FileExpertSource: mapped pinned cache complement ready: resident 17.55 GiB, pinned 17.55 GiB in 35 s; page-locked and mapped
+12-18 01:44:10 basalt: FileExpertSource: 2469 of the prompt path's 2469 lendable slots keep their experts in RAM too
+12-18 01:44:10 basalt generate: resident RAM mode: 17.55 GiB of experts in RAM (page-locked), 2469 in the GPU cache; adaptive swaps exchange them with the GPU cache (no file reads)
+12-18 01:44:10 basalt generate: prompt path lends at most 90% of the cache (100% of the expert bytes pinned)
+12-18 01:44:10 basalt serve: prompt chunk auto: 17408 tokens, a 384-slot ring
+12-18 01:44:10 basalt serve: the prompt path borrows 2207 CUDA0 cache slots (3.64 GiB)
+12-18 01:44:11 basalt hc: CUDA0: the hyper-connection read runs as staged (the norm per token and stream, the down projection's activations staged ahead by cp.async); checked bit for bit against the plain read on this card
+12-18 01:44:11 basalt verify: side branches at stream priority -5
+12-18 01:44:11 basalt verify: the MoE tail planned on the device
+12-18 01:44:11 basalt verify: the CPU pool warms its likeliest next-layer expert between doorbells
+12-18 01:44:11 basalt verify: window up to 2 tokens, 89.6 MiB of device buffers
+12-18 01:44:11 basalt generate: experts live in VRAM 4.1 GiB (24%), peer GPU 0.0 GiB (0%), RAM 12.8 GiB (76%), file (SSD) 0.0 GiB (0%); 16.9 GiB in all
+12-18 01:44:11 basalt serve: RAM 7.30 GiB free
+12-18 01:44:11 basalt verify: warning: fallback: glue off for the layer's experts (types 40 / 40)
+12-18 01:44:11 basalt verify: captured the 1-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:44:11 basalt verify: captured the 2-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:44:11 basalt serve: elastic KV: about 131072 cells fit in the 1 session (131072 at full context) before the expert cache reaches the 334 slots a prompt chunk needs
+12-18 01:44:11 basalt load: weights 20846793216 20846793216
+12-18 01:44:11 basalt serve: 292 MiB of VRAM free with everything loaded
+12-18 01:44:12 basalt serve: checkpoint pool: 14 checkpoints of 63.1 MiB and one for a save, 947 MiB page-locked
+12-18 01:44:13 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2469 -> 2469 slots, in 0.0 ms
+12-18 01:44:15 basalt serve: batch window graphs: +48 MiB, the expert cache 2469 -> 2441 slots, in 1.5 ms
+12-18 01:44:15 basalt verify: captured the 1-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:44:15 basalt verify: captured the 2-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:44:15 basalt batch: slot 0 takes 3868 tokens (copied in 0.0 ms)
+12-18 01:44:15 basalt serve: prompt 3868 tokens = 0 reused + 3868 read in 2568 ms (1506.4 tok/s), 4 generated in 79 ms (50.5 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:44:15 basalt serve: decode expert cache hit rate: 43.4% (555 hits / 1280 lookups)
+12-18 01:44:15 basalt serve: elastic KV: 16016 cells backed (+64 MiB), the expert cache 2441 -> 2407 slots, in 2.8 ms
+12-18 01:44:15 basalt: prompt experts on the fused flat NVFP4 kernels (GPU-grouped)
+12-18 01:44:22 basalt batch: slot 0 takes 15683 tokens (copied in 0.0 ms)
+12-18 01:44:22 basalt serve: prompt 15683 tokens = 0 reused + 15683 read in 7113 ms (2204.7 tok/s), 4 generated in 76 ms (52.3 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:44:22 basalt serve: decode expert cache hit rate: 52.6% (673 hits / 1280 lookups)
+12-18 01:44:23 basalt serve: elastic KV: 32036 cells backed (+112 MiB), the expert cache 2407 -> 2341 slots, in 6.1 ms
+12-18 01:44:37 basalt batch: slot 0 takes 31896 tokens (copied in 0.0 ms)
+12-18 01:44:37 basalt serve: prompt 31896 tokens = 0 reused + 31896 read in 14373 ms (2219.2 tok/s), 7 generated in 130 ms (54.0 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:44:37 basalt serve: decode expert cache hit rate: 56.9% (1274 hits / 2240 lookups)
+12-18 01:44:37 basalt serve: elastic KV: 32036 -> 4368 cells backed, the expert cache 2341 -> 2341 slots, in 2.7 ms
+12-18 01:44:38 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:44:42 basalt serve: prompt 37 tokens = 0 reused + 37 read in 592 ms (62.5 tok/s), 300 generated in 4273 ms (70.2 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:44:42 basalt serve: decode expert cache hit rate: 85.6% (82190 hits / 96000 lookups)
+12-18 01:44:42 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2443 -> 2443 slots, in 0.0 ms
+12-18 01:44:42 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:44:46 basalt serve: prompt 37 tokens = 32 reused + 5 read in 81 ms (61.9 tok/s), 300 generated in 4150 ms (72.3 tok/s), drafts accepted 0 of 0, 2 checkpoints
+12-18 01:44:46 basalt serve: decode expert cache hit rate: 89.0% (85446 hits / 96000 lookups)
+12-18 01:44:46 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 3.6 ms
+12-18 01:44:46 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:44:50 basalt serve: prompt 37 tokens = 36 reused + 1 read in 15 ms (67.1 tok/s), 300 generated in 4102 ms (73.1 tok/s), drafts accepted 0 of 0, 2 checkpoints
+12-18 01:44:50 basalt serve: decode expert cache hit rate: 90.4% (86807 hits / 96000 lookups)
+12-18 01:44:50 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 5.0 ms
+12-18 01:44:51 basalt grammar: 1 windows checked, 0 masked resamples, 0.000 ms in grammar code (0.11 us/window)
+12-18 01:44:51 basalt batch: slot 0 takes 174 tokens (copied in 0.0 ms)
+12-18 01:44:52 basalt serve: prompt 174 tokens = 0 reused + 174 read in 803 ms (216.7 tok/s), 35 generated in 635 ms (55.1 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:44:52 basalt serve: decode expert cache hit rate: 52.9% (5925 hits / 11200 lookups)
+12-18 01:44:52 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 0.6 ms
+12-18 01:44:53 basalt batch: slot 0 takes 141 tokens (copied in 0.0 ms)
+12-18 01:44:56 basalt serve: prompt 141 tokens = 0 reused + 141 read in 728 ms (193.7 tok/s), 229 generated in 3577 ms (64.0 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:44:56 basalt serve: decode expert cache hit rate: 74.0% (54223 hits / 73280 lookups)
+12-18 01:44:56 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 16.4 ms
+12-18 01:44:57 basalt batch: slot 0 takes 98 tokens (copied in 0.0 ms)
+12-18 01:44:59 basalt serve: prompt 98 tokens = 0 reused + 98 read in 701 ms (139.8 tok/s), 153 generated in 2294 ms (66.7 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:44:59 basalt serve: decode expert cache hit rate: 79.4% (38873 hits / 48960 lookups)
+12-18 01:45:00 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 0.6 ms
+12-18 01:45:00 basalt batch: slot 0 takes 120 tokens (copied in 0.0 ms)
+12-18 01:45:07 basalt serve: prompt 120 tokens = 0 reused + 120 read in 717 ms (167.4 tok/s), 476 generated in 6921 ms (68.8 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:45:07 basalt serve: decode expert cache hit rate: 82.6% (125805 hits / 152320 lookups)
+12-18 01:45:07 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 18.9 ms
+12-18 01:45:08 basalt batch: slot 0 takes 111 tokens (copied in 0.0 ms)
+12-18 01:45:11 basalt batch adapt: window 2000: 28641 swaps in 631 rounds, VRAM hits 6.83 and CPU experts 1.49 per layer-window
+12-18 01:45:14 basalt serve: prompt 111 tokens = 0 reused + 111 read in 758 ms (146.5 tok/s), 424 generated in 6266 ms (67.7 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:45:14 basalt serve: decode expert cache hit rate: 80.8% (109629 hits / 135680 lookups)
+12-18 01:45:15 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 0.6 ms
+12-18 01:45:15 basalt batch: slot 0 takes 113 tokens (copied in 0.0 ms)
+12-18 01:45:20 basalt serve: prompt 113 tokens = 0 reused + 113 read in 725 ms (155.8 tok/s), 286 generated in 4275 ms (66.9 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:45:20 basalt serve: decode expert cache hit rate: 79.4% (72629 hits / 91520 lookups)
+12-18 01:45:20 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 0.6 ms
+12-18 01:45:21 basalt batch: slot 0 takes 172 tokens (copied in 0.0 ms)
+12-18 01:45:22 basalt serve: prompt 172 tokens = 0 reused + 172 read in 747 ms (230.4 tok/s), 90 generated in 1341 ms (67.1 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:45:22 basalt serve: decode expert cache hit rate: 78.0% (22458 hits / 28800 lookups)
+12-18 01:45:22 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 16.5 ms
+12-18 01:45:23 basalt batch: slot 0 takes 106 tokens (copied in 0.0 ms)
+12-18 01:45:36 basalt serve: prompt 106 tokens = 0 reused + 106 read in 688 ms (154.1 tok/s), 905 generated in 13108 ms (69.0 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:45:36 basalt serve: decode expert cache hit rate: 82.9% (240089 hits / 289600 lookups)
+12-18 01:45:36 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2445 -> 2445 slots, in 0.6 ms
+12-18 01:45:37 basalt batch: slot 0 takes 114 tokens (copied in 0.0 ms)
+12-18 01:45:40 basalt serve: prompt 114 tokens = 0 reused + 114 read in 714 ms (159.7 tok/s), 203 generated in 3007 ms (67.5 tok/s), drafts accepted 0 of 0, 1 checkpoints
+12-18 01:45:40 basalt serve: decode expert cache hit rate: 80.4% (52214 hits / 64960 lookups)
+12-18 01:46:13 basalt: system: Linux, CUDA driver 13.4 / runtime 13.4
+12-18 01:46:13 basalt: gpus: RTX 5050 (nvidia-smi 0)
+12-18 01:46:13 basalt generate: experts NVFP4/NVFP4, layers 0-39: decode device-planned tail + grouped kernels, prefill MMQ, CPU tier dot
+12-18 01:46:14 basalt generate: PCIe probe: 6.7 GB/s host->device (best of 6.7 6.7 6.7 6.7) -> pcie_frac 0.18 (default 0.55)
+12-18 01:46:14 basalt generate: warning: this CPU has no AVX-512: the expert kernels run on AVX-2 (multi-token for the i-quant gate/up rows)
+12-18 01:46:14 basalt load: planning
+12-18 01:46:14 basalt generate: /models/Qwen4-35B-A3B-NVFP4.basalt experts (largest blob 1.77 MB), token embedding Q8_0 in mapped host memory (515 MiB, 0.3 s), its first 8192 rows in VRAM (17.0 MiB)
+12-18 01:46:14 basalt generate: profile /opt/basalt/data/profiles/qwen4exp-40x256.prof: 10240 ranked pairs, built for 10240 slots
+12-18 01:46:14 basalt generate: 124 MiB of weights from /models/Qwen4-35B-A3B-NVFP4.basalt laid out in 0.0 s (414 tensors skipped: served from the source tensors)
+12-18 01:46:14 basalt hc8: 162 hyper-connection matrices held only as 8-bit copies (347 MiB of copies) in 0.0 s
+12-18 01:46:14 basalt generate: 250 native projection matrices, 1099.22 MiB of weights, in 0.0 s
+12-18 01:46:14 basalt generate: the SSD is kept awake while rows are read: one page of the table after 40 ms without a read, until 60 s after the last request 
+12-18 01:46:15 basalt generate: PLE on, table 160003584 rows of /models/Qwen4-35B-A3B-NVFP4.basalt
+12-18 01:46:15 basalt generate: --batch: slot 0 on CUDA0 is the solo session (0.07 GiB)
+12-18 01:46:15 basalt generate: --batch: 1 slot sessions on CUDA0 (0.00 GiB in all); 5.07 GiB free
+12-18 01:46:15 basalt load: kv slot cuda0 117829120 131072 1044770304
+12-18 01:46:15 basalt generate: --batch 1: 0.06 GiB of KV cache and state per slot (131072 tokens), 0.06 GiB in all; the slots beyond the solo one take 0.00 GiB of VRAM on CUDA0 that the expert cache would otherwise hold
+12-18 01:46:15 basalt hc8: the draft layer's hyper-connection matrices as 8-bit copies only (24.0 MiB of bf16 left out)
+12-18 01:46:15 basalt load: kv draft cuda0 92409312 131072 92409312
+12-18 01:46:15 basalt mtp: draft layer loaded, 363 MiB of VRAM (experts 216, dense 42), files read in 0.02 s (15791 MiB/s)
+12-18 01:46:15 basalt generate: native head: Q8_0, 540344320 bytes, in 0.0 s
+12-18 01:46:15 basalt generate: GPU 0: NVIDIA GeForce RTX 5050, compute capability 12.0
+12-18 01:46:15 basalt generate: experts via mmap (--mmap-experts)
+12-18 01:46:15 basalt hc8: 8-bit hyper-connection copies, 360 MiB of VRAM
+12-18 01:46:16 basalt generate: expert cache auto: 4.10 GiB free, 256 MiB reserved (+229 MiB for the draft head, +185 MiB for what loads after) -> 2089 slots
+12-18 01:46:16 basalt generate: elastic KV: 4096 cells backed per session, the other 0.91 GiB of KV are the expert cache's last 553 slots until a request needs them
+12-18 01:46:16 basalt generate: expert cache 2089 slots, 3.44 GiB of VRAM; policy is
+12-18 01:46:16 basalt generate: the GPU computes the experts in the cache; it rounds differently from the CPU,
+12-18 01:46:16                  so a reply can differ slightly from a run without the cache (same quality).
+12-18 01:46:16                  PROFILE, ranked by routing frequency, no eviction.
+12-18 01:46:16 basalt generate: pre-filled 2089 of 2089 slots from the profile (3696 MB, read in the start's pass; slot 0 verified after it)
+12-18 01:46:16 basalt generate: R4 hit path ON - resident experts are computed on the GPU
+12-18 01:46:16 basalt generate: session is up (engine 0.6.2)
+12-18 01:46:16 basalt generate: token graph hit path: 2089 resident experts, decided on the device
+12-18 01:46:17 basalt generate: 5 expert-pool workers + the host thread
+12-18 01:46:17 basalt: FileExpertSource: allocating 17.55 GiB page-locked cache complement
+12-18 01:46:17 basalt: FileExpertSource: 384 free places for the adaptive swaps (1 blob sizes, 650 MiB)
+12-18 01:46:17 basalt load: total 21130665472
+12-18 01:46:17 basalt load: weights 0 21130665472
+12-18 01:46:17 basalt load: share cuda0 0 6167224464
+12-18 01:46:17 basalt load: share ram 0 14963441008
+12-18 01:46:17 basalt load: stages cuda0 ram
+12-18 01:46:17 basalt load: into cuda0
+12-18 01:46:17 basalt load: weights 59871232 21130665472
+12-18 01:46:17 basalt load: share cuda0 9539584 6167224464
+12-18 01:46:17 basalt load: weights 237993984 21130665472
+12-18 01:46:17 basalt load: share cuda0 53444608 6167224464
+12-18 01:46:18 basalt load: weights 432714496 21130665472
+12-18 01:46:18 basalt load: share cuda0 80392960 6167224464
+12-18 01:46:18 basalt load: weights 607159680 21130665472
+12-18 01:46:18 basalt load: share cuda0 103843200 6167224464
+12-18 01:46:18 basalt load: weights 809865728 21130665472
+12-18 01:46:18 basalt load: share cuda0 269521408 6167224464
+12-18 01:46:18 basalt load: weights 1000821248 21130665472
+12-18 01:46:18 basalt load: share cuda0 460476928 6167224464
+12-18 01:46:19 basalt load: weights 1200378368 21130665472
+12-18 01:46:19 basalt load: share cuda0 660034048 6167224464
+12-18 01:46:19 basalt load: weights 1377571328 21130665472
+12-18 01:46:19 basalt load: share cuda0 837227008 6167224464
+12-18 01:46:19 basalt load: weights 1565946368 21130665472
+12-18 01:46:19 basalt load: share cuda0 1025602048 6167224464
+12-18 01:46:19 basalt load: weights 1763783168 21130665472
+12-18 01:46:19 basalt load: share cuda0 1223438848 6167224464
+12-18 01:46:20 basalt load: weights 1917406720 21130665472
+12-18 01:46:20 basalt load: share cuda0 1377062400 6167224464
+12-18 01:46:20 basalt load: weights 2143899136 21130665472
+12-18 01:46:20 basalt load: share cuda0 1603554816 6167224464
+12-18 01:46:20 basalt load: weights 2328448512 21130665472
+12-18 01:46:20 basalt load: share cuda0 1788104192 6167224464
+12-18 01:46:20 basalt load: weights 2516471296 21130665472
+12-18 01:46:20 basalt load: share cuda0 1976126976 6167224464
+12-18 01:46:21 basalt load: weights 2729464160 21130665472
+12-18 01:46:21 basalt load: share cuda0 2189119840 6167224464
+12-18 01:46:21 basalt load: weights 2915260400 21130665472
+12-18 01:46:21 basalt load: share cuda0 2374916080 6167224464
+12-18 01:46:21 basalt load: weights 3101056640 21130665472
+12-18 01:46:21 basalt load: share cuda0 2560712320 6167224464
+12-18 01:46:21 basalt load: weights 3288622368 21130665472
+12-18 01:46:21 basalt load: share cuda0 2748278048 6167224464
+12-18 01:46:22 basalt load: weights 3474418608 21130665472
+12-18 01:46:22 basalt load: share cuda0 2934074288 6167224464
+12-18 01:46:22 basalt load: weights 3661984336 21130665472
+12-18 01:46:22 basalt load: share cuda0 3121640016 6167224464
+12-18 01:46:22 basalt load: weights 3847780576 21130665472
+12-18 01:46:22 basalt load: share cuda0 3307436256 6167224464
+12-18 01:46:22 basalt load: weights 4033576816 21130665472
+12-18 01:46:22 basalt load: share cuda0 3493232496 6167224464
+12-18 01:46:23 basalt load: weights 4219373056 21130665472
+12-18 01:46:23 basalt load: share cuda0 3679028736 6167224464
+12-18 01:46:23 basalt load: weights 4405169296 21130665472
+12-18 01:46:23 basalt load: share cuda0 3864824976 6167224464
+12-18 01:46:23 basalt load: weights 4589196048 21130665472
+12-18 01:46:23 basalt load: share cuda0 4048851728 6167224464
+12-18 01:46:23 basalt load: weights 4774992288 21130665472
+12-18 01:46:23 basalt load: share cuda0 4234647968 6167224464
+12-18 01:46:24 basalt load: weights 4960788528 21130665472
+12-18 01:46:24 basalt load: share cuda0 4420444208 6167224464
+12-18 01:46:24 basalt load: weights 5146584768 21130665472
+12-18 01:46:24 basalt load: share cuda0 4606240448 6167224464
+12-18 01:46:24 basalt load: weights 5332381008 21130665472
+12-18 01:46:24 basalt load: share cuda0 4792036688 6167224464
+12-18 01:46:24 basalt load: weights 5519946736 21130665472
+12-18 01:46:24 basalt load: share cuda0 4979602416 6167224464
+12-18 01:46:25 basalt load: weights 5705742976 21130665472
+12-18 01:46:25 basalt load: share cuda0 5165398656 6167224464
+12-18 01:46:25 basalt load: weights 5891539216 21130665472
+12-18 01:46:25 basalt load: share cuda0 5351194896 6167224464
+12-18 01:46:25 basalt load: weights 6079104944 21130665472
+12-18 01:46:25 basalt load: share cuda0 5538760624 6167224464
+12-18 01:46:25 basalt load: weights 6264901184 21130665472
+12-18 01:46:25 basalt load: share cuda0 5724556864 6167224464
+12-18 01:46:26 basalt load: into ram
+12-18 01:46:26 basalt loader: the cards' share is read (5.39 GiB in 8.5 s); RAM next
+12-18 01:46:26 basalt load: weights 6427694080 21130665472
+12-18 01:46:26 basalt load: share ram 637666160 14963441008
+12-18 01:46:26 basalt load: weights 6569253120 21130665472
+12-18 01:46:26 basalt load: share ram 779225200 14963441008
+12-18 01:46:26 basalt load: weights 6709042672 21130665472
+12-18 01:46:26 basalt load: share ram 919014752 14963441008
+12-18 01:46:26 basalt load: weights 6861218640 21130665472
+12-18 01:46:26 basalt load: share ram 1071190720 14963441008
+12-18 01:46:27 basalt load: weights 7001008192 21130665472
+12-18 01:46:27 basalt load: share ram 1210980272 14963441008
+12-18 01:46:27 basalt load: weights 7146106208 21130665472
+12-18 01:46:27 basalt load: share ram 1356078288 14963441008
+12-18 01:46:27 basalt load: weights 7280587296 21130665472
+12-18 01:46:27 basalt load: share ram 1490559376 14963441008
+12-18 01:46:27 basalt load: weights 7425685312 21130665472
+12-18 01:46:27 basalt load: share ram 1635657392 14963441008
+12-18 01:46:28 basalt load: weights 7570783328 21130665472
+12-18 01:46:28 basalt load: share ram 1780755408 14963441008
+12-18 01:46:28 basalt load: weights 7721189808 21130665472
+12-18 01:46:28 basalt load: share ram 1931161888 14963441008
+12-18 01:46:28 basalt load: weights 7862748848 21130665472
+12-18 01:46:28 basalt load: share ram 2072720928 14963441008
+12-18 01:46:28 basalt load: weights 8000768912 21130665472
+12-18 01:46:28 basalt load: share ram 2210740992 14963441008
+12-18 01:46:29 basalt load: weights 8147636416 21130665472
+12-18 01:46:29 basalt load: share ram 2357608496 14963441008
+12-18 01:46:29 basalt load: weights 8301581872 21130665472
+12-18 01:46:29 basalt load: share ram 2511553952 14963441008
+12-18 01:46:29 basalt load: weights 8439601936 21130665472
+12-18 01:46:29 basalt load: share ram 2649574016 14963441008
+12-18 01:46:29 basalt load: weights 8590008416 21130665472
+12-18 01:46:29 basalt load: share ram 2799980496 14963441008
+12-18 01:46:30 basalt load: weights 8742184384 21130665472
+12-18 01:46:30 basalt load: share ram 2952156464 14963441008
+12-18 01:46:30 basalt load: weights 8890821376 21130665472
+12-18 01:46:30 basalt load: share ram 3100793456 14963441008
+12-18 01:46:30 basalt load: weights 9035919392 21130665472
+12-18 01:46:30 basalt load: share ram 3245891472 14963441008
+12-18 01:46:30 basalt load: weights 9186325872 21130665472
+12-18 01:46:30 basalt load: share ram 3396297952 14963441008
+12-18 01:46:31 basalt load: weights 9333193376 21130665472
+12-18 01:46:31 basalt load: share ram 3543165456 14963441008
+12-18 01:46:31 basalt load: weights 9481830368 21130665472
+12-18 01:46:31 basalt load: share ram 3691802448 14963441008
+12-18 01:46:31 basalt load: weights 9632236848 21130665472
+12-18 01:46:31 basalt load: share ram 3842208928 14963441008
+12-18 01:46:31 basalt load: weights 9779104352 21130665472
+12-18 01:46:31 basalt load: share ram 3989076432 14963441008
+12-18 01:46:32 basalt load: weights 9929510832 21130665472
+12-18 01:46:32 basalt load: share ram 4139482912 14963441008
+12-18 01:46:32 basalt load: weights 10090534240 21130665472
+12-18 01:46:32 basalt load: share ram 4300506320 14963441008
+12-18 01:46:32 basalt load: weights 10232093280 21130665472
+12-18 01:46:32 basalt load: share ram 4442065360 14963441008
+12-18 01:46:32 basalt load: weights 10396655664 21130665472
+12-18 01:46:32 basalt load: share ram 4606627744 14963441008
+12-18 01:46:33 basalt load: weights 10539984192 21130665472
+12-18 01:46:33 basalt load: share ram 4749956272 14963441008
+12-18 01:46:33 basalt load: weights 10699238112 21130665472
+12-18 01:46:33 basalt load: share ram 4909210192 14963441008
+12-18 01:46:33 basalt load: weights 10847875104 21130665472
+12-18 01:46:33 basalt load: share ram 5057847184 14963441008
+12-18 01:46:33 basalt load: weights 11003590048 21130665472
+12-18 01:46:33 basalt load: share ram 5213562128 14963441008
+12-18 01:46:34 basalt load: weights 11161074480 21130665472
+12-18 01:46:34 basalt load: share ram 5371046560 14963441008
+12-18 01:46:34 basalt load: weights 11325636864 21130665472
+12-18 01:46:34 basalt load: share ram 5535608944 14963441008
+12-18 01:46:34 basalt load: weights 11479582320 21130665472
+12-18 01:46:34 basalt load: share ram 5689554400 14963441008
+12-18 01:46:34 basalt load: weights 11642375216 21130665472
+12-18 01:46:34 basalt load: share ram 5852347296 14963441008
+12-18 01:46:35 basalt load: weights 11785703744 21130665472
+12-18 01:46:35 basalt load: share ram 5995675824 14963441008
+12-18 01:46:35 basalt load: weights 11944957664 21130665472
+12-18 01:46:35 basalt load: share ram 6154929744 14963441008
+12-18 01:46:35 basalt load: weights 12097133632 21130665472
+12-18 01:46:35 basalt load: share ram 6307105712 14963441008
+12-18 01:46:35 basalt load: weights 12256387552 21130665472
+12-18 01:46:35 basalt load: share ram 6466359632 14963441008
+12-18 01:46:36 basalt load: weights 12406794032 21130665472
+12-18 01:46:36 basalt load: share ram 6616766112 14963441008
+12-18 01:46:36 basalt load: weights 12569586928 21130665472
+12-18 01:46:36 basalt load: share ram 6779559008 14963441008
+12-18 01:46:36 basalt load: weights 12723532384 21130665472
+12-18 01:46:36 basalt load: share ram 6933504464 14963441008
+12-18 01:46:37 basalt load: weights 12872169376 21130665472
+12-18 01:46:37 basalt load: share ram 7082141456 14963441008
+12-18 01:46:37 basalt load: weights 13015497904 21130665472
+12-18 01:46:37 basalt load: share ram 7225469984 14963441008
+12-18 01:46:37 basalt load: weights 13167673872 21130665472
+12-18 01:46:37 basalt load: share ram 7377645952 14963441008
+12-18 01:46:37 basalt load: weights 13323388816 21130665472
+12-18 01:46:37 basalt load: share ram 7533360896 14963441008
+12-18 01:46:38 basalt load: weights 13475564784 21130665472
+12-18 01:46:38 basalt load: share ram 7685536864 14963441008
+12-18 01:46:38 basalt load: weights 13618893312 21130665472
+12-18 01:46:38 basalt load: share ram 7828865392 14963441008
+12-18 01:46:38 basalt load: weights 13772838768 21130665472
+12-18 01:46:38 basalt load: share ram 7982810848 14963441008
+12-18 01:46:38 basalt load: weights 13919706272 21130665472
+12-18 01:46:38 basalt load: share ram 8129678352 14963441008
+12-18 01:46:39 basalt load: weights 14064804288 21130665472
+12-18 01:46:39 basalt load: share ram 8274776368 14963441008
+12-18 01:46:39 basalt load: weights 14215210768 21130665472
+12-18 01:46:39 basalt load: share ram 8425182848 14963441008
+12-18 01:46:39 basalt load: weights 14355000320 21130665472
+12-18 01:46:39 basalt load: share ram 8564972400 14963441008
+12-18 01:46:39 basalt load: weights 14510715264 21130665472
+12-18 01:46:39 basalt load: share ram 8720687344 14963441008
+12-18 01:46:40 basalt load: weights 14668199696 21130665472
+12-18 01:46:40 basalt load: share ram 8878171776 14963441008
+12-18 01:46:40 basalt load: weights 14822145152 21130665472
+12-18 01:46:40 basalt load: share ram 9032117232 14963441008
+12-18 01:46:40 basalt load: weights 14970782144 21130665472
+12-18 01:46:40 basalt load: share ram 9180754224 14963441008
+12-18 01:46:40 basalt load: weights 15124727600 21130665472
+12-18 01:46:40 basalt load: share ram 9334699680 14963441008
+12-18 01:46:41 basalt load: weights 15264517152 21130665472
+12-18 01:46:41 basalt load: share ram 9474489232 14963441008
+12-18 01:46:41 basalt load: weights 15407845680 21130665472
+12-18 01:46:41 basalt load: share ram 9617817760 14963441008
+12-18 01:46:41 basalt load: weights 15552943696 21130665472
+12-18 01:46:41 basalt load: share ram 9762915776 14963441008
+12-18 01:46:41 basalt load: weights 15703350176 21130665472
+12-18 01:46:41 basalt load: share ram 9913322256 14963441008
+12-18 01:46:42 basalt load: weights 15844909216 21130665472
+12-18 01:46:42 basalt load: share ram 10054881296 14963441008
+12-18 01:46:42 basalt load: weights 16002393648 21130665472
+12-18 01:46:42 basalt load: share ram 10212365728 14963441008
+12-18 01:46:42 basalt load: weights 16131566272 21130665472
+12-18 01:46:42 basalt load: share ram 10341538352 14963441008
+12-18 01:46:42 basalt load: weights 16280203264 21130665472
+12-18 01:46:42 basalt load: share ram 10490175344 14963441008
+12-18 01:46:43 basalt load: weights 16428840256 21130665472
+12-18 01:46:43 basalt load: share ram 10638812336 14963441008
+12-18 01:46:43 basalt load: weights 16563321344 21130665472
+12-18 01:46:43 basalt load: share ram 10773293424 14963441008
+12-18 01:46:43 basalt load: weights 16711958336 21130665472
+12-18 01:46:43 basalt load: share ram 10921930416 14963441008
+12-18 01:46:43 basalt load: weights 16851747888 21130665472
+12-18 01:46:43 basalt load: share ram 11061719968 14963441008
+12-18 01:46:44 basalt load: weights 16996845904 21130665472
+12-18 01:46:44 basalt load: share ram 11206817984 14963441008
+12-18 01:46:44 basalt load: weights 17126018528 21130665472
+12-18 01:46:44 basalt load: share ram 11335990608 14963441008
+12-18 01:46:44 basalt load: weights 17267577568 21130665472
+12-18 01:46:44 basalt load: share ram 11477549648 14963441008
+12-18 01:46:44 basalt load: weights 17419753536 21130665472
+12-18 01:46:44 basalt load: share ram 11629725616 14963441008
+12-18 01:46:45 basalt load: weights 17568390528 21130665472
+12-18 01:46:45 basalt load: share ram 11778362608 14963441008
+12-18 01:46:45 basalt load: weights 17715258032 21130665472
+12-18 01:46:45 basalt load: share ram 11925230112 14963441008
+12-18 01:46:45 basalt load: weights 17867434000 21130665472
+12-18 01:46:45 basalt load: share ram 12077406080 14963441008
+12-18 01:46:45 basalt load: weights 18008993040 21130665472
+12-18 01:46:45 basalt load: share ram 12218965120 14963441008
+12-18 01:46:46 basalt load: weights 18157630032 21130665472
+12-18 01:46:46 basalt load: share ram 12367602112 14963441008
+12-18 01:46:46 basalt load: weights 18302728048 21130665472
+12-18 01:46:46 basalt load: share ram 12512700128 14963441008
+12-18 01:46:46 basalt load: weights 18446056576 21130665472
+12-18 01:46:46 basalt load: share ram 12656028656 14963441008
+12-18 01:46:46 basalt load: weights 18591154592 21130665472
+12-18 01:46:46 basalt load: share ram 12801126672 14963441008
+12-18 01:46:47 basalt load: weights 18741561072 21130665472
+12-18 01:46:47 basalt load: share ram 12951533152 14963441008
+12-18 01:46:47 basalt load: weights 18886659088 21130665472
+12-18 01:46:47 basalt load: share ram 13096631168 14963441008
+12-18 01:46:47 basalt load: weights 19035296080 21130665472
+12-18 01:46:47 basalt load: share ram 13245268160 14963441008
+12-18 01:46:47 basalt load: weights 19160929728 21130665472
+12-18 01:46:47 basalt load: share ram 13370901808 14963441008
+12-18 01:46:48 basalt load: weights 19309566720 21130665472
+12-18 01:46:48 basalt load: share ram 13519538800 14963441008
+12-18 01:46:48 basalt load: weights 19456434224 21130665472
+12-18 01:46:48 basalt load: share ram 13666406304 14963441008
+12-18 01:46:48 basalt load: weights 19613918656 21130665472
+12-18 01:46:48 basalt load: share ram 13823890736 14963441008
+12-18 01:46:48 basalt load: weights 19771403088 21130665472
+12-18 01:46:48 basalt load: share ram 13981375168 14963441008
+12-18 01:46:49 basalt load: weights 19927118032 21130665472
+12-18 01:46:49 basalt load: share ram 14137090112 14963441008
+12-18 01:46:49 basalt load: weights 20072216048 21130665472
+12-18 01:46:49 basalt load: share ram 14282188128 14963441008
+12-18 01:46:49 basalt load: weights 20227930992 21130665472
+12-18 01:46:49 basalt load: share ram 14437903072 14963441008
+12-18 01:46:49 basalt load: weights 20373029008 21130665472
+12-18 01:46:49 basalt load: share ram 14583001088 14963441008
+12-18 01:46:50 basalt load: weights 20530513440 21130665472
+12-18 01:46:50 basalt load: share ram 14740485520 14963441008
+12-18 01:46:50 basalt load: weights 20670302992 21130665472
+12-18 01:46:50 basalt load: share ram 14880275072 14963441008
+12-18 01:46:50 basalt load: share ram 14963441008 14963441008
+12-18 01:46:51 basalt load: weights 20753468928 21130665472
+12-18 01:46:51 basalt load: weights 20965281280 21130665472
+12-18 01:46:51 basalt load: share cuda0 6167224464 6167224464
+12-18 01:46:51 basalt: FileExpertSource: cache complement: allocation 0.0 s, registration 0.8 s, 18.12 GB read in the start's pass (unbuffered)
+12-18 01:46:51 basalt: FileExpertSource: mapped pinned cache complement ready: resident 17.55 GiB, pinned 17.55 GiB in 34 s; page-locked and mapped
+12-18 01:46:51 basalt: FileExpertSource: 2089 of the prompt path's 2089 lendable slots keep their experts in RAM too
+12-18 01:46:51 basalt generate: resident RAM mode: 17.55 GiB of experts in RAM (page-locked), 2089 in the GPU cache; adaptive swaps exchange them with the GPU cache (no file reads)
+12-18 01:46:51 basalt generate: prompt path lends at most 90% of the cache (100% of the expert bytes pinned)
+12-18 01:46:51 basalt serve: prompt chunk auto: 15104 tokens, a 256-slot ring
+12-18 01:46:51 basalt serve: the prompt path borrows 1876 CUDA0 cache slots (3.09 GiB)
+12-18 01:46:51 basalt hc: CUDA0: the hyper-connection read runs as staged (the norm per token and stream, the down projection's activations staged ahead by cp.async); checked bit for bit against the plain read on this card
+12-18 01:46:51 basalt verify: side branches at stream priority -5
+12-18 01:46:51 basalt verify: the MoE tail planned on the device
+12-18 01:46:51 basalt verify: the CPU pool warms its likeliest next-layer expert between doorbells
+12-18 01:46:51 basalt verify: window up to 8 tokens, 115.4 MiB of device buffers
+12-18 01:46:51 basalt mtp: draft head over 106568 tokens (221.1 MiB)
+12-18 01:46:51 basalt mtp: draft head context rows: 512
+12-18 01:46:51 basalt mtp: draft head tiers: 40282 base rows, 65774 added rows read after an added token
+12-18 01:46:51 basalt generate: experts live in VRAM 3.4 GiB (20%), peer GPU 0.0 GiB (0%), RAM 13.4 GiB (80%), file (SSD) 0.0 GiB (0%); 16.9 GiB in all
+12-18 01:46:51 basalt serve: RAM 7.33 GiB free
+12-18 01:46:51 basalt verify: warning: fallback: glue off for the layer's experts (types 40 / 40)
+12-18 01:46:52 basalt verify: captured the 1-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:52 basalt verify: captured the 2-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:52 basalt verify: captured the 3-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:52 basalt verify: captured the 4-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:52 basalt verify: captured the 5-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:52 basalt verify: captured the 6-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:52 basalt verify: captured the 7-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:52 basalt verify: captured the 8-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:52 basalt serve: elastic KV: about 131072 cells fit in the 1 session (131072 at full context) before the expert cache reaches the 334 slots a prompt chunk needs
+12-18 01:46:52 basalt load: weights 21130665472 21130665472
+12-18 01:46:52 basalt serve: 195 MiB of VRAM free with everything loaded
+12-18 01:46:53 basalt serve: checkpoint pool: 14 checkpoints of 63.1 MiB and one for a save, 947 MiB page-locked
+12-18 01:46:53 basalt serve: elastic KV: 4368 cells backed (+4 MiB), the expert cache 2089 -> 2010 slots, in 4.2 ms
+12-18 01:46:53 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 2010 -> 2010 slots, in 0.0 ms
+12-18 01:46:56 basalt serve: batch window graphs: +48 MiB, the expert cache 2010 -> 1982 slots, in 1.3 ms
+12-18 01:46:56 basalt verify: captured the 1-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:56 basalt verify: captured the 2-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:56 basalt verify: captured the 3-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:56 basalt verify: captured the 4-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:56 basalt verify: captured the 5-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:56 basalt verify: captured the 6-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:56 basalt verify: captured the 7-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:56 basalt verify: captured the 8-token window (upload no error, sync no error), 178 programmatic dependent launches
+12-18 01:46:56 basalt batch: slot 0 takes 3868 tokens (copied in 0.9 ms)
+12-18 01:46:56 basalt serve: prompt 3868 tokens = 0 reused + 3868 read in 2715 ms (1424.5 tok/s), 4 generated in 85 ms (47.0 tok/s), drafts accepted 2 of 3, 1 checkpoints
+12-18 01:46:56 basalt serve: decode expert cache hit rate: 39.9% (383 hits / 960 lookups)
+12-18 01:46:56 basalt serve: elastic KV: 16016 cells backed (+76 MiB), the expert cache 1982 -> 1951 slots, in 3.7 ms
+12-18 01:46:56 basalt: prompt experts on the fused flat NVFP4 kernels (GPU-grouped)
+12-18 01:47:04 basalt batch: slot 0 takes 15683 tokens (copied in 3.5 ms)
+12-18 01:47:04 basalt serve: prompt 15683 tokens = 0 reused + 15683 read in 7797 ms (2011.4 tok/s), 4 generated in 75 ms (53.6 tok/s), drafts accepted 2 of 2, 1 checkpoints
+12-18 01:47:04 basalt serve: decode expert cache hit rate: 49.3% (473 hits / 960 lookups)
+12-18 01:47:04 basalt serve: elastic KV: 32036 cells backed (+128 MiB), the expert cache 1951 -> 1868 slots, in 7.1 ms
+12-18 01:47:19 basalt batch: slot 0 takes 31896 tokens (copied in 7.7 ms)
+12-18 01:47:19 basalt serve: prompt 31896 tokens = 0 reused + 31896 read in 14662 ms (2175.5 tok/s), 5 generated in 128 ms (39.0 tok/s), drafts accepted 2 of 5, 1 checkpoints
+12-18 01:47:19 basalt serve: decode expert cache hit rate: 52.2% (1002 hits / 1920 lookups)
+12-18 01:47:19 basalt serve: elastic KV: 32036 -> 4368 cells backed, the expert cache 1868 -> 1868 slots, in 2.6 ms
+12-18 01:47:19 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:47:23 basalt serve: prompt 37 tokens = 0 reused + 37 read in 268 ms (137.9 tok/s), 300 generated in 3695 ms (81.2 tok/s), drafts accepted 92 of 129, 1 checkpoints
+12-18 01:47:23 basalt serve: decode expert cache hit rate: 80.0% (85980 hits / 107520 lookups)
+12-18 01:47:23 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1964 -> 1964 slots, in 22.8 ms
+12-18 01:47:23 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:47:26 basalt serve: prompt 37 tokens = 32 reused + 5 read in 68 ms (73.6 tok/s), 300 generated in 3433 ms (87.4 tok/s), drafts accepted 96 of 137, 2 checkpoints
+12-18 01:47:26 basalt serve: decode expert cache hit rate: 84.6% (92301 hits / 109120 lookups)
+12-18 01:47:26 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1965 -> 1965 slots, in 5.5 ms
+12-18 01:47:27 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:47:30 basalt serve: prompt 37 tokens = 36 reused + 1 read in 27 ms (36.8 tok/s), 300 generated in 3461 ms (86.7 tok/s), drafts accepted 93 of 135, 2 checkpoints
+12-18 01:47:30 basalt serve: decode expert cache hit rate: 84.5% (92480 hits / 109440 lookups)
+12-18 01:47:30 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 0.6 ms
+12-18 01:47:31 basalt grammar: 1 windows checked, 0 masked resamples, 0.000 ms in grammar code (0.11 us/window)
+12-18 01:47:31 basalt batch: slot 0 takes 174 tokens (copied in 0.0 ms)
+12-18 01:47:31 basalt serve: prompt 174 tokens = 0 reused + 174 read in 774 ms (224.9 tok/s), 33 generated in 437 ms (75.5 tok/s), drafts accepted 21 of 22, 1 checkpoints
+12-18 01:47:31 basalt serve: decode expert cache hit rate: 34.5% (3423 hits / 9920 lookups)
+12-18 01:47:31 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 100.3 ms
+12-18 01:47:32 basalt batch: slot 0 takes 141 tokens (copied in 0.0 ms)
+12-18 01:47:35 basalt serve: prompt 141 tokens = 0 reused + 141 read in 835 ms (168.8 tok/s), 217 generated in 2488 ms (87.2 tok/s), drafts accepted 126 of 162, 1 checkpoints
+12-18 01:47:35 basalt serve: decode expert cache hit rate: 63.9% (51522 hits / 80640 lookups)
+12-18 01:47:35 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 26.3 ms
+12-18 01:47:36 basalt batch: slot 0 takes 98 tokens (copied in 0.0 ms)
+12-18 01:47:37 basalt serve: prompt 98 tokens = 0 reused + 98 read in 677 ms (144.8 tok/s), 152 generated in 1597 ms (95.2 tok/s), drafts accepted 88 of 117, 1 checkpoints
+12-18 01:47:37 basalt serve: decode expert cache hit rate: 72.5% (41774 hits / 57600 lookups)
+12-18 01:47:38 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 0.6 ms
+12-18 01:47:38 basalt batch: slot 0 takes 120 tokens (copied in 0.0 ms)
+12-18 01:47:42 basalt serve: prompt 120 tokens = 0 reused + 120 read in 701 ms (171.3 tok/s), 420 generated in 4022 ms (104.4 tok/s), drafts accepted 254 of 337, 1 checkpoints
+12-18 01:47:42 basalt serve: decode expert cache hit rate: 77.3% (124133 hits / 160640 lookups)
+12-18 01:47:42 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 22.6 ms
+12-18 01:47:43 basalt batch: slot 0 takes 111 tokens (copied in 0.0 ms)
+12-18 01:47:47 basalt serve: prompt 111 tokens = 0 reused + 111 read in 737 ms (150.6 tok/s), 441 generated in 4207 ms (104.8 tok/s), drafts accepted 280 of 365, 1 checkpoints
+12-18 01:47:47 basalt serve: decode expert cache hit rate: 74.4% (124789 hits / 167680 lookups)
+12-18 01:47:48 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 21.0 ms
+12-18 01:47:48 basalt batch: slot 0 takes 113 tokens (copied in 0.0 ms)
+12-18 01:47:51 basalt serve: prompt 113 tokens = 0 reused + 113 read in 717 ms (157.6 tok/s), 280 generated in 2887 ms (97.0 tok/s), drafts accepted 156 of 201, 1 checkpoints
+12-18 01:47:51 basalt serve: decode expert cache hit rate: 74.8% (77585 hits / 103680 lookups)
+12-18 01:47:51 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 15.6 ms
+12-18 01:47:52 basalt batch: slot 0 takes 172 tokens (copied in 0.0 ms)
+12-18 01:47:53 basalt serve: prompt 172 tokens = 0 reused + 172 read in 742 ms (231.8 tok/s), 90 generated in 761 ms (118.3 tok/s), drafts accepted 67 of 79, 1 checkpoints
+12-18 01:47:53 basalt serve: decode expert cache hit rate: 69.2% (22376 hits / 32320 lookups)
+12-18 01:47:53 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 16.4 ms
+12-18 01:47:54 basalt batch: slot 0 takes 106 tokens (copied in 0.0 ms)
+12-18 01:48:00 basalt serve: prompt 106 tokens = 0 reused + 106 read in 655 ms (161.8 tok/s), 706 generated in 6332 ms (111.5 tok/s), drafts accepted 434 of 544, 1 checkpoints
+12-18 01:48:00 basalt serve: decode expert cache hit rate: 79.7% (207441 hits / 260160 lookups)
+12-18 01:48:00 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 11.4 ms
+12-18 01:48:01 basalt batch: slot 0 takes 114 tokens (copied in 0.0 ms)
+12-18 01:48:03 basalt serve: prompt 114 tokens = 0 reused + 114 read in 700 ms (162.8 tok/s), 229 generated in 2149 ms (106.5 tok/s), drafts accepted 140 of 175, 1 checkpoints
+12-18 01:48:03 basalt serve: decode expert cache hit rate: 76.9% (64186 hits / 83520 lookups)
+12-18 01:48:04 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 0.6 ms
+12-18 01:48:04 basalt batch: slot 0 takes 160 tokens (copied in 0.0 ms)
+12-18 01:48:08 basalt serve: prompt 160 tokens = 0 reused + 160 read in 768 ms (208.4 tok/s), 390 generated in 3925 ms (99.4 tok/s), drafts accepted 211 of 290, 1 checkpoints
+12-18 01:48:08 basalt serve: decode expert cache hit rate: 79.0% (118534 hits / 150080 lookups)
+12-18 01:48:09 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 0.6 ms
+12-18 01:48:09 basalt batch: slot 0 takes 186 tokens (copied in 0.1 ms)
+12-18 01:48:14 basalt batch adapt: window 2000: 42998 swaps in 651 rounds, VRAM hits 15.88 and CPU experts 4.23 per layer-window
+12-18 01:48:19 basalt serve: prompt 186 tokens = 0 reused + 186 read in 792 ms (234.8 tok/s), 977 generated in 9438 ms (103.5 tok/s), drafts accepted 578 of 758, 1 checkpoints
+12-18 01:48:19 basalt serve: decode expert cache hit rate: 77.1% (285208 hits / 369920 lookups)
+12-18 01:48:19 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1997 -> 1997 slots, in 17.5 ms
+12-18 01:48:20 basalt batch: slot 0 takes 156 tokens (copied in 0.0 ms)
+12-18 01:48:36 basalt serve: prompt 156 tokens = 0 reused + 156 read in 789 ms (197.6 tok/s), 1757 generated in 15677 ms (112.1 tok/s), drafts accepted 1130 of 1505, 1 checkpoints
+12-18 01:48:36 basalt serve: decode expert cache hit rate: 79.1% (538968 hits / 681600 lookups)
+12-18 01:48:36 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 23.1 ms
+12-18 01:48:37 basalt batch: slot 0 takes 181 tokens (copied in 0.0 ms)
+12-18 01:49:09 basalt batch adapt: window 4000: 43100 swaps in 652 rounds, VRAM hits 22.21 and CPU experts 5.85 per layer-window
+12-18 01:49:10 basalt serve: elastic KV: 8736 cells backed (+28 MiB), the expert cache 1999 -> 1982 slots, in 1.9 ms
+12-18 01:49:15 basalt serve: prompt 181 tokens = 0 reused + 181 read in 788 ms (229.6 tok/s), 4719 generated in 38376 ms (123.0 tok/s), drafts accepted 3376 of 4085, 1 checkpoints
+12-18 01:49:15 basalt serve: decode expert cache hit rate: 75.1% (1302258 hits / 1734720 lookups)
+12-18 01:49:16 basalt serve: elastic KV: 8736 -> 4368 cells backed, the expert cache 1982 -> 1982 slots, in 26.0 ms
+12-18 01:49:16 basalt batch: slot 0 takes 136 tokens (copied in 0.0 ms)
+12-18 01:49:20 basalt serve: prompt 136 tokens = 0 reused + 136 read in 774 ms (175.7 tok/s), 371 generated in 3517 ms (105.5 tok/s), drafts accepted 230 of 298, 1 checkpoints
+12-18 01:49:20 basalt serve: decode expert cache hit rate: 75.9% (106640 hits / 140480 lookups)
+12-18 01:49:20 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.6 ms
+12-18 01:49:21 basalt batch: slot 0 takes 154 tokens (copied in 0.0 ms)
+12-18 01:49:26 basalt serve: prompt 154 tokens = 0 reused + 154 read in 800 ms (192.6 tok/s), 529 generated in 5103 ms (103.7 tok/s), drafts accepted 320 of 423, 1 checkpoints
+12-18 01:49:26 basalt serve: decode expert cache hit rate: 75.7% (152517 hits / 201600 lookups)
+12-18 01:49:26 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.6 ms
+12-18 01:49:27 basalt batch: slot 0 takes 137 tokens (copied in 0.0 ms)
+12-18 01:49:30 basalt serve: prompt 137 tokens = 0 reused + 137 read in 688 ms (199.1 tok/s), 262 generated in 2534 ms (103.4 tok/s), drafts accepted 154 of 211, 1 checkpoints
+12-18 01:49:30 basalt serve: decode expert cache hit rate: 78.0% (79356 hits / 101760 lookups)
+12-18 01:49:30 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.6 ms
+12-18 01:49:31 basalt batch: slot 0 takes 168 tokens (copied in 0.0 ms)
+12-18 01:49:38 basalt serve: prompt 168 tokens = 0 reused + 168 read in 748 ms (224.6 tok/s), 717 generated in 7315 ms (98.0 tok/s), drafts accepted 381 of 541, 1 checkpoints
+12-18 01:49:38 basalt serve: decode expert cache hit rate: 78.2% (219130 hits / 280320 lookups)
+12-18 01:49:39 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 22.6 ms
+12-18 01:49:39 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:49:43 basalt serve: prompt 37 tokens = 0 reused + 37 read in 341 ms (108.5 tok/s), 300 generated in 3820 ms (78.5 tok/s), drafts accepted 92 of 138, 1 checkpoints
+12-18 01:49:43 basalt serve: decode expert cache hit rate: 76.9% (85148 hits / 110720 lookups)
+12-18 01:49:43 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 6.8 ms
+12-18 01:49:43 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:49:46 basalt serve: prompt 37 tokens = 32 reused + 5 read in 52 ms (96.4 tok/s), 300 generated in 3596 ms (83.4 tok/s), drafts accepted 85 of 128, 2 checkpoints
+12-18 01:49:46 basalt serve: decode expert cache hit rate: 83.1% (91180 hits / 109760 lookups)
+12-18 01:49:47 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 9.7 ms
+12-18 01:49:47 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:49:50 basalt serve: prompt 37 tokens = 36 reused + 1 read in 21 ms (47.7 tok/s), 300 generated in 3488 ms (86.0 tok/s), drafts accepted 85 of 124, 2 checkpoints
+12-18 01:49:50 basalt serve: decode expert cache hit rate: 86.1% (93348 hits / 108480 lookups)
+12-18 01:49:50 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:49:50 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:49:54 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3503 ms (85.6 tok/s), drafts accepted 86 of 120, 2 checkpoints
+12-18 01:49:54 basalt serve: decode expert cache hit rate: 85.2% (91115 hits / 106880 lookups)
+12-18 01:49:54 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:49:54 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:49:57 basalt batch adapt: window 6000: 37421 swaps in 649 rounds, VRAM hits 15.22 and CPU experts 3.64 per layer-window
+12-18 01:49:57 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.5 tok/s), 300 generated in 3533 ms (84.9 tok/s), drafts accepted 81 of 124, 2 checkpoints
+12-18 01:49:57 basalt serve: decode expert cache hit rate: 86.4% (94295 hits / 109120 lookups)
+12-18 01:49:57 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:49:57 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:01 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.6 tok/s), 300 generated in 3474 ms (86.4 tok/s), drafts accepted 84 of 119, 2 checkpoints
+12-18 01:50:01 basalt serve: decode expert cache hit rate: 86.7% (92354 hits / 106560 lookups)
+12-18 01:50:01 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:01 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:04 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (87.9 tok/s), 300 generated in 3677 ms (81.6 tok/s), drafts accepted 72 of 133, 2 checkpoints
+12-18 01:50:04 basalt serve: decode expert cache hit rate: 87.2% (100695 hits / 115520 lookups)
+12-18 01:50:05 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 18.8 ms
+12-18 01:50:05 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:08 basalt serve: prompt 37 tokens = 36 reused + 1 read in 30 ms (33.2 tok/s), 300 generated in 3652 ms (82.1 tok/s), drafts accepted 72 of 121, 2 checkpoints
+12-18 01:50:08 basalt serve: decode expert cache hit rate: 86.9% (96793 hits / 111360 lookups)
+12-18 01:50:08 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:08 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:12 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.5 tok/s), 300 generated in 3626 ms (82.7 tok/s), drafts accepted 72 of 112, 2 checkpoints
+12-18 01:50:12 basalt serve: decode expert cache hit rate: 86.7% (94309 hits / 108800 lookups)
+12-18 01:50:12 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:12 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:15 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3398 ms (88.3 tok/s), drafts accepted 90 of 125, 2 checkpoints
+12-18 01:50:15 basalt serve: decode expert cache hit rate: 87.2% (93426 hits / 107200 lookups)
+12-18 01:50:15 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 6.2 ms
+12-18 01:50:15 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:19 basalt serve: prompt 37 tokens = 36 reused + 1 read in 17 ms (57.3 tok/s), 300 generated in 3566 ms (84.1 tok/s), drafts accepted 76 of 120, 2 checkpoints
+12-18 01:50:19 basalt serve: decode expert cache hit rate: 88.0% (96897 hits / 110080 lookups)
+12-18 01:50:19 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 9.2 ms
+12-18 01:50:19 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:23 basalt serve: prompt 37 tokens = 36 reused + 1 read in 20 ms (48.9 tok/s), 300 generated in 3658 ms (82.0 tok/s), drafts accepted 79 of 121, 2 checkpoints
+12-18 01:50:23 basalt serve: decode expert cache hit rate: 85.3% (93318 hits / 109440 lookups)
+12-18 01:50:23 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:23 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:26 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.3 tok/s), 300 generated in 3618 ms (82.9 tok/s), drafts accepted 74 of 111, 2 checkpoints
+12-18 01:50:26 basalt serve: decode expert cache hit rate: 87.3% (94133 hits / 107840 lookups)
+12-18 01:50:26 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:26 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:30 basalt batch adapt: window 8000: 26496 swaps in 654 rounds, VRAM hits 10.84 and CPU experts 1.44 per layer-window
+12-18 01:50:30 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3518 ms (85.3 tok/s), drafts accepted 84 of 127, 2 checkpoints
+12-18 01:50:30 basalt serve: decode expert cache hit rate: 87.4% (95666 hits / 109440 lookups)
+12-18 01:50:30 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 24.1 ms
+12-18 01:50:30 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:34 basalt serve: prompt 37 tokens = 36 reused + 1 read in 35 ms (28.3 tok/s), 300 generated in 3521 ms (85.2 tok/s), drafts accepted 82 of 124, 2 checkpoints
+12-18 01:50:34 basalt serve: decode expert cache hit rate: 88.0% (96314 hits / 109440 lookups)
+12-18 01:50:34 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:34 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:37 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3461 ms (86.7 tok/s), drafts accepted 89 of 121, 2 checkpoints
+12-18 01:50:37 basalt serve: decode expert cache hit rate: 86.7% (92126 hits / 106240 lookups)
+12-18 01:50:37 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:37 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:41 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3598 ms (83.4 tok/s), drafts accepted 80 of 120, 2 checkpoints
+12-18 01:50:41 basalt serve: decode expert cache hit rate: 84.4% (91601 hits / 108480 lookups)
+12-18 01:50:41 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:41 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:44 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.8 tok/s), 300 generated in 3523 ms (85.2 tok/s), drafts accepted 83 of 117, 2 checkpoints
+12-18 01:50:44 basalt serve: decode expert cache hit rate: 85.7% (91551 hits / 106880 lookups)
+12-18 01:50:44 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:44 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:48 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.6 tok/s), 300 generated in 3598 ms (83.4 tok/s), drafts accepted 82 of 128, 2 checkpoints
+12-18 01:50:48 basalt serve: decode expert cache hit rate: 86.1% (95097 hits / 110400 lookups)
+12-18 01:50:48 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:48 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:52 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.8 tok/s), 300 generated in 3635 ms (82.5 tok/s), drafts accepted 76 of 114, 2 checkpoints
+12-18 01:50:52 basalt serve: decode expert cache hit rate: 85.7% (92711 hits / 108160 lookups)
+12-18 01:50:52 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 9.7 ms
+12-18 01:50:52 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:55 basalt serve: prompt 37 tokens = 36 reused + 1 read in 21 ms (47.9 tok/s), 300 generated in 3638 ms (82.5 tok/s), drafts accepted 77 of 136, 2 checkpoints
+12-18 01:50:55 basalt serve: decode expert cache hit rate: 86.1% (98941 hits / 114880 lookups)
+12-18 01:50:55 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:56 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:50:59 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.4 tok/s), 300 generated in 3493 ms (85.9 tok/s), drafts accepted 86 of 121, 2 checkpoints
+12-18 01:50:59 basalt serve: decode expert cache hit rate: 85.7% (91581 hits / 106880 lookups)
+12-18 01:50:59 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:50:59 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:02 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3445 ms (87.1 tok/s), drafts accepted 85 of 119, 2 checkpoints
+12-18 01:51:02 basalt serve: decode expert cache hit rate: 87.1% (93094 hits / 106880 lookups)
+12-18 01:51:03 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:03 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:03 basalt batch adapt: window 10000: 27391 swaps in 649 rounds, VRAM hits 10.80 and CPU experts 1.56 per layer-window
+12-18 01:51:06 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3460 ms (86.7 tok/s), drafts accepted 86 of 130, 2 checkpoints
+12-18 01:51:06 basalt serve: decode expert cache hit rate: 87.6% (96477 hits / 110080 lookups)
+12-18 01:51:06 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:06 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:10 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.6 tok/s), 300 generated in 3443 ms (87.1 tok/s), drafts accepted 87 of 122, 2 checkpoints
+12-18 01:51:10 basalt serve: decode expert cache hit rate: 86.9% (92903 hits / 106880 lookups)
+12-18 01:51:10 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 13.4 ms
+12-18 01:51:10 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:13 basalt serve: prompt 37 tokens = 36 reused + 1 read in 25 ms (40.5 tok/s), 300 generated in 3611 ms (83.1 tok/s), drafts accepted 79 of 116, 2 checkpoints
+12-18 01:51:13 basalt serve: decode expert cache hit rate: 84.4% (90778 hits / 107520 lookups)
+12-18 01:51:13 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:13 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:17 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3574 ms (83.9 tok/s), drafts accepted 80 of 114, 2 checkpoints
+12-18 01:51:17 basalt serve: decode expert cache hit rate: 84.2% (89694 hits / 106560 lookups)
+12-18 01:51:17 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:17 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:20 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3509 ms (85.5 tok/s), drafts accepted 83 of 129, 2 checkpoints
+12-18 01:51:20 basalt serve: decode expert cache hit rate: 87.4% (96458 hits / 110400 lookups)
+12-18 01:51:20 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:21 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:24 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.5 tok/s), 300 generated in 3590 ms (83.6 tok/s), drafts accepted 80 of 124, 2 checkpoints
+12-18 01:51:24 basalt serve: decode expert cache hit rate: 85.5% (94089 hits / 110080 lookups)
+12-18 01:51:24 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:24 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:28 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3470 ms (86.5 tok/s), drafts accepted 90 of 134, 2 checkpoints
+12-18 01:51:28 basalt serve: decode expert cache hit rate: 85.4% (93754 hits / 109760 lookups)
+12-18 01:51:28 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 6.5 ms
+12-18 01:51:28 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:31 basalt serve: prompt 37 tokens = 36 reused + 1 read in 18 ms (56.4 tok/s), 300 generated in 3527 ms (85.1 tok/s), drafts accepted 83 of 117, 2 checkpoints
+12-18 01:51:31 basalt serve: decode expert cache hit rate: 84.3% (90095 hits / 106880 lookups)
+12-18 01:51:31 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:31 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:35 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3371 ms (89.0 tok/s), drafts accepted 94 of 134, 2 checkpoints
+12-18 01:51:35 basalt serve: decode expert cache hit rate: 87.5% (95167 hits / 108800 lookups)
+12-18 01:51:35 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:35 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:36 basalt batch adapt: window 12000: 27169 swaps in 646 rounds, VRAM hits 10.90 and CPU experts 1.61 per layer-window
+12-18 01:51:38 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3522 ms (85.2 tok/s), drafts accepted 81 of 114, 2 checkpoints
+12-18 01:51:38 basalt serve: decode expert cache hit rate: 85.7% (91350 hits / 106560 lookups)
+12-18 01:51:38 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 8.9 ms
+12-18 01:51:38 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:42 basalt serve: prompt 37 tokens = 36 reused + 1 read in 20 ms (49.7 tok/s), 300 generated in 3325 ms (90.2 tok/s), drafts accepted 100 of 134, 2 checkpoints
+12-18 01:51:42 basalt serve: decode expert cache hit rate: 85.9% (91849 hits / 106880 lookups)
+12-18 01:51:42 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:42 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:45 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3483 ms (86.1 tok/s), drafts accepted 83 of 128, 2 checkpoints
+12-18 01:51:45 basalt serve: decode expert cache hit rate: 88.2% (97330 hits / 110400 lookups)
+12-18 01:51:45 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:45 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:49 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3507 ms (85.5 tok/s), drafts accepted 86 of 125, 2 checkpoints
+12-18 01:51:49 basalt serve: decode expert cache hit rate: 84.9% (91880 hits / 108160 lookups)
+12-18 01:51:49 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:49 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:52 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3399 ms (88.3 tok/s), drafts accepted 92 of 130, 2 checkpoints
+12-18 01:51:52 basalt serve: decode expert cache hit rate: 86.1% (92263 hits / 107200 lookups)
+12-18 01:51:52 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 10.8 ms
+12-18 01:51:52 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:56 basalt serve: prompt 37 tokens = 36 reused + 1 read in 22 ms (45.5 tok/s), 300 generated in 3506 ms (85.6 tok/s), drafts accepted 82 of 123, 2 checkpoints
+12-18 01:51:56 basalt serve: decode expert cache hit rate: 87.1% (94772 hits / 108800 lookups)
+12-18 01:51:56 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:56 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:51:59 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.6 tok/s), 300 generated in 3522 ms (85.2 tok/s), drafts accepted 90 of 120, 2 checkpoints
+12-18 01:51:59 basalt serve: decode expert cache hit rate: 82.2% (86844 hits / 105600 lookups)
+12-18 01:51:59 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:51:59 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:03 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3526 ms (85.1 tok/s), drafts accepted 82 of 116, 2 checkpoints
+12-18 01:52:03 basalt serve: decode expert cache hit rate: 85.1% (90701 hits / 106560 lookups)
+12-18 01:52:03 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:03 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:07 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3616 ms (83.0 tok/s), drafts accepted 70 of 118, 2 checkpoints
+12-18 01:52:07 basalt serve: decode expert cache hit rate: 89.0% (99138 hits / 111360 lookups)
+12-18 01:52:07 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 8.1 ms
+12-18 01:52:07 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:09 basalt batch adapt: window 14000: 26950 swaps in 650 rounds, VRAM hits 10.92 and CPU experts 1.54 per layer-window
+12-18 01:52:10 basalt serve: prompt 37 tokens = 36 reused + 1 read in 19 ms (51.9 tok/s), 300 generated in 3557 ms (84.3 tok/s), drafts accepted 79 of 126, 2 checkpoints
+12-18 01:52:10 basalt serve: decode expert cache hit rate: 87.3% (96943 hits / 111040 lookups)
+12-18 01:52:10 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:10 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:14 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3755 ms (79.9 tok/s), drafts accepted 70 of 118, 2 checkpoints
+12-18 01:52:14 basalt serve: decode expert cache hit rate: 84.1% (93602 hits / 111360 lookups)
+12-18 01:52:14 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 10.5 ms
+12-18 01:52:14 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:18 basalt serve: prompt 37 tokens = 36 reused + 1 read in 22 ms (46.1 tok/s), 300 generated in 3592 ms (83.5 tok/s), drafts accepted 82 of 124, 2 checkpoints
+12-18 01:52:18 basalt serve: decode expert cache hit rate: 84.6% (92024 hits / 108800 lookups)
+12-18 01:52:18 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:18 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:21 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.8 tok/s), 300 generated in 3619 ms (82.9 tok/s), drafts accepted 73 of 115, 2 checkpoints
+12-18 01:52:21 basalt serve: decode expert cache hit rate: 86.6% (94817 hits / 109440 lookups)
+12-18 01:52:21 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:21 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:25 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.8 tok/s), 300 generated in 3519 ms (85.3 tok/s), drafts accepted 87 of 134, 2 checkpoints
+12-18 01:52:25 basalt serve: decode expert cache hit rate: 85.4% (94278 hits / 110400 lookups)
+12-18 01:52:25 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:25 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:29 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3522 ms (85.2 tok/s), drafts accepted 82 of 112, 2 checkpoints
+12-18 01:52:29 basalt serve: decode expert cache hit rate: 85.2% (89670 hits / 105280 lookups)
+12-18 01:52:29 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:29 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:32 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3681 ms (81.5 tok/s), drafts accepted 69 of 103, 2 checkpoints
+12-18 01:52:32 basalt serve: decode expert cache hit rate: 85.2% (91098 hits / 106880 lookups)
+12-18 01:52:32 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:32 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:36 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3483 ms (86.1 tok/s), drafts accepted 88 of 126, 2 checkpoints
+12-18 01:52:36 basalt serve: decode expert cache hit rate: 85.0% (91633 hits / 107840 lookups)
+12-18 01:52:36 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:36 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:39 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.6 tok/s), 300 generated in 3474 ms (86.3 tok/s), drafts accepted 88 of 119, 2 checkpoints
+12-18 01:52:39 basalt serve: decode expert cache hit rate: 84.5% (89525 hits / 105920 lookups)
+12-18 01:52:39 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:39 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:43 basalt batch adapt: window 16000: 28370 swaps in 646 rounds, VRAM hits 10.58 and CPU experts 1.64 per layer-window
+12-18 01:52:43 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3645 ms (82.3 tok/s), drafts accepted 74 of 123, 2 checkpoints
+12-18 01:52:43 basalt serve: decode expert cache hit rate: 85.7% (95409 hits / 111360 lookups)
+12-18 01:52:43 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 8.4 ms
+12-18 01:52:43 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:47 basalt serve: prompt 37 tokens = 36 reused + 1 read in 20 ms (51.0 tok/s), 300 generated in 3374 ms (88.9 tok/s), drafts accepted 91 of 130, 2 checkpoints
+12-18 01:52:47 basalt serve: decode expert cache hit rate: 87.6% (94697 hits / 108160 lookups)
+12-18 01:52:47 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:47 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:50 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.6 tok/s), 300 generated in 3674 ms (81.6 tok/s), drafts accepted 73 of 116, 2 checkpoints
+12-18 01:52:50 basalt serve: decode expert cache hit rate: 85.0% (93315 hits / 109760 lookups)
+12-18 01:52:50 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:50 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:54 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3556 ms (84.4 tok/s), drafts accepted 79 of 122, 2 checkpoints
+12-18 01:52:54 basalt serve: decode expert cache hit rate: 86.9% (95101 hits / 109440 lookups)
+12-18 01:52:54 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:54 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:52:58 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.7 tok/s), 300 generated in 3578 ms (83.9 tok/s), drafts accepted 76 of 112, 2 checkpoints
+12-18 01:52:58 basalt serve: decode expert cache hit rate: 85.8% (91965 hits / 107200 lookups)
+12-18 01:52:58 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:52:58 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:01 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3606 ms (83.2 tok/s), drafts accepted 79 of 135, 2 checkpoints
+12-18 01:53:01 basalt serve: decode expert cache hit rate: 86.9% (99027 hits / 113920 lookups)
+12-18 01:53:01 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:01 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:05 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3441 ms (87.2 tok/s), drafts accepted 89 of 133, 2 checkpoints
+12-18 01:53:05 basalt serve: decode expert cache hit rate: 86.7% (94844 hits / 109440 lookups)
+12-18 01:53:05 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:05 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:08 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3685 ms (81.4 tok/s), drafts accepted 78 of 124, 2 checkpoints
+12-18 01:53:08 basalt serve: decode expert cache hit rate: 82.9% (91798 hits / 110720 lookups)
+12-18 01:53:09 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:09 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:12 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.5 tok/s), 300 generated in 3571 ms (84.0 tok/s), drafts accepted 80 of 116, 2 checkpoints
+12-18 01:53:12 basalt serve: decode expert cache hit rate: 84.5% (90348 hits / 106880 lookups)
+12-18 01:53:12 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:12 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:16 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3600 ms (83.3 tok/s), drafts accepted 79 of 131, 2 checkpoints
+12-18 01:53:16 basalt serve: decode expert cache hit rate: 85.8% (96675 hits / 112640 lookups)
+12-18 01:53:16 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:16 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:16 basalt batch adapt: window 18000: 27681 swaps in 651 rounds, VRAM hits 10.82 and CPU experts 1.61 per layer-window
+12-18 01:53:20 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3745 ms (80.1 tok/s), drafts accepted 66 of 115, 2 checkpoints
+12-18 01:53:20 basalt serve: decode expert cache hit rate: 86.0% (96053 hits / 111680 lookups)
+12-18 01:53:20 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:20 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:23 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.8 tok/s), 300 generated in 3654 ms (82.1 tok/s), drafts accepted 77 of 118, 2 checkpoints
+12-18 01:53:23 basalt serve: decode expert cache hit rate: 84.3% (91943 hits / 109120 lookups)
+12-18 01:53:23 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:23 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:27 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3528 ms (85.0 tok/s), drafts accepted 81 of 125, 2 checkpoints
+12-18 01:53:27 basalt serve: decode expert cache hit rate: 86.8% (95524 hits / 110080 lookups)
+12-18 01:53:27 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:27 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:31 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3554 ms (84.4 tok/s), drafts accepted 79 of 112, 2 checkpoints
+12-18 01:53:31 basalt serve: decode expert cache hit rate: 85.6% (91181 hits / 106560 lookups)
+12-18 01:53:31 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 11.6 ms
+12-18 01:53:31 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:34 basalt serve: prompt 37 tokens = 36 reused + 1 read in 23 ms (43.9 tok/s), 300 generated in 3463 ms (86.6 tok/s), drafts accepted 87 of 122, 2 checkpoints
+12-18 01:53:34 basalt serve: decode expert cache hit rate: 86.5% (92768 hits / 107200 lookups)
+12-18 01:53:34 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:34 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:38 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3430 ms (87.5 tok/s), drafts accepted 88 of 124, 2 checkpoints
+12-18 01:53:38 basalt serve: decode expert cache hit rate: 86.8% (93012 hits / 107200 lookups)
+12-18 01:53:38 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:38 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:41 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3365 ms (89.2 tok/s), drafts accepted 100 of 145, 2 checkpoints
+12-18 01:53:41 basalt serve: decode expert cache hit rate: 85.9% (94779 hits / 110400 lookups)
+12-18 01:53:41 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:41 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:45 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3511 ms (85.5 tok/s), drafts accepted 80 of 114, 2 checkpoints
+12-18 01:53:45 basalt serve: decode expert cache hit rate: 87.5% (93509 hits / 106880 lookups)
+12-18 01:53:45 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 12.1 ms
+12-18 01:53:45 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:48 basalt serve: prompt 37 tokens = 36 reused + 1 read in 23 ms (42.8 tok/s), 300 generated in 3543 ms (84.7 tok/s), drafts accepted 81 of 111, 2 checkpoints
+12-18 01:53:48 basalt serve: decode expert cache hit rate: 84.6% (89069 hits / 105280 lookups)
+12-18 01:53:48 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:48 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:49 basalt batch adapt: window 20000: 27272 swaps in 644 rounds, VRAM hits 10.74 and CPU experts 1.56 per layer-window
+12-18 01:53:52 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3564 ms (84.2 tok/s), drafts accepted 84 of 129, 2 checkpoints
+12-18 01:53:52 basalt serve: decode expert cache hit rate: 84.8% (93587 hits / 110400 lookups)
+12-18 01:53:52 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 20.1 ms
+12-18 01:53:52 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:55 basalt serve: prompt 37 tokens = 36 reused + 1 read in 31 ms (32.0 tok/s), 300 generated in 3557 ms (84.3 tok/s), drafts accepted 78 of 115, 2 checkpoints
+12-18 01:53:55 basalt serve: decode expert cache hit rate: 86.2% (92909 hits / 107840 lookups)
+12-18 01:53:55 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:53:55 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:53:59 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3541 ms (84.7 tok/s), drafts accepted 78 of 121, 2 checkpoints
+12-18 01:53:59 basalt serve: decode expert cache hit rate: 87.4% (95971 hits / 109760 lookups)
+12-18 01:53:59 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 5.2 ms
+12-18 01:53:59 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:03 basalt serve: prompt 37 tokens = 36 reused + 1 read in 16 ms (61.1 tok/s), 300 generated in 3605 ms (83.2 tok/s), drafts accepted 75 of 112, 2 checkpoints
+12-18 01:54:03 basalt serve: decode expert cache hit rate: 86.2% (92967 hits / 107840 lookups)
+12-18 01:54:03 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:03 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:06 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.6 tok/s), 300 generated in 3591 ms (83.5 tok/s), drafts accepted 85 of 132, 2 checkpoints
+12-18 01:54:06 basalt serve: decode expert cache hit rate: 83.4% (92620 hits / 111040 lookups)
+12-18 01:54:06 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:06 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:10 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3555 ms (84.4 tok/s), drafts accepted 83 of 129, 2 checkpoints
+12-18 01:54:10 basalt serve: decode expert cache hit rate: 85.7% (94911 hits / 110720 lookups)
+12-18 01:54:10 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:10 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:14 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3676 ms (81.6 tok/s), drafts accepted 76 of 121, 2 checkpoints
+12-18 01:54:14 basalt serve: decode expert cache hit rate: 84.1% (92843 hits / 110400 lookups)
+12-18 01:54:14 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 7.3 ms
+12-18 01:54:14 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:17 basalt serve: prompt 37 tokens = 36 reused + 1 read in 19 ms (53.9 tok/s), 300 generated in 3555 ms (84.4 tok/s), drafts accepted 79 of 132, 2 checkpoints
+12-18 01:54:17 basalt serve: decode expert cache hit rate: 88.2% (99666 hits / 112960 lookups)
+12-18 01:54:17 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 5.2 ms
+12-18 01:54:17 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:21 basalt serve: prompt 37 tokens = 36 reused + 1 read in 16 ms (61.0 tok/s), 300 generated in 3676 ms (81.6 tok/s), drafts accepted 79 of 132, 2 checkpoints
+12-18 01:54:21 basalt serve: decode expert cache hit rate: 83.7% (94501 hits / 112960 lookups)
+12-18 01:54:21 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 10.5 ms
+12-18 01:54:21 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:22 basalt batch adapt: window 22000: 28060 swaps in 650 rounds, VRAM hits 10.78 and CPU experts 1.62 per layer-window
+12-18 01:54:25 basalt serve: prompt 37 tokens = 36 reused + 1 read in 22 ms (46.0 tok/s), 300 generated in 3781 ms (79.3 tok/s), drafts accepted 69 of 119, 2 checkpoints
+12-18 01:54:25 basalt serve: decode expert cache hit rate: 82.9% (92887 hits / 112000 lookups)
+12-18 01:54:25 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:25 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:28 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3458 ms (86.8 tok/s), drafts accepted 88 of 131, 2 checkpoints
+12-18 01:54:28 basalt serve: decode expert cache hit rate: 87.0% (95209 hits / 109440 lookups)
+12-18 01:54:29 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:29 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:32 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3597 ms (83.4 tok/s), drafts accepted 74 of 115, 2 checkpoints
+12-18 01:54:32 basalt serve: decode expert cache hit rate: 86.8% (94737 hits / 109120 lookups)
+12-18 01:54:32 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:32 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:36 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3441 ms (87.2 tok/s), drafts accepted 88 of 128, 2 checkpoints
+12-18 01:54:36 basalt serve: decode expert cache hit rate: 86.7% (94105 hits / 108480 lookups)
+12-18 01:54:36 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:36 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:39 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3503 ms (85.6 tok/s), drafts accepted 85 of 123, 2 checkpoints
+12-18 01:54:39 basalt serve: decode expert cache hit rate: 86.1% (93116 hits / 108160 lookups)
+12-18 01:54:39 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 14.8 ms
+12-18 01:54:39 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:43 basalt serve: prompt 37 tokens = 36 reused + 1 read in 26 ms (38.5 tok/s), 300 generated in 3707 ms (80.9 tok/s), drafts accepted 72 of 116, 2 checkpoints
+12-18 01:54:43 basalt serve: decode expert cache hit rate: 83.8% (92218 hits / 110080 lookups)
+12-18 01:54:43 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 11.3 ms
+12-18 01:54:43 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:47 basalt serve: prompt 37 tokens = 36 reused + 1 read in 23 ms (44.4 tok/s), 300 generated in 3524 ms (85.1 tok/s), drafts accepted 82 of 113, 2 checkpoints
+12-18 01:54:47 basalt serve: decode expert cache hit rate: 85.4% (90152 hits / 105600 lookups)
+12-18 01:54:47 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:47 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:50 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3626 ms (82.7 tok/s), drafts accepted 82 of 119, 2 checkpoints
+12-18 01:54:50 basalt serve: decode expert cache hit rate: 82.5% (88969 hits / 107840 lookups)
+12-18 01:54:50 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:50 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:54 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3471 ms (86.4 tok/s), drafts accepted 83 of 123, 2 checkpoints
+12-18 01:54:54 basalt serve: decode expert cache hit rate: 87.6% (95021 hits / 108480 lookups)
+12-18 01:54:54 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:54 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:54:56 basalt batch adapt: window 24000: 27478 swaps in 649 rounds, VRAM hits 10.64 and CPU experts 1.61 per layer-window
+12-18 01:54:57 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3624 ms (82.8 tok/s), drafts accepted 78 of 115, 2 checkpoints
+12-18 01:54:57 basalt serve: decode expert cache hit rate: 83.9% (90509 hits / 107840 lookups)
+12-18 01:54:58 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:54:58 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:01 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3526 ms (85.1 tok/s), drafts accepted 83 of 125, 2 checkpoints
+12-18 01:55:01 basalt serve: decode expert cache hit rate: 86.2% (94099 hits / 109120 lookups)
+12-18 01:55:01 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:01 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:05 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3766 ms (79.7 tok/s), drafts accepted 63 of 104, 2 checkpoints
+12-18 01:55:05 basalt serve: decode expert cache hit rate: 85.6% (92843 hits / 108480 lookups)
+12-18 01:55:05 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 13.7 ms
+12-18 01:55:05 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:08 basalt serve: prompt 37 tokens = 36 reused + 1 read in 25 ms (40.1 tok/s), 300 generated in 3485 ms (86.1 tok/s), drafts accepted 87 of 127, 2 checkpoints
+12-18 01:55:08 basalt serve: decode expert cache hit rate: 86.2% (93758 hits / 108800 lookups)
+12-18 01:55:08 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:09 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:12 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3456 ms (86.8 tok/s), drafts accepted 87 of 120, 2 checkpoints
+12-18 01:55:12 basalt serve: decode expert cache hit rate: 86.0% (91680 hits / 106560 lookups)
+12-18 01:55:12 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:12 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:16 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3695 ms (81.2 tok/s), drafts accepted 72 of 125, 2 checkpoints
+12-18 01:55:16 basalt serve: decode expert cache hit rate: 85.5% (96307 hits / 112640 lookups)
+12-18 01:55:16 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:16 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:19 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3507 ms (85.5 tok/s), drafts accepted 83 of 128, 2 checkpoints
+12-18 01:55:19 basalt serve: decode expert cache hit rate: 87.2% (96271 hits / 110400 lookups)
+12-18 01:55:19 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 10.0 ms
+12-18 01:55:19 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:23 basalt serve: prompt 37 tokens = 36 reused + 1 read in 21 ms (47.2 tok/s), 300 generated in 3665 ms (81.8 tok/s), drafts accepted 71 of 114, 2 checkpoints
+12-18 01:55:23 basalt serve: decode expert cache hit rate: 86.4% (94883 hits / 109760 lookups)
+12-18 01:55:23 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:23 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:27 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3595 ms (83.5 tok/s), drafts accepted 75 of 114, 2 checkpoints
+12-18 01:55:27 basalt serve: decode expert cache hit rate: 86.5% (93508 hits / 108160 lookups)
+12-18 01:55:27 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:27 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:29 basalt batch adapt: window 26000: 27158 swaps in 649 rounds, VRAM hits 10.67 and CPU experts 1.56 per layer-window
+12-18 01:55:30 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3504 ms (85.6 tok/s), drafts accepted 85 of 135, 2 checkpoints
+12-18 01:55:30 basalt serve: decode expert cache hit rate: 87.7% (98274 hits / 112000 lookups)
+12-18 01:55:30 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 6.3 ms
+12-18 01:55:30 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:34 basalt serve: prompt 37 tokens = 36 reused + 1 read in 17 ms (57.3 tok/s), 300 generated in 3560 ms (84.3 tok/s), drafts accepted 83 of 134, 2 checkpoints
+12-18 01:55:34 basalt serve: decode expert cache hit rate: 86.3% (96669 hits / 112000 lookups)
+12-18 01:55:34 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:34 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:38 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3624 ms (82.8 tok/s), drafts accepted 81 of 122, 2 checkpoints
+12-18 01:55:38 basalt serve: decode expert cache hit rate: 83.8% (91472 hits / 109120 lookups)
+12-18 01:55:38 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:38 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:41 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.7 tok/s), 300 generated in 3504 ms (85.6 tok/s), drafts accepted 88 of 137, 2 checkpoints
+12-18 01:55:41 basalt serve: decode expert cache hit rate: 85.4% (95353 hits / 111680 lookups)
+12-18 01:55:41 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:41 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:45 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3521 ms (85.2 tok/s), drafts accepted 81 of 113, 2 checkpoints
+12-18 01:55:45 basalt serve: decode expert cache hit rate: 85.9% (90993 hits / 105920 lookups)
+12-18 01:55:45 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:45 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:48 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3349 ms (89.6 tok/s), drafts accepted 94 of 126, 2 checkpoints
+12-18 01:55:48 basalt serve: decode expert cache hit rate: 86.7% (91825 hits / 105920 lookups)
+12-18 01:55:48 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 10.5 ms
+12-18 01:55:48 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:52 basalt serve: prompt 37 tokens = 36 reused + 1 read in 22 ms (45.9 tok/s), 300 generated in 3474 ms (86.4 tok/s), drafts accepted 85 of 125, 2 checkpoints
+12-18 01:55:52 basalt serve: decode expert cache hit rate: 87.2% (94900 hits / 108800 lookups)
+12-18 01:55:52 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:52 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:55 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3566 ms (84.1 tok/s), drafts accepted 78 of 120, 2 checkpoints
+12-18 01:55:55 basalt serve: decode expert cache hit rate: 86.7% (94896 hits / 109440 lookups)
+12-18 01:55:55 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:55 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:55:59 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3725 ms (80.5 tok/s), drafts accepted 72 of 109, 2 checkpoints
+12-18 01:55:59 basalt serve: decode expert cache hit rate: 82.7% (89159 hits / 107840 lookups)
+12-18 01:55:59 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:55:59 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:02 basalt batch adapt: window 28000: 28014 swaps in 647 rounds, VRAM hits 10.86 and CPU experts 1.62 per layer-window
+12-18 01:56:03 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3539 ms (84.8 tok/s), drafts accepted 86 of 129, 2 checkpoints
+12-18 01:56:03 basalt serve: decode expert cache hit rate: 85.3% (93605 hits / 109760 lookups)
+12-18 01:56:03 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 7.6 ms
+12-18 01:56:03 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:06 basalt serve: prompt 37 tokens = 36 reused + 1 read in 19 ms (53.1 tok/s), 300 generated in 3499 ms (85.7 tok/s), drafts accepted 85 of 118, 2 checkpoints
+12-18 01:56:06 basalt serve: decode expert cache hit rate: 85.5% (91084 hits / 106560 lookups)
+12-18 01:56:06 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 8.1 ms
+12-18 01:56:06 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:10 basalt serve: prompt 37 tokens = 36 reused + 1 read in 19 ms (51.7 tok/s), 300 generated in 3583 ms (83.7 tok/s), drafts accepted 82 of 123, 2 checkpoints
+12-18 01:56:10 basalt serve: decode expert cache hit rate: 84.8% (92516 hits / 109120 lookups)
+12-18 01:56:10 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 16.6 ms
+12-18 01:56:10 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:14 basalt serve: prompt 37 tokens = 36 reused + 1 read in 28 ms (35.9 tok/s), 300 generated in 3520 ms (85.2 tok/s), drafts accepted 86 of 127, 2 checkpoints
+12-18 01:56:14 basalt serve: decode expert cache hit rate: 84.5% (91907 hits / 108800 lookups)
+12-18 01:56:14 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:14 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:17 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3577 ms (83.9 tok/s), drafts accepted 83 of 127, 2 checkpoints
+12-18 01:56:17 basalt serve: decode expert cache hit rate: 84.4% (92326 hits / 109440 lookups)
+12-18 01:56:17 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:17 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:21 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.5 tok/s), 300 generated in 3495 ms (85.8 tok/s), drafts accepted 84 of 132, 2 checkpoints
+12-18 01:56:21 basalt serve: decode expert cache hit rate: 88.0% (97763 hits / 111040 lookups)
+12-18 01:56:21 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 11.3 ms
+12-18 01:56:21 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:24 basalt serve: prompt 37 tokens = 36 reused + 1 read in 23 ms (44.4 tok/s), 300 generated in 3679 ms (81.5 tok/s), drafts accepted 68 of 110, 2 checkpoints
+12-18 01:56:24 basalt serve: decode expert cache hit rate: 87.4% (95674 hits / 109440 lookups)
+12-18 01:56:25 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:25 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:28 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3630 ms (82.6 tok/s), drafts accepted 77 of 114, 2 checkpoints
+12-18 01:56:28 basalt serve: decode expert cache hit rate: 84.2% (90795 hits / 107840 lookups)
+12-18 01:56:28 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:28 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:32 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3652 ms (82.1 tok/s), drafts accepted 74 of 122, 2 checkpoints
+12-18 01:56:32 basalt serve: decode expert cache hit rate: 86.0% (95512 hits / 111040 lookups)
+12-18 01:56:32 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:32 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:35 basalt batch adapt: window 30000: 27815 swaps in 650 rounds, VRAM hits 10.68 and CPU experts 1.62 per layer-window
+12-18 01:56:36 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3655 ms (82.1 tok/s), drafts accepted 80 of 125, 2 checkpoints
+12-18 01:56:36 basalt serve: decode expert cache hit rate: 83.4% (92100 hits / 110400 lookups)
+12-18 01:56:36 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:36 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:39 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3447 ms (87.0 tok/s), drafts accepted 87 of 129, 2 checkpoints
+12-18 01:56:39 basalt serve: decode expert cache hit rate: 87.0% (95256 hits / 109440 lookups)
+12-18 01:56:39 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:39 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:43 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3465 ms (86.6 tok/s), drafts accepted 87 of 116, 2 checkpoints
+12-18 01:56:43 basalt serve: decode expert cache hit rate: 85.6% (90078 hits / 105280 lookups)
+12-18 01:56:43 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:43 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:46 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.6 tok/s), 300 generated in 3658 ms (82.0 tok/s), drafts accepted 75 of 123, 2 checkpoints
+12-18 01:56:46 basalt serve: decode expert cache hit rate: 85.6% (95009 hits / 111040 lookups)
+12-18 01:56:46 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:46 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:50 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3702 ms (81.0 tok/s), drafts accepted 74 of 112, 2 checkpoints
+12-18 01:56:50 basalt serve: decode expert cache hit rate: 83.8% (90683 hits / 108160 lookups)
+12-18 01:56:50 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 6.0 ms
+12-18 01:56:50 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:54 basalt serve: prompt 37 tokens = 36 reused + 1 read in 17 ms (58.1 tok/s), 300 generated in 3634 ms (82.5 tok/s), drafts accepted 75 of 126, 2 checkpoints
+12-18 01:56:54 basalt serve: decode expert cache hit rate: 86.2% (96003 hits / 111360 lookups)
+12-18 01:56:54 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 6.5 ms
+12-18 01:56:54 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:56:57 basalt serve: prompt 37 tokens = 36 reused + 1 read in 18 ms (56.2 tok/s), 300 generated in 3545 ms (84.6 tok/s), drafts accepted 86 of 129, 2 checkpoints
+12-18 01:56:57 basalt serve: decode expert cache hit rate: 85.1% (93380 hits / 109760 lookups)
+12-18 01:56:57 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:56:57 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:01 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3678 ms (81.6 tok/s), drafts accepted 73 of 121, 2 checkpoints
+12-18 01:57:01 basalt serve: decode expert cache hit rate: 85.2% (94929 hits / 111360 lookups)
+12-18 01:57:01 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 12.1 ms
+12-18 01:57:01 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:05 basalt serve: prompt 37 tokens = 36 reused + 1 read in 23 ms (42.9 tok/s), 300 generated in 3508 ms (85.5 tok/s), drafts accepted 85 of 141, 2 checkpoints
+12-18 01:57:05 basalt serve: decode expert cache hit rate: 88.2% (100141 hits / 113600 lookups)
+12-18 01:57:05 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 8.9 ms
+12-18 01:57:05 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:08 basalt batch adapt: window 32000: 27571 swaps in 647 rounds, VRAM hits 10.79 and CPU experts 1.61 per layer-window
+12-18 01:57:08 basalt serve: prompt 37 tokens = 36 reused + 1 read in 20 ms (49.7 tok/s), 300 generated in 3636 ms (82.5 tok/s), drafts accepted 77 of 116, 2 checkpoints
+12-18 01:57:08 basalt serve: decode expert cache hit rate: 84.4% (91527 hits / 108480 lookups)
+12-18 01:57:09 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:09 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:12 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3508 ms (85.5 tok/s), drafts accepted 82 of 123, 2 checkpoints
+12-18 01:57:12 basalt serve: decode expert cache hit rate: 86.9% (94556 hits / 108800 lookups)
+12-18 01:57:12 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:12 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:16 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3463 ms (86.6 tok/s), drafts accepted 86 of 119, 2 checkpoints
+12-18 01:57:16 basalt serve: decode expert cache hit rate: 86.7% (92140 hits / 106240 lookups)
+12-18 01:57:16 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:16 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:19 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3510 ms (85.5 tok/s), drafts accepted 84 of 120, 2 checkpoints
+12-18 01:57:19 basalt serve: decode expert cache hit rate: 86.0% (92451 hits / 107520 lookups)
+12-18 01:57:19 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:19 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:23 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3563 ms (84.2 tok/s), drafts accepted 79 of 113, 2 checkpoints
+12-18 01:57:23 basalt serve: decode expert cache hit rate: 85.2% (90772 hits / 106560 lookups)
+12-18 01:57:23 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:23 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:27 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.7 tok/s), 300 generated in 3719 ms (80.7 tok/s), drafts accepted 75 of 122, 2 checkpoints
+12-18 01:57:27 basalt serve: decode expert cache hit rate: 84.3% (93557 hits / 111040 lookups)
+12-18 01:57:27 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:27 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:30 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3494 ms (85.9 tok/s), drafts accepted 85 of 128, 2 checkpoints
+12-18 01:57:30 basalt serve: decode expert cache hit rate: 87.1% (95621 hits / 109760 lookups)
+12-18 01:57:30 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 7.9 ms
+12-18 01:57:30 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:34 basalt serve: prompt 37 tokens = 36 reused + 1 read in 19 ms (52.4 tok/s), 300 generated in 3599 ms (83.4 tok/s), drafts accepted 80 of 129, 2 checkpoints
+12-18 01:57:34 basalt serve: decode expert cache hit rate: 86.1% (96112 hits / 111680 lookups)
+12-18 01:57:34 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:34 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:37 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3520 ms (85.2 tok/s), drafts accepted 79 of 119, 2 checkpoints
+12-18 01:57:37 basalt serve: decode expert cache hit rate: 87.9% (95389 hits / 108480 lookups)
+12-18 01:57:37 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:37 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:41 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3539 ms (84.8 tok/s), drafts accepted 82 of 121, 2 checkpoints
+12-18 01:57:41 basalt serve: decode expert cache hit rate: 86.4% (93184 hits / 107840 lookups)
+12-18 01:57:41 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:41 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:42 basalt batch adapt: window 34000: 27195 swaps in 646 rounds, VRAM hits 10.77 and CPU experts 1.54 per layer-window
+12-18 01:57:45 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3617 ms (83.0 tok/s), drafts accepted 77 of 124, 2 checkpoints
+12-18 01:57:45 basalt serve: decode expert cache hit rate: 86.0% (95494 hits / 111040 lookups)
+12-18 01:57:45 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 12.7 ms
+12-18 01:57:45 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:48 basalt serve: prompt 37 tokens = 36 reused + 1 read in 24 ms (41.7 tok/s), 300 generated in 3607 ms (83.2 tok/s), drafts accepted 78 of 116, 2 checkpoints
+12-18 01:57:48 basalt serve: decode expert cache hit rate: 84.8% (91754 hits / 108160 lookups)
+12-18 01:57:48 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:48 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:52 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3573 ms (84.0 tok/s), drafts accepted 78 of 129, 2 checkpoints
+12-18 01:57:52 basalt serve: decode expert cache hit rate: 87.1% (97885 hits / 112320 lookups)
+12-18 01:57:52 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:52 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:55 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.7 tok/s), 300 generated in 3487 ms (86.0 tok/s), drafts accepted 88 of 132, 2 checkpoints
+12-18 01:57:55 basalt serve: decode expert cache hit rate: 86.3% (94967 hits / 110080 lookups)
+12-18 01:57:56 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 9.2 ms
+12-18 01:57:56 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:57:59 basalt serve: prompt 37 tokens = 36 reused + 1 read in 20 ms (49.0 tok/s), 300 generated in 3599 ms (83.4 tok/s), drafts accepted 78 of 118, 2 checkpoints
+12-18 01:57:59 basalt serve: decode expert cache hit rate: 85.0% (92218 hits / 108480 lookups)
+12-18 01:57:59 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:57:59 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:03 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3491 ms (85.9 tok/s), drafts accepted 85 of 125, 2 checkpoints
+12-18 01:58:03 basalt serve: decode expert cache hit rate: 86.2% (93553 hits / 108480 lookups)
+12-18 01:58:03 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:03 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:06 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3526 ms (85.1 tok/s), drafts accepted 80 of 120, 2 checkpoints
+12-18 01:58:06 basalt serve: decode expert cache hit rate: 86.7% (94372 hits / 108800 lookups)
+12-18 01:58:06 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:06 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:10 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3540 ms (84.8 tok/s), drafts accepted 84 of 125, 2 checkpoints
+12-18 01:58:10 basalt serve: decode expert cache hit rate: 85.6% (93137 hits / 108800 lookups)
+12-18 01:58:10 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:10 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:14 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3653 ms (82.1 tok/s), drafts accepted 74 of 123, 2 checkpoints
+12-18 01:58:14 basalt serve: decode expert cache hit rate: 85.5% (95480 hits / 111680 lookups)
+12-18 01:58:14 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:14 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:15 basalt batch adapt: window 36000: 27461 swaps in 649 rounds, VRAM hits 10.81 and CPU experts 1.59 per layer-window
+12-18 01:58:17 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3646 ms (82.3 tok/s), drafts accepted 76 of 114, 2 checkpoints
+12-18 01:58:17 basalt serve: decode expert cache hit rate: 83.7% (90219 hits / 107840 lookups)
+12-18 01:58:17 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:17 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:21 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.5 tok/s), 300 generated in 3374 ms (88.9 tok/s), drafts accepted 93 of 141, 2 checkpoints
+12-18 01:58:21 basalt serve: decode expert cache hit rate: 88.0% (97720 hits / 111040 lookups)
+12-18 01:58:21 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 15.8 ms
+12-18 01:58:21 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:24 basalt serve: prompt 37 tokens = 36 reused + 1 read in 27 ms (37.0 tok/s), 300 generated in 3626 ms (82.7 tok/s), drafts accepted 72 of 106, 2 checkpoints
+12-18 01:58:24 basalt serve: decode expert cache hit rate: 85.7% (91630 hits / 106880 lookups)
+12-18 01:58:25 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:25 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:28 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3501 ms (85.7 tok/s), drafts accepted 86 of 126, 2 checkpoints
+12-18 01:58:28 basalt serve: decode expert cache hit rate: 85.6% (92609 hits / 108160 lookups)
+12-18 01:58:28 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 6.3 ms
+12-18 01:58:28 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:32 basalt serve: prompt 37 tokens = 36 reused + 1 read in 17 ms (57.2 tok/s), 300 generated in 3537 ms (84.8 tok/s), drafts accepted 80 of 119, 2 checkpoints
+12-18 01:58:32 basalt serve: decode expert cache hit rate: 86.1% (93131 hits / 108160 lookups)
+12-18 01:58:32 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 8.9 ms
+12-18 01:58:32 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:35 basalt serve: prompt 37 tokens = 36 reused + 1 read in 20 ms (49.6 tok/s), 300 generated in 3605 ms (83.2 tok/s), drafts accepted 76 of 119, 2 checkpoints
+12-18 01:58:35 basalt serve: decode expert cache hit rate: 85.6% (93728 hits / 109440 lookups)
+12-18 01:58:35 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 11.6 ms
+12-18 01:58:35 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:39 basalt serve: prompt 37 tokens = 36 reused + 1 read in 23 ms (44.0 tok/s), 300 generated in 3578 ms (83.9 tok/s), drafts accepted 82 of 121, 2 checkpoints
+12-18 01:58:39 basalt serve: decode expert cache hit rate: 84.1% (91234 hits / 108480 lookups)
+12-18 01:58:39 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:39 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:43 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3665 ms (81.8 tok/s), drafts accepted 73 of 123, 2 checkpoints
+12-18 01:58:43 basalt serve: decode expert cache hit rate: 86.6% (97042 hits / 112000 lookups)
+12-18 01:58:43 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:43 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:46 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3614 ms (83.0 tok/s), drafts accepted 74 of 110, 2 checkpoints
+12-18 01:58:46 basalt serve: decode expert cache hit rate: 86.2% (92664 hits / 107520 lookups)
+12-18 01:58:46 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 15.3 ms
+12-18 01:58:46 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:48 basalt batch adapt: window 38000: 26889 swaps in 647 rounds, VRAM hits 10.67 and CPU experts 1.56 per layer-window
+12-18 01:58:50 basalt serve: prompt 37 tokens = 36 reused + 1 read in 26 ms (37.7 tok/s), 300 generated in 3506 ms (85.6 tok/s), drafts accepted 81 of 114, 2 checkpoints
+12-18 01:58:50 basalt serve: decode expert cache hit rate: 86.6% (92293 hits / 106560 lookups)
+12-18 01:58:50 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:50 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:54 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3529 ms (85.0 tok/s), drafts accepted 82 of 128, 2 checkpoints
+12-18 01:58:54 basalt serve: decode expert cache hit rate: 87.2% (96269 hits / 110400 lookups)
+12-18 01:58:54 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:54 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:58:57 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.8 tok/s), 300 generated in 3629 ms (82.7 tok/s), drafts accepted 79 of 126, 2 checkpoints
+12-18 01:58:57 basalt serve: decode expert cache hit rate: 84.5% (93864 hits / 111040 lookups)
+12-18 01:58:57 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:58:57 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:01 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3530 ms (85.0 tok/s), drafts accepted 83 of 135, 2 checkpoints
+12-18 01:59:01 basalt serve: decode expert cache hit rate: 87.3% (98095 hits / 112320 lookups)
+12-18 01:59:01 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:01 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:04 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3426 ms (87.6 tok/s), drafts accepted 87 of 126, 2 checkpoints
+12-18 01:59:04 basalt serve: decode expert cache hit rate: 88.3% (95832 hits / 108480 lookups)
+12-18 01:59:04 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:04 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:08 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3473 ms (86.4 tok/s), drafts accepted 84 of 115, 2 checkpoints
+12-18 01:59:08 basalt serve: decode expert cache hit rate: 86.3% (91405 hits / 105920 lookups)
+12-18 01:59:08 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 10.5 ms
+12-18 01:59:08 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:11 basalt serve: prompt 37 tokens = 36 reused + 1 read in 22 ms (46.1 tok/s), 300 generated in 3578 ms (83.8 tok/s), drafts accepted 79 of 113, 2 checkpoints
+12-18 01:59:11 basalt serve: decode expert cache hit rate: 84.8% (90408 hits / 106560 lookups)
+12-18 01:59:12 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 4.7 ms
+12-18 01:59:12 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:15 basalt serve: prompt 37 tokens = 36 reused + 1 read in 16 ms (63.0 tok/s), 300 generated in 3522 ms (85.2 tok/s), drafts accepted 86 of 132, 2 checkpoints
+12-18 01:59:15 basalt serve: decode expert cache hit rate: 86.2% (94312 hits / 109440 lookups)
+12-18 01:59:15 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:15 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:19 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3609 ms (83.1 tok/s), drafts accepted 76 of 125, 2 checkpoints
+12-18 01:59:19 basalt serve: decode expert cache hit rate: 86.9% (97047 hits / 111680 lookups)
+12-18 01:59:19 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:19 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:21 basalt batch adapt: window 40000: 27091 swaps in 650 rounds, VRAM hits 10.87 and CPU experts 1.53 per layer-window
+12-18 01:59:22 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3549 ms (84.5 tok/s), drafts accepted 84 of 119, 2 checkpoints
+12-18 01:59:22 basalt serve: decode expert cache hit rate: 84.5% (90541 hits / 107200 lookups)
+12-18 01:59:22 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:22 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:26 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3486 ms (86.1 tok/s), drafts accepted 85 of 137, 2 checkpoints
+12-18 01:59:26 basalt serve: decode expert cache hit rate: 88.4% (99022 hits / 112000 lookups)
+12-18 01:59:26 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:26 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:30 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3553 ms (84.4 tok/s), drafts accepted 75 of 112, 2 checkpoints
+12-18 01:59:30 basalt serve: decode expert cache hit rate: 87.7% (94541 hits / 107840 lookups)
+12-18 01:59:30 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:30 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:33 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3512 ms (85.4 tok/s), drafts accepted 85 of 134, 2 checkpoints
+12-18 01:59:33 basalt serve: decode expert cache hit rate: 86.5% (96290 hits / 111360 lookups)
+12-18 01:59:33 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:33 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:37 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3549 ms (84.5 tok/s), drafts accepted 85 of 124, 2 checkpoints
+12-18 01:59:37 basalt serve: decode expert cache hit rate: 84.6% (91750 hits / 108480 lookups)
+12-18 01:59:37 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:37 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:40 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.5 tok/s), 300 generated in 3542 ms (84.7 tok/s), drafts accepted 79 of 114, 2 checkpoints
+12-18 01:59:40 basalt serve: decode expert cache hit rate: 86.3% (92541 hits / 107200 lookups)
+12-18 01:59:40 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 12.4 ms
+12-18 01:59:40 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:44 basalt serve: prompt 37 tokens = 36 reused + 1 read in 24 ms (42.5 tok/s), 300 generated in 3497 ms (85.8 tok/s), drafts accepted 84 of 130, 2 checkpoints
+12-18 01:59:44 basalt serve: decode expert cache hit rate: 87.2% (96244 hits / 110400 lookups)
+12-18 01:59:44 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:44 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:47 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3517 ms (85.3 tok/s), drafts accepted 86 of 127, 2 checkpoints
+12-18 01:59:47 basalt serve: decode expert cache hit rate: 85.3% (93080 hits / 109120 lookups)
+12-18 01:59:48 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:48 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:51 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3525 ms (85.1 tok/s), drafts accepted 82 of 119, 2 checkpoints
+12-18 01:59:51 basalt serve: decode expert cache hit rate: 86.2% (92995 hits / 107840 lookups)
+12-18 01:59:51 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 25.4 ms
+12-18 01:59:51 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:54 basalt batch adapt: window 42000: 26882 swaps in 654 rounds, VRAM hits 10.95 and CPU experts 1.53 per layer-window
+12-18 01:59:55 basalt serve: prompt 37 tokens = 36 reused + 1 read in 37 ms (27.3 tok/s), 300 generated in 3529 ms (85.0 tok/s), drafts accepted 82 of 121, 2 checkpoints
+12-18 01:59:55 basalt serve: decode expert cache hit rate: 86.5% (93864 hits / 108480 lookups)
+12-18 01:59:55 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 25.7 ms
+12-18 01:59:55 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 01:59:58 basalt serve: prompt 37 tokens = 36 reused + 1 read in 37 ms (27.1 tok/s), 300 generated in 3732 ms (80.4 tok/s), drafts accepted 75 of 128, 2 checkpoints
+12-18 01:59:58 basalt serve: decode expert cache hit rate: 84.2% (94829 hits / 112640 lookups)
+12-18 01:59:59 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 01:59:59 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:02 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3363 ms (89.2 tok/s), drafts accepted 97 of 135, 2 checkpoints
+12-18 02:00:02 basalt serve: decode expert cache hit rate: 86.5% (93506 hits / 108160 lookups)
+12-18 02:00:02 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:02 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:06 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3596 ms (83.4 tok/s), drafts accepted 78 of 131, 2 checkpoints
+12-18 02:00:06 basalt serve: decode expert cache hit rate: 87.0% (98309 hits / 112960 lookups)
+12-18 02:00:06 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:06 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:09 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3631 ms (82.6 tok/s), drafts accepted 74 of 116, 2 checkpoints
+12-18 02:00:09 basalt serve: decode expert cache hit rate: 86.8% (94670 hits / 109120 lookups)
+12-18 02:00:09 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:09 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:13 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.6 tok/s), 300 generated in 3594 ms (83.5 tok/s), drafts accepted 75 of 122, 2 checkpoints
+12-18 02:00:13 basalt serve: decode expert cache hit rate: 88.0% (97762 hits / 111040 lookups)
+12-18 02:00:13 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 6.0 ms
+12-18 02:00:13 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:17 basalt serve: prompt 37 tokens = 36 reused + 1 read in 17 ms (58.3 tok/s), 300 generated in 3541 ms (84.7 tok/s), drafts accepted 79 of 123, 2 checkpoints
+12-18 02:00:17 basalt serve: decode expert cache hit rate: 87.3% (95855 hits / 109760 lookups)
+12-18 02:00:17 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 10.8 ms
+12-18 02:00:17 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:20 basalt serve: prompt 37 tokens = 36 reused + 1 read in 22 ms (45.4 tok/s), 300 generated in 3634 ms (82.6 tok/s), drafts accepted 76 of 122, 2 checkpoints
+12-18 02:00:20 basalt serve: decode expert cache hit rate: 85.4% (94281 hits / 110400 lookups)
+12-18 02:00:20 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:20 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:24 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.5 tok/s), 300 generated in 3634 ms (82.6 tok/s), drafts accepted 79 of 130, 2 checkpoints
+12-18 02:00:24 basalt serve: decode expert cache hit rate: 85.4% (95954 hits / 112320 lookups)
+12-18 02:00:24 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:24 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:27 basalt batch adapt: window 44000: 27119 swaps in 651 rounds, VRAM hits 10.94 and CPU experts 1.54 per layer-window
+12-18 02:00:27 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3484 ms (86.1 tok/s), drafts accepted 89 of 138, 2 checkpoints
+12-18 02:00:27 basalt serve: decode expert cache hit rate: 86.6% (96665 hits / 111680 lookups)
+12-18 02:00:28 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:28 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:31 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3543 ms (84.7 tok/s), drafts accepted 85 of 129, 2 checkpoints
+12-18 02:00:31 basalt serve: decode expert cache hit rate: 85.9% (94580 hits / 110080 lookups)
+12-18 02:00:31 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 7.3 ms
+12-18 02:00:31 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:35 basalt serve: prompt 37 tokens = 36 reused + 1 read in 18 ms (54.1 tok/s), 300 generated in 3529 ms (85.0 tok/s), drafts accepted 80 of 114, 2 checkpoints
+12-18 02:00:35 basalt serve: decode expert cache hit rate: 86.5% (92219 hits / 106560 lookups)
+12-18 02:00:35 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:35 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:38 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.8 tok/s), 300 generated in 3614 ms (83.0 tok/s), drafts accepted 76 of 109, 2 checkpoints
+12-18 02:00:38 basalt serve: decode expert cache hit rate: 84.6% (90152 hits / 106560 lookups)
+12-18 02:00:38 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:38 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:42 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.8 tok/s), 300 generated in 3661 ms (81.9 tok/s), drafts accepted 75 of 114, 2 checkpoints
+12-18 02:00:42 basalt serve: decode expert cache hit rate: 84.8% (91760 hits / 108160 lookups)
+12-18 02:00:42 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:42 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:46 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3679 ms (81.5 tok/s), drafts accepted 76 of 115, 2 checkpoints
+12-18 02:00:46 basalt serve: decode expert cache hit rate: 83.1% (90201 hits / 108480 lookups)
+12-18 02:00:46 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 17.4 ms
+12-18 02:00:46 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:49 basalt serve: prompt 37 tokens = 36 reused + 1 read in 29 ms (34.9 tok/s), 300 generated in 3572 ms (84.0 tok/s), drafts accepted 78 of 117, 2 checkpoints
+12-18 02:00:49 basalt serve: decode expert cache hit rate: 86.4% (93704 hits / 108480 lookups)
+12-18 02:00:50 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:50 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:53 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3478 ms (86.3 tok/s), drafts accepted 82 of 122, 2 checkpoints
+12-18 02:00:53 basalt serve: decode expert cache hit rate: 88.0% (95730 hits / 108800 lookups)
+12-18 02:00:53 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:00:53 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:00:57 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.3 tok/s), 300 generated in 3517 ms (85.3 tok/s), drafts accepted 89 of 133, 2 checkpoints
+12-18 02:00:57 basalt serve: decode expert cache hit rate: 84.0% (92522 hits / 110080 lookups)
+12-18 02:00:57 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 10.0 ms
+12-18 02:00:57 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:00 basalt serve: prompt 37 tokens = 36 reused + 1 read in 21 ms (47.1 tok/s), 300 generated in 3472 ms (86.4 tok/s), drafts accepted 88 of 128, 2 checkpoints
+12-18 02:01:00 basalt serve: decode expert cache hit rate: 86.0% (93604 hits / 108800 lookups)
+12-18 02:01:00 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:01:00 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:01 basalt batch adapt: window 46000: 27403 swaps in 648 rounds, VRAM hits 10.64 and CPU experts 1.61 per layer-window
+12-18 02:01:04 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3512 ms (85.4 tok/s), drafts accepted 81 of 120, 2 checkpoints
+12-18 02:01:04 basalt serve: decode expert cache hit rate: 87.3% (94444 hits / 108160 lookups)
+12-18 02:01:04 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 7.6 ms
+12-18 02:01:04 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:07 basalt serve: prompt 37 tokens = 36 reused + 1 read in 19 ms (53.3 tok/s), 300 generated in 3478 ms (86.3 tok/s), drafts accepted 87 of 118, 2 checkpoints
+12-18 02:01:07 basalt serve: decode expert cache hit rate: 85.6% (90621 hits / 105920 lookups)
+12-18 02:01:07 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:01:07 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:11 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.8 tok/s), 300 generated in 3547 ms (84.6 tok/s), drafts accepted 78 of 123, 2 checkpoints
+12-18 02:01:11 basalt serve: decode expert cache hit rate: 87.5% (96309 hits / 110080 lookups)
+12-18 02:01:11 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:01:11 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:14 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3450 ms (86.9 tok/s), drafts accepted 91 of 138, 2 checkpoints
+12-18 02:01:14 basalt serve: decode expert cache hit rate: 86.7% (96327 hits / 111040 lookups)
+12-18 02:01:14 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:01:14 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:18 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.4 tok/s), 300 generated in 3395 ms (88.4 tok/s), drafts accepted 93 of 125, 2 checkpoints
+12-18 02:01:18 basalt serve: decode expert cache hit rate: 85.9% (91223 hits / 106240 lookups)
+12-18 02:01:18 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 2.8 ms
+12-18 02:01:18 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:21 basalt serve: prompt 37 tokens = 36 reused + 1 read in 14 ms (71.4 tok/s), 300 generated in 3533 ms (84.9 tok/s), drafts accepted 88 of 131, 2 checkpoints
+12-18 02:01:21 basalt serve: decode expert cache hit rate: 84.4% (92416 hits / 109440 lookups)
+12-18 02:01:22 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:01:22 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:25 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.2 tok/s), 300 generated in 3545 ms (84.6 tok/s), drafts accepted 79 of 116, 2 checkpoints
+12-18 02:01:25 basalt serve: decode expert cache hit rate: 86.0% (92792 hits / 107840 lookups)
+12-18 02:01:25 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:01:25 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:29 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.0 tok/s), 300 generated in 3665 ms (81.9 tok/s), drafts accepted 75 of 122, 2 checkpoints
+12-18 02:01:29 basalt serve: decode expert cache hit rate: 85.5% (94638 hits / 110720 lookups)
+12-18 02:01:29 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:01:29 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:32 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (89.1 tok/s), 300 generated in 3641 ms (82.4 tok/s), drafts accepted 76 of 118, 2 checkpoints
+12-18 02:01:32 basalt serve: decode expert cache hit rate: 84.8% (92576 hits / 109120 lookups)
+12-18 02:01:33 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 14.0 ms
+12-18 02:01:33 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:34 basalt batch adapt: window 48000: 27170 swaps in 650 rounds, VRAM hits 10.84 and CPU experts 1.58 per layer-window
+12-18 02:01:36 basalt serve: prompt 37 tokens = 36 reused + 1 read in 25 ms (39.7 tok/s), 300 generated in 3693 ms (81.2 tok/s), drafts accepted 69 of 117, 2 checkpoints
+12-18 02:01:36 basalt serve: decode expert cache hit rate: 86.3% (96054 hits / 111360 lookups)
+12-18 02:01:36 basalt serve: elastic KV: 4368 -> 4368 cells backed, the expert cache 1999 -> 1999 slots, in 0.0 ms
+12-18 02:01:36 basalt batch: slot 0 takes 37 tokens (copied in 0.0 ms)
+12-18 02:01:40 basalt serve: prompt 37 tokens = 36 reused + 1 read in 11 ms (88.9 tok/s), 300 generated in 3588 ms (83.6 tok/s), drafts accepted 84 of 120, 2 checkpoints
+12-18 02:01:40 basalt serve: decode expert cache hit rate: 84.3% (90680 hits / 107520 lookups)

@@ -1,0 +1,12 @@
+Strata update (https://github.com/Niko1221/Strata/releases/latest/download)
+  Reading the signed update feed
+  downloading the engine for Qwen4-35B-A3B 0.1.83: 37%
+  downloading the engine for Qwen4-35B-A3B 0.1.83: 70%
+  downloading the engine for Qwen4-35B-A3B 0.1.83: 90%
+  downloading the engine for Qwen4-35B-A3B 0.1.83: 100%
+  Unpacking 0.1.83 linux-x86_64-cuda-cuda12
+  Checking the package signature and every file
+  Test-starting the engine for Qwen4-35B-A3B 0.1.83
+Feed sequence 158, signed by 5d1bc23abbeffd0d
+Model engine  Engine for Qwen4-35B-A3B updated from 0.1.79 to 0.1.83.
+Control 0.1.83   up to date

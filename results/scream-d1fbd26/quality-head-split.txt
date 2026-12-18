@@ -1,0 +1,24 @@
+head-split run 1 code  semver_sort          PASS   435 tok @ 161.9 tok/s    3.0 s  
+head-split run 1 code  cron_next            FAIL  1221 tok @ 162.7 tok/s    7.8 s  AssertionError: ('*/15 9-17 * * 1-5', datetime.datetime(2027, 12, 31, 23, 59), datetime.datetime(202
+head-split run 1 code  json_parse           PASS  1737 tok @ 170.3 tok/s   10.6 s  
+head-split run 1 code  regex_match          FAIL  1480 tok @ 172.5 tok/s    8.9 s  AssertionError: 321 wrong, e.g. [('a|b|', '', True), ('(.?)*c', 'abc', True), ('|.*c', '', True)]
+head-split run 1 code  osa_distance         PASS   439 tok @ 169.9 tok/s    3.1 s  
+head-split run 1 code  parse_csv            FAIL   501 tok @ 170.3 tok/s    3.3 s  AssertionError: accepted invalid: ['"a"b,c']
+head-split run 1 code  run_limited          PASS   439 tok @ 155.4 tok/s    3.3 s  
+head-split run 1 code  lex_shortest_path    PASS   492 tok @ 165.2 tok/s    3.3 s  
+head-split run 1 code  b64                  PASS   985 tok @ 177.5 tok/s    5.9 s  
+head-split run 1 code  glob_match           FAIL   954 tok @ 166.6 tok/s    6.1 s  IndexError: string index out of range
+head-split run 1 code  fraction_to_decimal  PASS   269 tok @ 167.6 tok/s    2.0 s  
+head-split run 1 code  knapsack_pick        FAIL  2536 tok @ 171.7 tok/s   15.1 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+head-split run 1 code  kth_permutation      FAIL   310 tok @ 161.5 tok/s    2.5 s  ValueError: factorial() not defined for negative values
+head-split run 1 code  text_justify         PASS   401 tok @ 168.3 tok/s    2.7 s  
+head-split run 1 code  add_days             FAIL  2353 tok @ 163.4 tok/s   14.7 s  AssertionError: (('2024-02-28', 2), ('2025-03-01', 'Friday'), ('2024-03-01', 'Friday'))
+head-split run 1 code  crc32                PASS   326 tok @ 157.0 tok/s    2.5 s  
+head-split run 1 code  weighted_intervals   PASS   769 tok @ 165.8 tok/s    5.0 s  
+head-split run 1 code  normpath             PASS   222 tok @ 163.9 tok/s    1.7 s  
+head-split run 1 code  min_window           PASS   290 tok @ 162.1 tok/s    2.3 s  
+head-split run 1 code  int_to_words         PASS   476 tok @ 171.0 tok/s    3.1 s  
+head-split run 1 code  big_mul              PASS   309 tok @ 169.3 tok/s    2.2 s  
+head-split code total 14/21 (67%); per run: 14; always 14, never 7, mixed 0 of 21 tasks
+head-split code by task: semver_sort 1/1  cron_next 0/1  json_parse 1/1  regex_match 0/1  osa_distance 1/1  parse_csv 0/1  run_limited 1/1  lex_shortest_path 1/1  b64 1/1  glob_match 0/1  fraction_to_decimal 1/1  knapsack_pick 0/1  kth_permutation 0/1  text_justify 1/1  add_days 0/1  crc32 1/1  weighted_intervals 1/1  normpath 1/1  min_window 1/1  int_to_words 1/1  big_mul 1/1
+QUALITY-DONE

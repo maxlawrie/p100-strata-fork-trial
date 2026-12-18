@@ -1,0 +1,4 @@
+13:50:41 lab-128k ready=1 after 9 s; mem used 5 avail 25 swap 947 MiB; gpu 6589 MiB, 55
+13:50:41 lab-128k: bench
+13:56:12 lab-128k after: mem used 9 avail 21 swap 1756 MiB; gpu 6769 MiB, 63
+13:56:14 lab-128k DONE

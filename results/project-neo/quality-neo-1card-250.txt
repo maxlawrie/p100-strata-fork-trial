@@ -1,0 +1,24 @@
+neo-1card-250 run 1 code  semver_sort          PASS  1061 tok @ 131.7 tok/s    8.5 s  
+neo-1card-250 run 1 code  cron_next            PASS  1211 tok @ 136.6 tok/s    9.2 s  
+neo-1card-250 run 1 code  json_parse           PASS  1818 tok @ 149.1 tok/s   12.5 s  
+neo-1card-250 run 1 code  regex_match          FAIL  1589 tok @ 140.0 tok/s   11.7 s  TypeError: 'int' object is not callable
+neo-1card-250 run 1 code  osa_distance         PASS   331 tok @ 160.2 tok/s    2.3 s  
+neo-1card-250 run 1 code  parse_csv            PASS   636 tok @ 156.6 tok/s    4.3 s  
+neo-1card-250 run 1 code  run_limited          PASS   406 tok @ 132.6 tok/s    3.3 s  
+neo-1card-250 run 1 code  lex_shortest_path    PASS  1180 tok @ 131.0 tok/s    9.3 s  
+neo-1card-250 run 1 code  b64                  PASS  1060 tok @ 143.9 tok/s    7.6 s  
+neo-1card-250 run 1 code  glob_match           FAIL   840 tok @ 135.3 tok/s    6.5 s  AssertionError: ('[]a][a-c]*[!]b]**', ']bc', False, True)
+neo-1card-250 run 1 code  fraction_to_decimal  FAIL   231 tok @ 136.0 tok/s    2.1 s  UnboundLocalError: cannot access local variable 'result' where it is not associated with a value
+neo-1card-250 run 1 code  knapsack_pick        FAIL  4169 tok @ 125.9 tok/s   33.4 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+neo-1card-250 run 1 code  kth_permutation      FAIL   308 tok @ 138.3 tok/s    2.5 s  AssertionError: ('aab', 0, 'b', 'aab')
+neo-1card-250 run 1 code  text_justify         PASS   392 tok @ 150.7 tok/s    2.9 s  
+neo-1card-250 run 1 code  add_days             FAIL  1006 tok @ 137.5 tok/s    7.6 s  IndexError: list index out of range
+neo-1card-250 run 1 code  crc32                PASS    99 tok @ 144.1 tok/s    1.0 s  
+neo-1card-250 run 1 code  weighted_intervals   PASS   679 tok @ 135.3 tok/s    5.4 s  
+neo-1card-250 run 1 code  normpath             PASS   365 tok @ 133.7 tok/s    3.1 s  
+neo-1card-250 run 1 code  min_window           PASS   243 tok @ 150.4 tok/s    1.9 s  
+neo-1card-250 run 1 code  int_to_words         PASS   565 tok @ 151.4 tok/s    4.1 s  
+neo-1card-250 run 1 code  big_mul              FAIL   838 tok @ 143.0 tok/s    6.2 s  AssertionError: ('67507', '5917005958377574839013400966892642843', '39943932123219495013348659072021
+neo-1card-250 code total 14/21 (67%); per run: 14; always 14, never 7, mixed 0 of 21 tasks
+neo-1card-250 code by task: semver_sort 1/1  cron_next 1/1  json_parse 1/1  regex_match 0/1  osa_distance 1/1  parse_csv 1/1  run_limited 1/1  lex_shortest_path 1/1  b64 1/1  glob_match 0/1  fraction_to_decimal 0/1  knapsack_pick 0/1  kth_permutation 0/1  text_justify 1/1  add_days 0/1  crc32 1/1  weighted_intervals 1/1  normpath 1/1  min_window 1/1  int_to_words 1/1  big_mul 0/1
+QUALITY-DONE

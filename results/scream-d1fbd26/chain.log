@@ -1,0 +1,37 @@
+10:57:33 power limit 140 W: 140.00 W 140.00 W 140.00 W 
+10:57:43 base-split: load (local/scream-p100:q35-20e8f0b, p18-split-nodraft.json), GPU C 41 35 40 
+10:58:37 base-split: megla
+10:59:58 base-split: bench
+11:01:01 base-split: code1
+11:03:35 base-split: done
+11:05:15 head-split: load (local/scream-p100:q35-d1fbd26, p18-split-nodraft.json), GPU C 42 45 60 
+11:06:08 head-split: megla
+11:07:29 head-split: bench
+11:09:02 head-split: code1
+11:12:35 head-split: done
+11:14:15 q4e-one: load (local/scream-p100:q35-d1fbd26, p18-q4e-one.json), GPU C 43 44 60 
+11:15:49 q4e-one: megla
+11:17:03 q4e-one: bench
+11:18:17 q4e-one: code1
+11:21:23 q4e-one: needle
+11:25:43 q4e-one: done
+11:27:55 q4e-noqsa2: load (local/scream-p100:q35-d1fbd26, p18-q4e-one-noqsa2.json), GPU C 44 45 60 
+11:29:09 q4e-noqsa2: megla
+11:30:24 q4e-noqsa2: done
+11:31:46 q4e-four: load (local/scream-p100:q35-d1fbd26, p18-q4e-four.json), GPU C 43 45 60 
+11:33:11 q4e-four: megla
+11:34:26 q4e-four: bench
+11:35:52 q4e-four: done
+11:35:52 power limit 250 W: 250.00 W 250.00 W 250.00 W 
+11:37:44 q4e-one-250: load (local/scream-p100:q35-d1fbd26, p18-q4e-one.json), GPU C 43 44 59 
+11:38:58 q4e-one-250: megla
+11:40:10 q4e-one-250: done
+11:41:52 q4e-32k: load (local/scream-p100:q35-d1fbd26, p18-q4e-32k.json), GPU C 43 45 60 
+11:43:17 q4e-32k: conc32
+11:45:23 q4e-32k: done
+11:47:26 q4e-16k: load (local/scream-p100:q35-d1fbd26, p18-q4e-16k.json), GPU C 44 46 61 
+11:48:40 q4e-16k: conc16
+11:49:57 q4e-16k: soak
+12:52:26 q4e-16k: done
+12:52:26 power limit 140 W: 140.00 W 140.00 W 140.00 W 
+12:53:32 serving: Up 56 seconds (health: starting) CHAIN-DONE

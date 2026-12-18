@@ -31,6 +31,12 @@ RTX 5050 8 GB on upstream Strata. q4e runs three conversations at once, and in a
 garbage reply and three refusals. Tables: [After the switch, 8–11 Dec](#after-the-switch-811-dec). Write-up:
 [One card, 8 GB, and three chats at once](https://lawrie.co.nz/posts/p100-qwen4-week.html).
 
+**18 Dec: a day of what had appeared on GitHub since.** Twelve tests, on the rig and on one RTX 5050. The drafter
+hang of 9 Dec is fixed upstream; [Project-Neo](https://github.com/JahadTK/Project-Neo) puts a whole copy of the model
+on each P100 and gives three conversations 92 tok/s each; an NVFP4 file on Basalt makes the 8 GB RTX 5050 write at
+85 tok/s. The rig still serves the 6 Dec build while an agent benchmark decides between the candidates. Table:
+[18 Dec](#18-dec).
+
 ## Since the rig was built
 
 What the rig served at each step, from the first model in October to today. The cards, board and CPU are the same
@@ -95,6 +101,32 @@ Each part has its own notes with the full tables and the raw output beside them.
   The 8 Dec runs were at 140 W.
 - **The serving file since 9 Dec is a refusal-removed copy of UD-Q4_K_XL** (78 tensors patched, same sizes). The
   q4e runs of 11 Dec loaded it; the 8 Dec runs used the stock file.
+
+## 18 Dec
+
+One run of each unless it says otherwise; 140 W on the P100s unless it says otherwise. Each part has its own notes
+with the full tables, the script that ran it and the raw output.
+
+| Part | Result | Notes |
+|---|---|---|
+| Scream-P100 `strata-split-2` at `d1fbd26` against the serving `20e8f0b` | The same answers on 21 of 21 hard tasks, the same speed | [results/scream-d1fbd26/](results/scream-d1fbd26/README.md) |
+| The DFlash 2 hang | Still there at `20e8f0b` (4 of 6 prompts hung), gone at `d1fbd26` (10 of 10, then a 20-minute soak of 260 requests). With the drafter: code 181–233 tok/s, 8/8 in 19 s, 14 of 21 | [results/scream-d1fbd26/](results/scream-d1fbd26/README.md#the-dflash-2-hang-ticket-3) |
+| q4e at `d1fbd26` | Four conversations 233 tok/s in all (177 on 11 Dec); an hour's soak with no garbage and no refusals, twice the tokens; 12 of 21 hard tasks three times running, against 14 for `strata-split-2` | [results/scream-d1fbd26/](results/scream-d1fbd26/README.md) |
+| Project-Neo, one P100 | Stories 89–95 tok/s, reads about 1,000–1,150, 7/8, 14 of 21, 92 tok/s for 12 minutes: 60% over Strata on the same card | [results/project-neo/](results/project-neo/README.md) |
+| Project-Neo, three P100s (250 W) | 92 / 187 / 274 tok/s in all for one, two and three conversations; GPU 0 reaches 80 °C in 30 s | [results/project-neo/](results/project-neo/README.md#three-cards-250-w) |
+| P100-Strata-Special-Kernels, one P100, UD-Q4_K_XL | Stories 72–80 tok/s, reads about 1,030, 8/8, 13 of 21, 77 tok/s for 12 minutes | [results/special-kernels-p100/](results/special-kernels-p100/README.md) |
+| Upstream Strata 0.2.33, one P100 | The same as 0.2.29 with MTP; DFlash 2 is 13–36% faster on code | [results/strata-0233-p100/](results/strata-0233-p100/README.md) |
+| Inkling-2-Mini, Scream-P100's `engine-inkling2` | Two cards: stories 69 tok/s, 8/8, 11 of 21. One card at 32K: 49 tok/s, 14 of 21 | [results/inkling2-p100/](results/inkling2-p100/README.md) |
+| Sage-A1.5 on ptown99's llama.cpp patches, two cards | Stories 73 tok/s with or without the Sage patch, 4/8, 8 of 21 | [results/sage-ptown-p100/](results/sage-ptown-p100/README.md) |
+| Nanbeige4.3-3B, one P100 | Stories 49–56 tok/s, 2–3 of 21: no faster than the 35B model and far weaker | [results/nanbeige-p100/](results/nanbeige-p100/README.md) |
+| RTX 5050 8 GB: Strata 0.2.33 | The same as 0.2.29 with MTP; DFlash 2 19–40% faster on code; 62 tok/s for 12 minutes | [results/strata-0233-5050/](results/strata-0233-5050/README.md) |
+| RTX 5050 8 GB: the NVFP4 file on Basalt | Stories 82–88 tok/s with MTP, reads up to 2,176 tok/s, 8/8, 85 tok/s for 12 minutes | [results/nvfp4-basalt-5050/](results/nvfp4-basalt-5050/README.md) |
+| RTX 5050 8 GB: seppia, and ik_llama.cpp with qwen4-turing-lab's flags | Stories 31–33 and 45–52 tok/s without a drafter; neither beats Strata there | [results/8gb-engines-5050/](results/8gb-engines-5050/README.md) |
+
+- **For one conversation the fastest setup is still two cards on `strata-split-2`**, now with a commit where the
+  drafter can be switched back on. For several at once it is Project-Neo on three cards, at one card's speed each.
+- **Every engine was built from source in a container**; none of the authors' binaries were run.
+- **Not settled:** which of these serves an agent best. Nothing above measures tool calls or multi-step work.
 
 ## Hardware
 

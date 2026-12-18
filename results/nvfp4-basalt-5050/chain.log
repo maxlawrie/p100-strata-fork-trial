@@ -1,0 +1,14 @@
+11:40:51 nvfp4-128k ready=1 after 5 s; mem used 4 avail 26 swap 915 MiB; gpu 2510 MiB, 50
+11:40:51 nvfp4-128k: bench
+11:43:01 nvfp4-128k after: mem used 25 avail 5 swap 893 MiB; gpu 7453 MiB, 68
+11:43:02 nvfp4-128k DONE
+11:43:34 nvfp4-dflash2 ready=1 after 5 s; mem used 5 avail 26 swap 891 MiB; gpu 3097 MiB, 50
+11:43:34 nvfp4-dflash2: bench
+11:45:40 nvfp4-dflash2 after: mem used 25 avail 5 swap 890 MiB; gpu 7458 MiB, 62
+11:45:42 nvfp4-dflash2 DONE
+11:46:15 nvfp4-mtp ready=1 after 5 s; mem used 5 avail 25 swap 882 MiB; gpu 3508 MiB, 50
+11:46:15 nvfp4-mtp: bench
+11:48:03 nvfp4-mtp: hard
+11:49:39 nvfp4-mtp: sustain
+12:01:40 nvfp4-mtp after: mem used 25 avail 5 swap 869 MiB; gpu 7462 MiB, 73
+12:01:42 nvfp4-mtp DONE

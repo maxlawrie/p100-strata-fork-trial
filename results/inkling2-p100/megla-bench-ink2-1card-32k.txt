@@ -1,0 +1,54 @@
+16:18:30 === fresh
+16:18:38   fresh 0: 50.6 tok/s
+16:18:44   fresh 1: 53.5 tok/s
+16:18:51   fresh 2: 46.9 tok/s
+16:18:58   fresh 3: 51.2 tok/s
+16:19:05   fresh 4: 45.8 tok/s
+16:19:12   fresh 5: 50.8 tok/s
+16:19:19   fresh 6: 45.7 tok/s
+16:19:26   fresh 7: 46.5 tok/s
+16:19:33   fresh 8: 51.3 tok/s
+16:19:40   fresh 9: 46.3 tok/s
+16:19:47   fresh 10: 47.3 tok/s
+16:19:54   fresh 11: 50.7 tok/s
+16:19:54 === edit
+16:20:20   edit py 1: 74.19 tok/s (1568 tok)
+16:20:41   edit py 2: 74.11 tok/s (1568 tok)
+16:21:02   edit py 3: 73.93 tok/s (1568 tok)
+16:21:27   edit md 1: 67.89 tok/s (1396 tok)
+16:21:47   edit md 2: 67.91 tok/s (1396 tok)
+16:22:08   edit md 3: 67.90 tok/s (1396 tok)
+16:22:08 === long
+Traceback (most recent call last):
+  File "~/Scream-P100/bench/bench.py", line 332, in <module>
+    main()
+    ~~~~^^
+  File "~/Scream-P100/bench/bench.py", line 324, in main
+    results[t] = getattr(b, t)()
+                 ~~~~~~~~~~~~~^^
+  File "~/Scream-P100/bench/bench.py", line 171, in long
+    out, wall = self.chat([{"role": "user", "content": self.corpus(120_000) +
+                ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            "\n\nV petih alinejah v slovenščini povzemi, kaj je Strata."}], 200)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Scream-P100/bench/bench.py", line 131, in chat
+    out = self.http("POST", "/v1/chat/completions", body)
+  File "~/Scream-P100/bench/bench.py", line 124, in http
+    with urllib.request.urlopen(req, timeout=timeout or self.timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request

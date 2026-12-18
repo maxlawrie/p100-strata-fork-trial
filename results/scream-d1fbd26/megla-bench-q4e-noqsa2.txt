@@ -1,0 +1,29 @@
+11:29:09 === fresh
+11:29:12   fresh 0: 137.7 tok/s
+11:29:14   fresh 1: 159.7 tok/s
+11:29:16   fresh 2: 152.6 tok/s
+11:29:18   fresh 3: 154.8 tok/s
+11:29:20   fresh 4: 134.2 tok/s
+11:29:22   fresh 5: 161.2 tok/s
+11:29:24   fresh 6: 150.5 tok/s
+11:29:26   fresh 7: 143.7 tok/s
+11:29:29   fresh 8: 153.7 tok/s
+11:29:31   fresh 9: 142.9 tok/s
+11:29:33   fresh 10: 148.9 tok/s
+11:29:35   fresh 11: 147.8 tok/s
+11:29:35 === edit
+11:29:40   edit py 1: 305.30 tok/s (1204 tok)
+11:29:44   edit py 2: 305.20 tok/s (1204 tok)
+11:29:48   edit py 3: 304.50 tok/s (1204 tok)
+11:29:52   edit md 1: 319.40 tok/s (1226 tok)
+11:29:56   edit md 2: 319.50 tok/s (1226 tok)
+11:30:00   edit md 3: 318.50 tok/s (1226 tok)
+11:30:00 === long
+11:30:24   long: 38844 tok @ 1757.9 tok/s, writes 135.3
+
+test                 yours      ours  unit   (ours: q4_k_xl)
+fresh               148.55     50.92  tok/s
+edit py             304.85     62.45  tok/s
+edit md                319      63.7  tok/s
+long read           1757.9     794.6  tok/s
+long, write          135.3      49.2  tok/s

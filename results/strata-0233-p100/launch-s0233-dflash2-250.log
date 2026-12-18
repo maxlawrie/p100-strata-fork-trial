@@ -1,0 +1,28 @@
+Main: GPU 2 (--gpu 1) Tesla P100-PCIE-16GB. Off: GPU 1 (--gpu 0) Tesla P100-PCIE-16GB, GPU 3 (--gpu 2) Tesla P100-PCIE-16GB.
+    Checking the engine for Qwen Qwen4-35B-A3B…
+    Engine for Qwen Qwen4-35B-A3B 0.1.83 (cuda) is installed.
+    qwen4-35b-a3b UD-IQ4_XS is already installed with these choices.
+    Downloading the DFlash2 drafter (0.79 GB, once)…
+    Downloading the DFlash2 drafter… 0.00 of 0.79 GB
+    Downloading the DFlash2 drafter… 0.29 of 0.79 GB
+    Downloading the DFlash2 drafter… 0.70 of 0.79 GB
+    Downloading the DFlash2 drafter…
+    Packing the DFlash2 drafter for the engine…
+    Preparing the DFlash2 drafter's smaller selector…
+    The DFlash2 drafter's smaller selector is ready.
+    The DFlash2 drafter is ready.
+    Writing this launch's settings…
+    Settings are saved.
+    Starting the engine and loading the model. The first start can take a few minutes.
+    Loading the model… 15 s
+    The model is loaded and answering.
+    Ready: http://127.0.0.1:8090
+    Strata is serving.
+
+Strata is serving.
+  This computer  http://127.0.0.1:8090/v1
+  Anthropic apps http://127.0.0.1:8090   (Claude Code: ANTHROPIC_BASE_URL, no /v1 at the end)
+  Engine log     /srv/strata-1card/home/.local/state/strata/launch/ud-iq4_xs-128k.engine.log   (follow it: strata logs --follow)
+  Watch it:    strata monitor --url http://127.0.0.1:8090
+  Connect an app:  strata connect opencode      Stop:  strata launch --stop
+  To keep these settings for next time, add --save-preset NAME.

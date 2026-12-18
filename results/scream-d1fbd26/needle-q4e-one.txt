@@ -1,0 +1,3 @@
+corpus: 58458705 characters from /srv/qwen4/strata-v0.2.9
+  30k pos 0.0  FOUND  read   30576 tok @ 1782.9 tok/s, wrote  11 tok @ 164.2 tok/s,   17.3 s, GPU C [45, 49, 66] -> [45, 55, 71]  'GFG-2340-BRAMBLE'
+ 250k pos 0.0  FOUND  read  239251 tok @ 1410.8 tok/s, wrote  11 tok @ 109.1 tok/s,  170.1 s, GPU C [45, 51, 67] -> [44, 64, 79]  'NMM-1373-MARLIN'

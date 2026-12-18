@@ -1,0 +1,24 @@
+nanbeige-q6k run 1 code  semver_sort          FAIL   507 tok @  49.6 tok/s   10.6 s  NameError: name 'is_num' is not defined
+nanbeige-q6k run 1 code  cron_next            FAIL  1085 tok @  48.9 tok/s   22.5 s  ValueError: invalid literal for int() with base 10: '*/15'
+nanbeige-q6k run 1 code  json_parse           FAIL  2163 tok @  47.7 tok/s   45.7 s  SyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 0-1: truncated \uX
+nanbeige-q6k run 1 code  regex_match          FAIL  3404 tok @  46.1 tok/s   74.2 s  ValueError: Unexpected token at position 2: ('star', 2)
+nanbeige-q6k run 1 code  osa_distance         PASS   673 tok @  48.6 tok/s   14.2 s  
+nanbeige-q6k run 1 code  parse_csv            FAIL   703 tok @  48.5 tok/s   14.8 s  AssertionError: accepted invalid: ['"a"b,c']
+nanbeige-q6k run 1 code  run_limited          FAIL   853 tok @  48.4 tok/s   17.9 s  exit 124
+nanbeige-q6k run 1 code  lex_shortest_path    FAIL   548 tok @  49.8 tok/s   11.3 s  NameError: name 'heapq' is not defined. Did you mean: 'help'? Or did you forget to import 'heapq'?
+nanbeige-q6k run 1 code  b64                  FAIL   818 tok @  49.3 tok/s   16.9 s  AttributeError: 'set' object has no attribute 'index'
+nanbeige-q6k run 1 code  glob_match           FAIL  1404 tok @  48.6 tok/s   29.2 s  IndexError: string index out of range
+nanbeige-q6k run 1 code  fraction_to_decimal  FAIL   303 tok @  49.3 tok/s    6.5 s  AssertionError: (1, 6, '0.(6)', '0.1(6)')
+nanbeige-q6k run 1 code  knapsack_pick        FAIL   391 tok @  49.3 tok/s    8.3 s  exit 137
+nanbeige-q6k run 1 code  kth_permutation      FAIL   506 tok @  49.7 tok/s   10.5 s  AssertionError: ('ab', 0, 'aa', 'ab')
+nanbeige-q6k run 1 code  text_justify         FAIL   455 tok @  49.5 tok/s    9.5 s  ZeroDivisionError: integer division or modulo by zero
+nanbeige-q6k run 1 code  add_days             FAIL   774 tok @  49.1 tok/s   16.1 s  AssertionError: (('2024-02-28', 1), ('2025-06-03', 'Wednesday'), ('2024-02-29', 'Thursday'))
+nanbeige-q6k run 1 code  crc32                FAIL   267 tok @  49.4 tok/s    5.7 s  AssertionError
+nanbeige-q6k run 1 code  weighted_intervals   PASS   742 tok @  49.1 tok/s   15.5 s  
+nanbeige-q6k run 1 code  normpath             FAIL   279 tok @  49.4 tok/s    6.0 s  AssertionError: ('/', '.', '/')
+nanbeige-q6k run 1 code  min_window           PASS   438 tok @  49.3 tok/s    9.2 s  
+nanbeige-q6k run 1 code  int_to_words         FAIL   432 tok @  49.2 tok/s    9.1 s  TypeError: '>=' not supported between instances of 'int' and 'str'
+nanbeige-q6k run 1 code  big_mul              FAIL   619 tok @  49.0 tok/s   13.0 s  AssertionError: ('1795381479163983645360384614', '892584375341419793316220900675218388', '7286531251
+nanbeige-q6k code total 3/21 (14%); per run: 3; always 3, never 18, mixed 0 of 21 tasks
+nanbeige-q6k code by task: semver_sort 0/1  cron_next 0/1  json_parse 0/1  regex_match 0/1  osa_distance 1/1  parse_csv 0/1  run_limited 0/1  lex_shortest_path 0/1  b64 0/1  glob_match 0/1  fraction_to_decimal 0/1  knapsack_pick 0/1  kth_permutation 0/1  text_justify 0/1  add_days 0/1  crc32 0/1  weighted_intervals 1/1  normpath 0/1  min_window 1/1  int_to_words 0/1  big_mul 0/1
+QUALITY-DONE

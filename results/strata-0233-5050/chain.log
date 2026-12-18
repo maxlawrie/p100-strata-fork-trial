@@ -1,0 +1,17 @@
+10:42:44 s0229 loaded after 50 s: {"status": "ok", "max_context": 131072, "model": "qwen4-35b-a3b-ud-iq4_xs", "family": "qwen4", "images": false, "api_key": false, "image_generation": false, "loaded": true, "service": "strata"}
+10:42:44 s0229 mem: used 25 avail 5 gpu 7066 MiB, 66
+10:42:44 s0229: bench
+10:44:23 s0229 mem after: used 26 avail 4 swap 0 MiB gpu 7073 MiB, 64
+10:44:29 s0229 DONE
+10:47:08 s0233 loaded after 60 s: {"status": "ok", "max_context": 131072, "model": "qwen4-35b-a3b-ud-iq4_xs", "family": "qwen4", "images": false, "api_key": false, "image_generation": false, "loaded": true, "service": "strata"}
+10:47:08 s0233 mem: used 25 avail 5 gpu 7068 MiB, 54
+10:47:08 s0233: bench
+10:48:49 s0233: hard
+10:50:18 s0233: sustain
+11:02:21 s0233 mem after: used 26 avail 5 swap 0 MiB gpu 7034 MiB, 71
+11:02:27 s0233 DONE
+11:04:01 s0233-dflash2 loaded after 65 s: {"status": "ok", "max_context": 131072, "model": "qwen4-35b-a3b-ud-iq4_xs", "family": "qwen4", "images": false, "api_key": false, "image_generation": false, "loaded": true, "service": "strata"}
+11:04:01 s0233-dflash2 mem: used 25 avail 5 gpu 6966 MiB, 50
+11:04:01 s0233-dflash2: bench
+11:05:32 s0233-dflash2 mem after: used 26 avail 5 swap 0 MiB gpu 7209 MiB, 62
+11:05:38 s0233-dflash2 DONE

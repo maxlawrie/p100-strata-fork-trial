@@ -1,0 +1,20 @@
+start 10:47:09, GPU C: 54 
+p4k        prompt  3868 tok @ 1180.9 tok/s | gen    4 tok @  66.2 tok/s | drafts 2/2 | '180'
+p16k       prompt 15683 tok @ 1287.5 tok/s | gen    4 tok @  75.6 tok/s | drafts 2/2 | '720'
+p32k       prompt 31896 tok @ 1294.9 tok/s | gen    5 tok @  57.3 tok/s | drafts 2/4 | '1440'
+gen        prompt    37 tok @   53.8 tok/s | gen  300 tok @  57.4 tok/s | drafts 114/226 | '# The Last Light\n\nMaren had not spoken a'
+gen        prompt     5 tok @   93.3 tok/s | gen  300 tok @  63.0 tok/s | drafts 124/226 | '# The Last Light\n\nMaren had not spoken a'
+gen        prompt     5 tok @   92.8 tok/s | gen  300 tok @  56.8 tok/s | drafts 109/235 | '# The Last Light\n\nMaren had not spoken a'
+tool       prompt   174 tok @  239.1 tok/s | gen   37 tok @  65.5 tok/s | drafts 23/31 | [('get_weather', '{"city":"Brisbane"}')]
+s0233    code parse_duration   PASS   177 tok @  77.8 tok/s    3.3 s  think     0 ch  
+s0233    code merge_intervals  PASS   172 tok @  80.8 tok/s    2.9 s  think     0 ch  
+s0233    code lru_cache        PASS   442 tok @  82.5 tok/s    6.1 s  think     0 ch  
+s0233    code roman            PASS   519 tok @  83.7 tok/s    6.8 s  think     0 ch  
+s0233    code toposort         PASS   462 tok @  78.5 tok/s    6.5 s  think     0 ch  
+s0233    code fix_bisect       PASS    90 tok @  89.6 tok/s    1.7 s  think     0 ch  
+s0233    code calc             FAIL   853 tok @  84.4 tok/s   10.7 s  think     0 ch  TypeError: list indices must be integers or slices, not float
+s0233    code wrap             PASS   185 tok @  87.9 tok/s    2.7 s  think     0 ch  
+s0233    code total 7/8 passed, 2900 tokens, 41 s
+end 10:48:49
+GPU0 max 71C, max 105W, thermal slowdown 0/51
+DONE

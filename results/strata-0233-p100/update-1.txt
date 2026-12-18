@@ -1,0 +1,22 @@
+Strata update (https://github.com/Niko1221/Strata/releases/latest/download)
+  Reading the signed update feed
+  downloading the engine for q4_lite 0.1.79: 0%
+  downloading the engine for q4_lite 0.1.79: 10%
+  downloading the engine for q4_lite 0.1.79: 20%
+  downloading the engine for q4_lite 0.1.79: 30%
+  downloading the engine for q4_lite 0.1.79: 40%
+  downloading the engine for q4_lite 0.1.79: 50%
+  downloading the engine for q4_lite 0.1.79: 60%
+  downloading the engine for q4_lite 0.1.79: 70%
+  downloading the engine for q4_lite 0.1.79: 80%
+  downloading the engine for q4_lite 0.1.79: 90%
+  downloading the engine for q4_lite 0.1.79: 100%
+  Unpacking 0.1.79 linux-x86_64-cuda-cuda12
+  Checking the package signature and every file
+  Test-starting the engine for q4_lite 0.1.79
+  downloading Control 0.1.83: 100%
+  Unpacking Control 0.1.83
+  Test-starting Control 0.1.83
+Feed sequence 158, signed by 5d1bc23abbeffd0d
+Model engine  Engine for q4_lite updated from 0.1.77 to 0.1.79.
+Control 0.1.78 -> 0.1.83   updated. The next `strata` command already runs it; the app switches on its next start

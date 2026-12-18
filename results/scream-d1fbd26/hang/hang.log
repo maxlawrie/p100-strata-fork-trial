@@ -1,0 +1,27 @@
+13:37:39 == hang-old (local/scream-p100:q35-20e8f0b, profile-abl.json: DFlash 2 on)
+13:39:48 hang-old: readonce.py 1150 75 -> FAILED after 75 s: timed out
+13:40:02 hang-old: LOAD FAILED
+13:40:02 hang-old: readonce.py 800 75 -> FAILED after 0 s: <urlopen error [Errno 111] Connection refused>
+13:42:11 hang-old: readprose.py 24000 75 -> FAILED prose after 75 s: timed out
+13:42:24 hang-old: LOAD FAILED
+13:42:24 hang-old: readvar.py 1150 10 0 75 -> HUNG n=1150 max_tokens=10 temp=0 after 0 s
+13:43:28 hang-old: readvar.py 800 10 0 75 -> OK   n=800 max_tokens=10 temp=0: 17449 tok @ 1759 tok/s
+13:44:43 hang-old: readvar.py 1300 10 0 75 -> HUNG n=1300 max_tokens=10 temp=0 after 75 s
+13:44:57 hang-old: LOAD FAILED
+13:44:57 hang-old: readonce.py 1150 75 -> FAILED after 0 s: <urlopen error [Errno 111] Connection refused>
+13:47:06 hang-old: readprose.py 24000 75 -> FAILED prose after 75 s: timed out
+13:47:19 hang-old: LOAD FAILED
+13:47:19 hang-old: readonce.py 950 75 -> FAILED after 0 s: <urlopen error [Errno 111] Connection refused>
+13:48:25 hang-old: readprose.py 19000 75 -> OK prose read 20976 tok @ 1775 tok/s in 11.9 s
+13:48:33 == hang-new (local/scream-p100:q35-d1fbd26, profile-abl.json: DFlash 2 on)
+13:49:51 hang-new: readonce.py 1150 75 -> OK read 24733 tok @ 1760 tok/s in 14.2 s: '**1150'
+13:49:52 hang-new: readonce.py 800 75 -> OK read 692 tok @ 852 tok/s in 0.9 s: '**800**'
+13:50:07 hang-new: readprose.py 24000 75 -> OK prose read 26484 tok @ 1791 tok/s in 14.9 s
+13:50:22 hang-new: readvar.py 1150 10 0 75 -> OK   n=1150 max_tokens=10 temp=0: 25256 tok @ 1744 tok/s
+13:50:23 hang-new: readvar.py 800 10 0 75 -> OK   n=800 max_tokens=10 temp=0: 1065 tok @ 1039 tok/s
+13:50:30 hang-new: readvar.py 1300 10 0 75 -> OK   n=1300 max_tokens=10 temp=0: 12311 tok @ 1712 tok/s
+13:50:31 hang-new: readonce.py 1150 75 -> OK read 5 tok @ 20 tok/s in 0.3 s: '**1150'
+13:50:31 hang-new: readprose.py 24000 75 -> OK prose read 5 tok @ 20 tok/s in 0.3 s
+13:50:34 hang-new: readonce.py 950 75 -> OK read 3918 tok @ 1307 tok/s in 3.1 s: '**950**'
+13:50:38 hang-new: readprose.py 19000 75 -> OK prose read 4592 tok @ 1448 tok/s in 3.2 s
+13:51:42 CHAIN2-DONE serving: Up 55 seconds (health: starting); limits 140.00 W 140.00 W 140.00 W 

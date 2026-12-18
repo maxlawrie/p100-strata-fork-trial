@@ -1,0 +1,29 @@
+15:46:09 === fresh
+15:46:14   fresh 0: 86.8 tok/s
+15:46:18   fresh 1: 108.8 tok/s
+15:46:22   fresh 2: 73.9 tok/s
+15:46:26   fresh 3: 81.5 tok/s
+15:46:31   fresh 4: 79.1 tok/s
+15:46:34   fresh 5: 95.9 tok/s
+15:46:38   fresh 6: 100.1 tok/s
+15:46:42   fresh 7: 72.5 tok/s
+15:46:46   fresh 8: 90.7 tok/s
+15:46:51   fresh 9: 69.5 tok/s
+15:46:54   fresh 10: 97.5 tok/s
+15:46:58   fresh 11: 111.7 tok/s
+15:46:58 === edit
+15:47:10   edit py 1: 157.54 tok/s (1568 tok)
+15:47:20   edit py 2: 157.15 tok/s (1568 tok)
+15:47:30   edit py 3: 156.87 tok/s (1568 tok)
+15:47:41   edit md 1: 156.00 tok/s (1396 tok)
+15:47:50   edit md 2: 155.92 tok/s (1396 tok)
+15:47:59   edit md 3: 155.62 tok/s (1396 tok)
+15:47:59 === long
+15:48:58   long: 39602 tok @ 708.3536795863138 tok/s, writes 75.022396994434
+
+test                 yours      ours  unit   (ours: iq3_s)
+fresh                87.26     66.45  tok/s
+edit py             157.01    110.65  tok/s
+edit md             155.77     115.8  tok/s
+long read          708.354    1012.1  tok/s
+long, write        75.0224      61.5  tok/s

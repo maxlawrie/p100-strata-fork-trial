@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "models": [{ "model": "/models/Qwen4-35B-A3B-NVFP4.basalt", "alias": "qwen4-35b-a3b-nvfp4", "gpu": "0", "max-context": 131072, "max-running": 1, "kv": "nvfp4" }],
+  "engine": { "drafter": "mtp", "resident-experts": true, "ple-io": "direct", "vram-reserve-mib": 256, "ram-reserve-mib": 1024 },
+  "server": { "port": 8080 }
+}

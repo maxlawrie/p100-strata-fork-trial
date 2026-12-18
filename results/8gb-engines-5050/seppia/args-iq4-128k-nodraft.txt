@@ -1,0 +1,1 @@
+--drafter none --quant kv=seal2 --embed-host --vram-budget auto --ctx 131072 --no-vision

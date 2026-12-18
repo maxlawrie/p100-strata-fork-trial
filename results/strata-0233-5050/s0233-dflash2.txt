@@ -1,0 +1,20 @@
+start 11:04:01, GPU C: 49 
+p4k        prompt  3868 tok @ 1207.7 tok/s | gen    4 tok @  52.8 tok/s | drafts 2/5 | '180'
+p16k       prompt 15683 tok @ 1314.0 tok/s | gen    4 tok @  60.2 tok/s | drafts 2/5 | '720'
+p32k       prompt 31896 tok @ 1327.8 tok/s | gen    5 tok @  80.0 tok/s | drafts 3/5 | '1440'
+gen        prompt    37 tok @   57.8 tok/s | gen  300 tok @  58.5 tok/s | drafts 105/236 | '# The Light at Sæðabjarg\n\nMagnus had not'
+gen        prompt     5 tok @  100.8 tok/s | gen  300 tok @  61.2 tok/s | drafts 106/236 | '# The Last Light\n\nMaren had not spoken a'
+gen        prompt     5 tok @  101.4 tok/s | gen  300 tok @  67.5 tok/s | drafts 121/264 | '# The Keeper of Solitary Point\n\nMaren ha'
+tool       prompt   174 tok @  247.6 tok/s | gen   33 tok @  56.4 tok/s | drafts 19/41 | [('get_weather', '{"city":"Brisbane"}')]
+s0233-dflash2 code parse_duration   PASS   213 tok @  92.6 tok/s    3.3 s  think     0 ch  
+s0233-dflash2 code merge_intervals  PASS   126 tok @  96.5 tok/s    1.9 s  think     0 ch  
+s0233-dflash2 code lru_cache        FAIL   442 tok @ 113.6 tok/s    4.6 s  think     0 ch  AttributeError: 'NoneType' object has no attribute 'next'
+s0233-dflash2 code roman            PASS   514 tok @ 104.5 tok/s    5.5 s  think     0 ch  
+s0233-dflash2 code toposort         PASS   404 tok @  93.3 tok/s    4.9 s  think     0 ch  
+s0233-dflash2 code fix_bisect       PASS    90 tok @ 121.6 tok/s    1.4 s  think     0 ch  
+s0233-dflash2 code calc             PASS   935 tok @ 113.1 tok/s    8.8 s  think     0 ch  
+s0233-dflash2 code wrap             PASS   199 tok @ 123.5 tok/s    2.2 s  think     0 ch  
+s0233-dflash2 code total 7/8 passed, 2923 tokens, 33 s
+end 11:05:32
+GPU0 max 69C, max 107W, thermal slowdown 0/46
+DONE

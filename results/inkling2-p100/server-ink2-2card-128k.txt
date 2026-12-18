@@ -1,0 +1,228 @@
+run.sh: the log also goes to /data/ink2-8095.log
+run.sh: making /data/dflash2-Inkling-2-Mini-Q8_0.gguf from the DFlash 2 checkpoint (once, ~2 min)
+dflash2_gguf: /data/dflash2-Inkling-2-Mini-Q8_0.gguf.tmp (81 tensors) from /data/dflash2-Inkling-2-Mini.safetensors
+run.sh: both cards, drafter dflash2, context 131072 (KV f16), pictures off, port 8095, commit ?
+ink2_v1: card 0 (node -1): its reading exchange buffers on nodes -1 -1 (INK2_NUMA 1)
+ink2_v1: card 1 (node -1): its reading exchange buffers on nodes -1 -1 (INK2_NUMA 1)
+ink2_v1: drafter DFlash 2, 8 rows a block, q threshold 0.70
+ink2_v1: INK2_PF_ZIP 2 (reading chunks at once): 252 MiB a card of the 2750 to spare beside the experts
+ink2_v1: card 1: experts in VRAM 7.36 GiB, in RAM 0.00 GiB (9.94 GiB was free, reserve 150 MiB); by layer: 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128
+ink2_v1: card 0: experts in VRAM 7.36 GiB, in RAM 0.00 GiB (9.94 GiB was free, reserve 150 MiB); by layer: 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128 128
+ink2_v1: conversation checkpoints in RAM: up to 99 of 246 MiB (both cards); parked conversations up to 32768 MiB
+ink2_v1: loaded in 27.3 s, VRAM 12.86 / 12.86 GiB, ctx 131072, reading chunk 2048
+ink2_v1: listening on /data/ink2-8095.sock
+ink2_server: inkling2-mini on 127.0.0.1:8095, ctx 131072, engine /data/ink2-8095.sock
+ink2_server: the reasoning reached the reply's length limit (243 of 300 tokens): closed, 57 left for the answer
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 49 / 0 / -1 / 2, 360 ms / 0.97 s / 300 / 3.45 s
+ink2_server: the reasoning reached the reply's length limit (228 of 300 tokens): closed, 72 left for the answer
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 47 / 12 / 12 / 2, 2 ms / 0.69 s / 300 / 2.75 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 39 / 12 / 12 / 2, 3 ms / 0.18 s / 300 / 4.04 s
+ink2_server: the reasoning reached the reply's length limit (243 of 300 tokens): closed, 57 left for the answer
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 36 / 12 / 12 / 2, 2 ms / 0.64 s / 300 / 3.67 s
+ink2_server: the reasoning reached the reply's length limit (243 of 300 tokens): closed, 57 left for the answer
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 45 / 12 / 12 / 2, 3 ms / 0.69 s / 300 / 3.78 s
+ink2_server: the reasoning reached the reply's length limit (243 of 300 tokens): closed, 57 left for the answer
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 53 / 12 / 12 / 2, 2 ms / 0.41 s / 300 / 3.12 s
+ink2_server: the reasoning reached the reply's length limit (229 of 300 tokens): closed, 71 left for the answer
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 38 / 12 / 12 / 2, 3 ms / 0.65 s / 300 / 2.99 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 46 / 12 / 12 / 2, 3 ms / 0.21 s / 300 / 4.13 s
+ink2_server: the reasoning reached the reply's length limit (243 of 300 tokens): closed, 57 left for the answer
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 42 / 12 / 12 / 2, 1 ms / 0.69 s / 300 / 3.30 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 49 / 12 / 12 / 2, 2 ms / 0.21 s / 300 / 4.30 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 38 / 12 / 12 / 2, 2 ms / 0.17 s / 300 / 3.07 s
+ink2_server: the reasoning reached the reply's length limit (243 of 300 tokens): closed, 57 left for the answer
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 53 / 12 / 12 / 2, 3 ms / 0.73 s / 300 / 2.68 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 1619 / 0 / -1 / 2, 17 ms / 2.11 s / 1568 / 9.95 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 1619 / 1618 / 1618 / 2, 0 ms / 0.03 s / 1568 / 9.97 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 1619 / 1618 / 1618 / 2, 0 ms / 0.03 s / 1568 / 9.99 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 1427 / 10 / 10 / 2, 8 ms / 1.88 s / 1396 / 8.94 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 1427 / 1426 / 1426 / 2, 0 ms / 0.03 s / 1396 / 8.95 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 1427 / 1426 / 1426 / 2, 0 ms / 0.03 s / 1396 / 8.96 s
+ink2_server: the reasoning reached the reply's length limit (162 of 200 tokens): closed, 38 left for the answer
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 39602 / 0 / -1 / 4, 194 ms / 55.91 s / 200 / 2.65 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 3070 / 10 / 10 / 2, 13 ms / 3.86 s / 3 / 0.08 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 12185 / 10 / 10 / 2, 41 ms / 13.95 s / 3 / 0.06 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 24798 / 10 / 10 / 3, 80 ms / 30.83 s / 4 / 0.06 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 10 / 10 / 2, 1 ms / 0.41 s / 300 / 4.34 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.33 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 108 / 0 / -1 / 2, 3 ms / 0.37 s / 66 / 0.61 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 141 / 0 / -1 / 2, 3 ms / 0.50 s / 235 / 1.91 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 99 / 35 / 35 / 2, 4 ms / 0.25 s / 161 / 1.30 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 116 / 35 / 35 / 2, 3 ms / 0.27 s / 633 / 6.02 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 104 / 35 / 35 / 2, 4 ms / 0.27 s / 608 / 5.54 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 114 / 35 / 35 / 2, 5 ms / 0.27 s / 434 / 3.69 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 174 / 35 / 35 / 2, 5 ms / 0.35 s / 102 / 0.77 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 103 / 35 / 35 / 2, 5 ms / 0.25 s / 1021 / 8.71 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 109 / 35 / 35 / 2, 5 ms / 0.26 s / 203 / 1.65 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 173 / 35 / 35 / 2, 3 ms / 0.35 s / 680 / 6.41 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 209 / 35 / 35 / 2, 4 ms / 0.38 s / 1150 / 10.62 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 158 / 35 / 35 / 2, 4 ms / 0.32 s / 2134 / 19.08 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 198 / 35 / 35 / 2, 2 ms / 0.37 s / 4993 / 48.75 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 134 / 35 / 35 / 2, 4 ms / 0.31 s / 365 / 2.96 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 159 / 35 / 35 / 2, 2 ms / 0.32 s / 1214 / 11.76 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 130 / 35 / 35 / 2, 2 ms / 0.29 s / 352 / 3.19 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 174 / 35 / 35 / 2, 4 ms / 0.35 s / 536 / 5.39 s
+ink2_server: a loop in the answer (copies x characters, tokens cut / written): 14.8 x 109, 358 / 714
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 144 / 35 / 35 / 2, 4 ms / 0.32 s / 356 / 6.08 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 191 / 35 / 35 / 2, 5 ms / 0.37 s / 1984 / 18.18 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 218 / 35 / 35 / 2, 4 ms / 0.40 s / 272 / 2.36 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 171 / 35 / 35 / 2, 3 ms / 0.34 s / 336 / 2.85 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 134 / 35 / 35 / 2, 3 ms / 0.30 s / 339 / 3.09 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 195 / 35 / 35 / 2, 4 ms / 0.36 s / 452 / 4.09 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 180 / 35 / 35 / 2, 5 ms / 0.35 s / 679 / 5.57 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 159 / 35 / 35 / 2, 4 ms / 0.33 s / 121 / 1.06 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 163 / 35 / 35 / 2, 4 ms / 0.33 s / 655 / 6.34 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 164 / 35 / 35 / 2, 2 ms / 0.33 s / 296 / 2.67 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 132 / 35 / 35 / 2, 2 ms / 0.30 s / 290 / 2.40 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 196 / 35 / 35 / 2, 2 ms / 0.36 s / 586 / 4.84 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 163 / 35 / 35 / 2, 4 ms / 0.32 s / 551 / 5.07 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 10 / 10 / 2, 0 ms / 0.14 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.31 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.33 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.32 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.33 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.34 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.33 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.34 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.33 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.33 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.34 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.46 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.54 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.53 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.62 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.83 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.81 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.83 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.85 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.84 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.83 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.83 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.73 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.70 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.71 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.71 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.72 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.72 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.72 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.08 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.90 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.89 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.88 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.90 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.89 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.90 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.90 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.77 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.77 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.76 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.81 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.01 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.01 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.99 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.98 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.99 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.88 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.72 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.72 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.74 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.74 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.06 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.03 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.07 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 5.04 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.87 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.86 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.87 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.89 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.89 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.90 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.88 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.88 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.85 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.85 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.85 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.86 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.86 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.86 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.87 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.88 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.87 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.86 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.87 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.86 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.87 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.87 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.86 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.89 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.88 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.89 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.87 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.62 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.58 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 5.19 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.92 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.94 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.96 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.95 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.81 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.82 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.82 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.82 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.81 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.82 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.83 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.21 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 5.44 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.94 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.92 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.91 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.91 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.94 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.92 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.95 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.92 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.94 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.92 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.01 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.92 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.92 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.92 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.92 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s
+ink2_server: request: prompt tokens / cached / back to checkpoint / checkpoints, tokenize / read / written / write 29 / 28 / 28 / 2, 0 ms / 0.02 s / 300 / 4.93 s

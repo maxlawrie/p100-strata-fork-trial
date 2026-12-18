@@ -1,0 +1,20 @@
+start 10:42:44, GPU C: 66 
+p4k        prompt  3868 tok @ 1175.8 tok/s | gen    4 tok @  39.3 tok/s | drafts 1/4 | '180'
+p16k       prompt 15683 tok @ 1276.4 tok/s | gen    4 tok @  77.4 tok/s | drafts 2/2 | '720'
+p32k       prompt 31896 tok @ 1282.1 tok/s | gen    5 tok @  57.7 tok/s | drafts 2/4 | '1440'
+gen        prompt    37 tok @   53.7 tok/s | gen  300 tok @  57.0 tok/s | drafts 117/238 | '# The Keeper of Ardmore Light\n\nEdmund Fi'
+gen        prompt     5 tok @   97.7 tok/s | gen  300 tok @  63.3 tok/s | drafts 131/235 | '# The Keeper of Solitary Point\n\nMaren ha'
+gen        prompt     5 tok @  101.0 tok/s | gen  300 tok @  61.8 tok/s | drafts 122/225 | '# The Last Light\n\nMaren had not spoken a'
+tool       prompt   174 tok @  239.3 tok/s | gen   32 tok @  65.7 tok/s | drafts 19/19 | [('get_weather', '{"city":"Brisbane"}')]
+s0229    code parse_duration   PASS   217 tok @  76.3 tok/s    4.0 s  think     0 ch  
+s0229    code merge_intervals  PASS   151 tok @  80.7 tok/s    2.8 s  think     0 ch  
+s0229    code lru_cache        PASS   432 tok @  80.7 tok/s    6.1 s  think     0 ch  
+s0229    code roman            PASS   527 tok @  83.3 tok/s    6.9 s  think     0 ch  
+s0229    code toposort         PASS   388 tok @  80.1 tok/s    5.4 s  think     0 ch  
+s0229    code fix_bisect       PASS    90 tok @  89.7 tok/s    1.7 s  think     0 ch  
+s0229    code calc             FAIL   790 tok @  87.1 tok/s    9.6 s  think     0 ch  ValueError: Unexpected token '1' after expression
+s0229    code wrap             PASS   198 tok @  88.2 tok/s    2.8 s  think     0 ch  
+s0229    code total 7/8 passed, 2793 tokens, 39 s
+end 10:44:23
+GPU0 max 77C, max 105W, thermal slowdown 0/50
+DONE

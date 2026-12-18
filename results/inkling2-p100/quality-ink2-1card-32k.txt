@@ -1,0 +1,24 @@
+ink2-1card-32k run 1 code  semver_sort          PASS   412 tok @  46.3 tok/s    9.9 s  
+ink2-1card-32k run 1 code  cron_next            PASS  1062 tok @  46.3 tok/s   24.0 s  
+ink2-1card-32k run 1 code  json_parse           PASS  2173 tok @  46.9 tok/s   47.3 s  
+ink2-1card-32k run 1 code  regex_match          FAIL  3249 tok @  42.7 tok/s   77.2 s  no code block
+ink2-1card-32k run 1 code  osa_distance         PASS   412 tok @  47.2 tok/s    9.8 s  
+ink2-1card-32k run 1 code  parse_csv            FAIL  1179 tok @  45.9 tok/s   26.6 s  ValueError: Text after closing quote
+ink2-1card-32k run 1 code  run_limited          PASS   352 tok @  48.4 tok/s    8.1 s  
+ink2-1card-32k run 1 code  lex_shortest_path    PASS   444 tok @  45.7 tok/s   10.7 s  
+ink2-1card-32k run 1 code  b64                  FAIL   356 tok @  31.0 tok/s   12.4 s  no code block
+ink2-1card-32k run 1 code  glob_match           FAIL  1503 tok @  46.6 tok/s   33.4 s  AssertionError: ('*[]a]', 'c]]', False, True)
+ink2-1card-32k run 1 code  fraction_to_decimal  FAIL   272 tok @  50.2 tok/s    6.5 s  AssertionError: (1, 2, '0.5(0)', '0.5')
+ink2-1card-32k run 1 code  knapsack_pick        FAIL   336 tok @  48.4 tok/s    8.0 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+ink2-1card-32k run 1 code  kth_permutation      PASS   377 tok @  47.3 tok/s    8.8 s  
+ink2-1card-32k run 1 code  text_justify         FAIL   452 tok @  45.8 tok/s   10.9 s  AssertionError
+ink2-1card-32k run 1 code  add_days             PASS   679 tok @  47.9 tok/s   15.2 s  
+ink2-1card-32k run 1 code  crc32                PASS   121 tok @  45.7 tok/s    3.6 s  
+ink2-1card-32k run 1 code  weighted_intervals   PASS   655 tok @  47.6 tok/s   14.7 s  
+ink2-1card-32k run 1 code  normpath             PASS   304 tok @  45.1 tok/s    7.7 s  
+ink2-1card-32k run 1 code  min_window           PASS   290 tok @  48.0 tok/s    6.9 s  
+ink2-1card-32k run 1 code  int_to_words         PASS   586 tok @  48.5 tok/s   13.1 s  
+ink2-1card-32k run 1 code  big_mul              PASS   566 tok @  46.6 tok/s   13.1 s  
+ink2-1card-32k code total 14/21 (67%); per run: 14; always 14, never 7, mixed 0 of 21 tasks
+ink2-1card-32k code by task: semver_sort 1/1  cron_next 1/1  json_parse 1/1  regex_match 0/1  osa_distance 1/1  parse_csv 0/1  run_limited 1/1  lex_shortest_path 1/1  b64 0/1  glob_match 0/1  fraction_to_decimal 0/1  knapsack_pick 0/1  kth_permutation 1/1  text_justify 0/1  add_days 1/1  crc32 1/1  weighted_intervals 1/1  normpath 1/1  min_window 1/1  int_to_words 1/1  big_mul 1/1
+QUALITY-DONE

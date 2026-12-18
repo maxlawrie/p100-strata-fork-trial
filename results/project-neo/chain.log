@@ -1,0 +1,26 @@
+13:52:02 power limit 250 W: 250.00 W 250.00 W 250.00 W 
+13:52:43 neo-1card-250 (run.sh, GPU 1) after 30 s: {"status": "ok", "loaded": true, "busy": 0, "waiting": 0, "images": false}; gpu MiB 9361 16145 0 ; mem used 3 avail 57
+13:52:43 neo-1card-250: megla
+13:54:36 neo-1card-250: bench
+13:56:39 neo-1card-250: code1
+14:00:17 neo-1card-250: sustain
+14:14:00 neo-1card-250: done
+14:14:00 power limit 140 W: 140.00 W 140.00 W 140.00 W 
+14:15:52 neo-1card-140 (run.sh, GPU 1) after 21 s: {"status": "ok", "loaded": true, "busy": 0, "waiting": 0, "images": false}; gpu MiB 9361 16145 0 ; mem used 3 avail 57
+14:15:52 neo-1card-140: megla
+14:17:50 neo-1card-140: bench
+14:19:43 neo-1card-140: done
+14:19:43 power limit 250 W: 250.00 W 250.00 W 250.00 W 
+14:19:44 search models stopped: GPU 0 0 MiB
+14:21:26 neo-3card-250 (run_unity.sh, GPU 0,1,2) after 51 s: {"status": "ok", "loaded": true, "busy": 0, "waiting": 0, "images": false}; gpu MiB 16145 16145 16145 ; mem used 3 avail 57
+14:21:26 neo-3card-250: megla
+14:23:20 neo-3card-250: conc
+14:25:27 neo-3card-250: bench
+14:27:41 neo-3card-250: done
+14:28:12 search models started: 200 200
+14:28:12 power limit 140 W: 140.00 W 140.00 W 140.00 W 
+14:29:42 hard3-split: load (local/scream-p100:q35-20e8f0b, p18-split-nodraft.json)
+14:38:33 hard3-split: hard3-split code total 42/63 (67%); per run: 14 14 14; always 14, never 7, mixed 0 of 21 tasks
+14:40:23 hard3-q4e: load (local/scream-p100:q35-d1fbd26, p18-q4e-one.json)
+14:49:17 hard3-q4e: hard3-q4e  code total 36/63 (57%); per run: 12 12 12; always 12, never 9, mixed 0 of 21 tasks
+14:50:25 CHAIN3-DONE serving: Up 55 seconds (health: starting); limits 140.00 W 140.00 W 140.00 W 

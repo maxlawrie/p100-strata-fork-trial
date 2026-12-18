@@ -1,0 +1,67 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8080/v1  openai+anthropic  stats http://127.0.0.1:8080/
+[server] network  http://172.17.0.4:8080/v1
+[server] warning  no api key, open to the network (--api-key KEY)
+[server] qwen4-35b-a3b-nvfp4  resident-experts ple-io=direct reserve=256MiB ram-reserve=1024MiB ctx=131072 kv=nvfp4 max-running=1 spec=8 temp=1.0 top_p=0.95 top_k=20
+[server] engine log: /data/.cache/basalt/ab95828354c43d73/engine.log
+[server] warning: this CPU has no AVX-512: the expert kernels run on AVX-2 (multi-token for the i-quant gate/up rows)
+[server] planning weight allocation
+[server] auto     ram-experts=17.5GB pool-affinity=auto pool=5
+[server] loading model weights [===========>            ]   9.2/19.4 GiB  568 MB/s
+[server] placed   ram 13.3GiB 33.7s
+[server] loading model weights [=======================>]  19.1/19.4 GiB  527 MB/s
+[server] placed   cuda0 6.1GiB 35.8s
+[server] warning: fallback: glue off for the layer's experts (types 40 / 40)
+[server] loaded   19.4GiB 37.6s  cuda0=6.1GiB ram=13.3GiB
+[server] kv       0.1/1.0GiB cuda0 elastic slots=1
+[server] slots    slots 1 × up to 131072 ctx, others queue
+[server] weights  loaded, ctx=131072 images=off
+[server] live | s1 tg=1/10 | total 0t/s
+[server] s1 done  pp=3868/0c 2.6s 1468t/s  tg=4 64.5t/s  ttft=2.7s  end=stop  hit=41.8%  pcie=0.0%
+[server] s1 read  pp=15678/15683 2390t/s 7s
+[server] s1 done  pp=15683/0c 7.1s 2196t/s  tg=4 65.5t/s  ttft=7.2s  end=stop  hit=48.5%  pcie=0.0%
+[server] s1 read  pp=16128/31896 2375t/s 7s
+[server] s1 read  pp=31891/31896 2313t/s 14s
+[server] s1 done  pp=31896/0c 14.4s 2219t/s  tg=5 66.1t/s  ttft=14.4s  end=stop  hit=54.4%  pcie=0.0%
+[server] live | s1 tg=23/300 | total 0t/s
+[server] live | s1 tg=164/300 67.8t/s | total 68t/s
+[server] s1 done  pp=37/0c 0.6s  tg=300 70.3t/s  ttft=0.6s  end=length  hit=85.8%  pcie=0.0%
+[server] live | s1 tg=66/300 72.8t/s | total 73t/s
+[server] live | s1 tg=213/300 73.0t/s | total 73t/s
+[server] s1 done  pp=37/32c 0.1s  tg=300 73.2t/s  ttft=0.1s  end=length  hit=90.3%  pcie=0.0%
+[server] live | s1 tg=71/300 73.1t/s | total 73t/s
+[server] live | s1 tg=219/300 73.2t/s | total 73t/s
+[server] s1 done  pp=37/36c 0.0s  tg=300 73.0t/s  ttft=0.0s  end=length  hit=89.5%  pcie=0.0%
+[server] thinking budget 400 tokens, output cap 800 (answer-room auto)
+[server] live | s1 tg=10/800 | total 0t/s
+[server] s1 done  pp=174/0c 0.8s  tg=35 56.4t/s  ttft=0.8s  end=stop  hit=53.5%  pcie=0.0%
+[server] live | s1 tg=78/2500 62.0t/s | total 62t/s
+[server] live | s1 tg=211/2500 64.5t/s | total 64t/s
+[server] s1 done  pp=141/0c 0.7s  tg=212 64.4t/s  ttft=0.8s  end=stop  hit=74.0%  pcie=0.0%
+[server] live | s1 tg=88/2500 67.7t/s | total 68t/s
+[server] s1 done  pp=98/0c 0.7s  tg=151 67.2t/s  ttft=0.7s  end=stop  hit=79.3%  pcie=0.0%
+[server] live | s1 tg=16/2500 | total 0t/s
+[server] live | s1 tg=154/2500 67.8t/s | total 68t/s
+[server] live | s1 tg=293/2500 68.5t/s | total 68t/s
+[server] s1 done  pp=120/0c 0.7s  tg=410 69.0t/s  ttft=0.8s  end=stop  hit=82.6%  pcie=0.0%
+[server] live | s1 tg=16/2500 | total 0t/s
+[server] live | s1 tg=147/2500 65.2t/s | total 65t/s
+[server] live | s1 tg=287/2500 67.3t/s | total 67t/s
+[server] live | s1 tg=419/2500 66.8t/s | total 67t/s
+[server] live | s1 tg=554/2500 66.7t/s | total 67t/s
+[server] s1 done  pp=111/0c 0.8s  tg=628 66.8t/s  ttft=0.8s  end=stop  hit=79.1%  pcie=0.0%
+[server] live | s1 tg=15/2500 | total 0t/s
+[server] live | s1 tg=152/2500 67.6t/s | total 68t/s
+[server] s1 done  pp=113/0c 0.7s  tg=286 67.5t/s  ttft=0.8s  end=stop  hit=79.8%  pcie=0.0%
+[server] live | s1 tg=15/2500 | total 0t/s
+[server] s1 done  pp=172/0c 0.8s  tg=90 68.1t/s  ttft=0.8s  end=stop  hit=78.4%  pcie=0.0%
+[server] live | s1 tg=21/2500 | total 0t/s
+[server] live | s1 tg=158/2500 67.7t/s | total 68t/s
+[server] live | s1 tg=300/2500 68.9t/s | total 69t/s
+[server] live | s1 tg=440/2500 69.1t/s | total 69t/s
+[server] live | s1 tg=582/2500 69.4t/s | total 69t/s
+[server] live | s1 tg=719/2500 69.2t/s | total 69t/s
+[server] live | s1 tg=859/2500 69.2t/s | total 69t/s
+[server] s1 done  pp=106/0c 0.7s  tg=893 69.1t/s  ttft=0.7s  end=stop  hit=83.0%  pcie=0.0%
+[server] live | s1 tg=91/2500 69.5t/s | total 70t/s
+[server] s1 done  pp=114/0c 0.7s  tg=184 69.7t/s  ttft=0.7s  end=stop  hit=83.2%  pcie=0.0%

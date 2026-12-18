@@ -1,0 +1,24 @@
+new-dflash2-140 run 1 code  semver_sort          PASS   435 tok @ 171.5 tok/s    2.9 s  
+new-dflash2-140 run 1 code  cron_next            FAIL  1221 tok @ 178.8 tok/s    7.2 s  AssertionError: ('*/15 9-17 * * 1-5', datetime.datetime(2027, 12, 31, 23, 59), datetime.datetime(202
+new-dflash2-140 run 1 code  json_parse           PASS  1737 tok @ 190.0 tok/s    9.5 s  
+new-dflash2-140 run 1 code  regex_match          FAIL  1480 tok @ 188.1 tok/s    8.2 s  AssertionError: 321 wrong, e.g. [('a|b|', '', True), ('(.?)*c', 'abc', True), ('|.*c', '', True)]
+new-dflash2-140 run 1 code  osa_distance         PASS   439 tok @ 204.3 tok/s    2.7 s  
+new-dflash2-140 run 1 code  parse_csv            FAIL   501 tok @ 191.2 tok/s    2.9 s  AssertionError: accepted invalid: ['"a"b,c']
+new-dflash2-140 run 1 code  run_limited          PASS   439 tok @ 164.0 tok/s    3.2 s  
+new-dflash2-140 run 1 code  lex_shortest_path    PASS   492 tok @ 179.4 tok/s    3.1 s  
+new-dflash2-140 run 1 code  b64                  PASS   985 tok @ 188.8 tok/s    5.5 s  
+new-dflash2-140 run 1 code  glob_match           FAIL   954 tok @ 181.1 tok/s    5.6 s  IndexError: string index out of range
+new-dflash2-140 run 1 code  fraction_to_decimal  PASS   269 tok @ 175.6 tok/s    2.0 s  
+new-dflash2-140 run 1 code  knapsack_pick        FAIL  2536 tok @ 173.4 tok/s   15.0 s  AssertionError: ([(1, 0), (1, 9), (0, 1), (1, 5), (3, 0), (0, 0), (5, 9)], 15, (24, [1, 2, 3, 6]), (
+new-dflash2-140 run 1 code  kth_permutation      FAIL   310 tok @ 183.3 tok/s    2.3 s  ValueError: factorial() not defined for negative values
+new-dflash2-140 run 1 code  text_justify         PASS   401 tok @ 201.1 tok/s    2.3 s  
+new-dflash2-140 run 1 code  add_days             FAIL  2353 tok @ 179.5 tok/s   13.4 s  AssertionError: (('2024-02-28', 2), ('2025-03-01', 'Friday'), ('2024-03-01', 'Friday'))
+new-dflash2-140 run 1 code  crc32                PASS   326 tok @ 180.6 tok/s    2.3 s  
+new-dflash2-140 run 1 code  weighted_intervals   PASS   769 tok @ 183.2 tok/s    4.5 s  
+new-dflash2-140 run 1 code  normpath             PASS   222 tok @ 178.5 tok/s    1.6 s  
+new-dflash2-140 run 1 code  min_window           PASS   290 tok @ 199.6 tok/s    2.0 s  
+new-dflash2-140 run 1 code  int_to_words         PASS   476 tok @ 207.7 tok/s    2.7 s  
+new-dflash2-140 run 1 code  big_mul              PASS   309 tok @ 191.5 tok/s    1.9 s  
+new-dflash2-140 code total 14/21 (67%); per run: 14; always 14, never 7, mixed 0 of 21 tasks
+new-dflash2-140 code by task: semver_sort 1/1  cron_next 0/1  json_parse 1/1  regex_match 0/1  osa_distance 1/1  parse_csv 0/1  run_limited 1/1  lex_shortest_path 1/1  b64 1/1  glob_match 0/1  fraction_to_decimal 1/1  knapsack_pick 0/1  kth_permutation 0/1  text_justify 1/1  add_days 0/1  crc32 1/1  weighted_intervals 1/1  normpath 1/1  min_window 1/1  int_to_words 1/1  big_mul 1/1
+QUALITY-DONE

@@ -1,0 +1,523 @@
+neo: K/V streaming: VRAM keeps 99800 tokens of each layer, 84380 with the context full (the newest 4608 and the blocks used last); older ones are read from system memory (pinned as the conversation grows, 1.8 GB when full)
+neo: half2 prompt GEMM on (NEO_GEMM_H2=0 for fp32): fp16 weights q and activations, 16-term partials
+neo: 84 matrices (1.22 GB) in lane-sliced layouts, rows checked (0.1 s)
+neo: 280 Q8_0 matrices (0.49 GB) in Q8L, rows checked (0.2 s)
+neo: 66 IQ3_S expert matrices (7.61 GB) in I3L, every row checked (0.3 s)
+neo: 52 IQ2 / IQ3_XXS expert matrices (4.38 GB) in D2L, every row checked (0.2 s)
+neo: half2 GEMM decomposition checked on every value (0.4 s)
+neo: draft set /opt/neo/server/../engine/data/draft_set_qwen4.txt, 65536 tokens (110.1 MB)
+neo: loaded in 12.0 s: weights 14.51 GB in VRAM, K/V 0.06 GB (int8, 131072 ctx), batch 2048, free 157 MiB
+neo: arithmetic probe 7f534e33955ba12e (1136 ms)
+neo: ready: all VRAM reserved, 125 MiB of 16269 MiB left free
+neo: conversations are parked in up to 6.1 GB of system memory
+Project Neo server on 127.0.0.1:8094 (ctx 131072, batch 2048, effort xhigh)
+03:52:43 "GET /v1/models HTTP/1.1" 200 -
+03:52:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:52:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:52:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:52:57 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:53:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: n-gram table paged in (42.0 GB, 33.9 s)
+03:53:03 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:53:06 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:53:09 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:53:12 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:53:15 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:53:18 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:53:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:53:28 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1265 tokens with the last sequence (2469 tokens; then token 71093 there, -1 here): continuing from a snapshot, 1265 of 1265 tokens kept
+03:53:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1265 tokens with the last sequence (2469 tokens; then token 71093 there, -1 here): continuing from a snapshot, 1265 of 1265 tokens kept
+03:53:40 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:53:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1288 tokens with the last sequence (2513 tokens; then token 2 there, -1 here): continuing from a snapshot, 1288 of 1288 tokens kept
+03:53:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 1288 tokens with the last sequence (2513 tokens; then token 2 there, -1 here): continuing from a snapshot, 1288 of 1288 tokens kept
+03:54:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:54:36 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:55:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:55:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:02 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:05 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+03:56:09 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+03:56:12 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:13 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:15 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:28 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:36 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:56:38 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:57:38 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 356 tokens, last used 291.04 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:57:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 353 tokens, last used 297.37 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:58:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 347 tokens, last used 307.05 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:58:13 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 341 tokens, last used 316.40 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:58:15 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 352 tokens, last used 316.07 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:58:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 357 tokens, last used 318.16 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:58:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 343 tokens, last used 319.52 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:58:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 355 tokens, last used 326.11 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:58:43 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 344 tokens, last used 331.46 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:58:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 353 tokens, last used 335.42 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:58:52 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 342 tokens, last used 335.09 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+03:59:26 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 354 tokens, last used 376.33 s ago, card 0, by this card's slab_for: dropped (memory 6.10 GB used, 0.00 GB being written, budget 6.14 GB)
+neo: evicted: parked conversation of 2469 tokens, last used 356.71 s ago, card 0, by this card's slab_for: dropped (memory 6.08 GB used, 0.00 GB being written, budget 6.14 GB)
+03:59:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 2513 tokens, last used 340.36 s ago, card 0, by this card's slab_for: dropped (memory 6.08 GB used, 0.00 GB being written, budget 6.14 GB)
+03:59:43 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 39043 tokens, last used 307.44 s ago, card 0, by this card's slab_for: dropped (memory 6.08 GB used, 0.00 GB being written, budget 6.14 GB)
+03:59:51 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:59:52 "POST /v1/chat/completions HTTP/1.1" 200 -
+03:59:59 "POST /v1/chat/completions HTTP/1.1" 200 -
+04:00:02 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 3871 tokens, last used 282.96 s ago, card 0, by this card's slab_for: dropped (memory 6.09 GB used, 0.00 GB being written, budget 6.14 GB)
+04:00:05 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 15692 tokens, last used 271.89 s ago, card 0, by this card's slab_for: dropped (memory 6.09 GB used, 0.00 GB being written, budget 6.14 GB)
+04:00:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+04:00:16 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: evicted: parked conversation of 31902 tokens, last used 355.71 s ago, card 0, by this card's slab_for: dropped (memory 6.12 GB used, 0.00 GB being written, budget 6.14 GB)
+04:02:01 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:08 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:11 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:21 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:31 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:41 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:51 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:02:57 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:41 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:03:57 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:40 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:04:57 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:13 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:40 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:53 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:05:57 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:40 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:06:57 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:31 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:40 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:07:57 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:21 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:31 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:41 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:51 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:08:58 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:01 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:08 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:11 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:15 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:18 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:21 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:25 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:28 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:31 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:35 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:38 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:42 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:45 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:48 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:52 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:55 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:09:58 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:02 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:05 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:09 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:12 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:15 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:22 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:26 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:29 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:32 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:36 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:42 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:46 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:49 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:52 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:56 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:10:59 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:02 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:06 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:09 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:13 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:16 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:19 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:23 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:26 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:33 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:36 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:39 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:43 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:46 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:49 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:53 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:11:56 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:03 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:06 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:13 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:16 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:23 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:26 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:33 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:40 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:43 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:50 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:12:57 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:00 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:04 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:07 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:10 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:14 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:17 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:20 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:24 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:27 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:30 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:34 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:37 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:40 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:44 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:47 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:51 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:54 "POST /v1/chat/completions HTTP/1.1" 200 -
+neo: the prompt shares 37 tokens with the last sequence (336 tokens; then token 2 there, -1 here): continuing from a snapshot, 37 of 37 tokens kept
+04:13:57 "POST /v1/chat/completions HTTP/1.1" 200 -

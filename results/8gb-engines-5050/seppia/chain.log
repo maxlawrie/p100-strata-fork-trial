@@ -1,0 +1,7 @@
+12:07:20 iq4-128k-nodraft ready=0 after 31 s; mem used 3 avail 28 swap 893 MiB; gpu 1040 MiB, 56
+12:07:20 iq4-128k-nodraft after: mem used 3 avail 28 swap 893 MiB; gpu 1040 MiB, 56
+12:07:20 iq4-128k-nodraft DONE
+12:08:07 iq4-128k-nodraft ready=1 after 25 s; mem used 25 avail 5 swap 924 MiB; gpu 6492 MiB, 59
+12:08:07 iq4-128k-nodraft: bench
+12:11:36 iq4-128k-nodraft after: mem used 25 avail 5 swap 921 MiB; gpu 6732 MiB, 58
+12:11:39 iq4-128k-nodraft DONE

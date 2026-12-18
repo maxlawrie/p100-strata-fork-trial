@@ -1,0 +1,1059 @@
+who=chat2 p=3450 g=46 read=1804 write=18.1 wall=4.6 finish=tool_calls think=0 kind=tool ok=True t=11:51:43
+who=chat1 p=6739 g=46 read=1654 write=17.8 wall=8.8 finish=tool_calls think=0 kind=tool ok=True t=11:51:47
+who=chat2 p=3514 g=30 read=158 write=14.0 wall=6.4 finish=stop think=5 kind=sum ok=True t=11:51:49
+who=big p=7400 g=29 read=1526 write=13.1 wall=13.3 finish=tool_calls think=0 kind=tool turn=1 ok=True t=11:51:51
+who=chat1 p=6803 g=57 read=5 write=14.8 wall=8.6 finish=stop think=39 kind=sum ok=True t=11:51:55
+who=big p=9978 g=96 read=707 write=19.4 wall=8.8 finish=stop think=39 kind=answer turn=1 ok=True t=11:52:00
+who=big p=10081 g=29 read=129 write=104.7 wall=1.3 finish=tool_calls think=0 kind=tool turn=2 ok=True t=11:52:01
+who=big p=12646 g=104 read=1230 write=74.5 wall=3.5 finish=stop think=0 kind=answer turn=2 ok=True t=11:52:05
+who=big p=12774 g=29 read=40 write=84.3 wall=1.0 finish=tool_calls think=0 kind=tool turn=3 ok=True t=11:52:06
+who=big p=15326 g=91 read=1000 write=73.0 wall=3.8 finish=stop think=0 kind=answer turn=3 ok=True t=11:52:10
+who=big p=15441 g=29 read=41 write=90.5 wall=0.9 finish=tool_calls think=0 kind=tool turn=4 ok=True t=11:52:11
+who=big p=17999 g=81 read=1223 write=56.6 wall=3.5 finish=stop think=0 kind=answer turn=4 ok=True t=11:52:14
+who=big p=18104 g=29 read=191 write=69.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=5 ok=True t=11:52:15
+who=big p=20661 g=147 read=1216 write=65.0 wall=4.4 finish=stop think=0 kind=answer turn=5 ok=True t=11:52:19
+who=big p=20834 g=29 read=188 write=44.6 wall=0.8 finish=stop think=46 kind=recall turn=5 ok=True t=11:52:20
+who=big p=20868 g=29 read=136 write=60.9 wall=0.8 finish=tool_calls think=0 kind=tool turn=6 ok=True t=11:52:21
+who=big p=23424 g=130 read=1107 write=52.5 wall=4.8 finish=stop think=0 kind=answer turn=6 ok=True t=11:52:26
+who=chat2 p=3353 g=1363 read=1636 write=39.7 wall=36.6 finish=stop think=2704 kind=story ok=True t=11:52:26
+who=big p=23578 g=29 read=3 write=83.5 wall=1.6 finish=tool_calls think=0 kind=tool turn=7 ok=True t=11:52:27
+who=chat2 p=1104 g=49 read=1578 write=19.4 wall=3.3 finish=tool_calls think=9 kind=tool ok=True t=11:52:29
+who=chat2 p=1167 g=36 read=88 write=14.7 wall=3.5 finish=stop think=20 kind=sum ok=True t=11:52:32
+who=big p=26139 g=112 read=1155 write=38.3 wall=8.2 finish=stop think=0 kind=answer turn=7 ok=True t=11:52:35
+who=big p=26275 g=29 read=158 write=73.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=8 ok=True t=11:52:36
+who=big p=28837 g=110 read=967 write=74.6 wall=4.1 finish=stop think=0 kind=answer turn=8 ok=True t=11:52:40
+who=big p=28971 g=29 read=167 write=85.1 wall=0.5 finish=tool_calls think=0 kind=tool turn=9 ok=True t=11:52:41
+who=chat1 p=6642 g=1776 read=1341 write=40.3 wall=49.1 finish=stop think=3561 kind=story ok=True t=11:52:44
+who=big p=31528 g=90 read=1147 write=12.1 wall=9.7 finish=stop think=0 kind=answer turn=9 ok=True t=11:52:50
+who=big p=31643 g=30 read=152 write=82.1 wall=0.6 finish=tool_calls think=0 kind=tool turn=10 ok=True t=11:52:51
+who=chat1 p=6746 g=46 read=1194 write=18.0 wall=8.2 finish=tool_calls think=0 kind=tool ok=True t=11:52:53
+who=chat1 p=6809 g=32 read=35 write=31.6 wall=2.0 finish=stop think=7 kind=sum ok=True t=11:52:55
+who=big p=34198 g=134 read=2 write=17.4 wall=11.1 finish=stop think=0 kind=answer turn=10 ok=True t=11:53:02
+who=big p=34358 g=10 read=233 write=105.5 wall=0.2 finish=stop think=0 kind=recall turn=10 ok=True t=11:53:02
+who=big p=34393 g=30 read=244 write=97.9 wall=0.5 finish=tool_calls think=0 kind=tool turn=11 ok=True t=11:53:03
+who=big p=36950 g=74 read=1055 write=78.2 wall=3.4 finish=stop think=0 kind=answer turn=11 ok=True t=11:53:06
+who=big p=37049 g=30 read=246 write=96.8 wall=0.5 finish=tool_calls think=0 kind=tool turn=12 ok=True t=11:53:07
+who=big p=39606 g=81 read=1041 write=66.1 wall=3.7 finish=stop think=0 kind=answer turn=12 ok=True t=11:53:10
+who=big p=39712 g=30 read=243 write=90.7 wall=0.5 finish=tool_calls think=0 kind=tool turn=13 ok=True t=11:53:11
+who=big p=42273 g=115 read=1050 write=61.7 wall=4.3 finish=stop think=0 kind=answer turn=13 ok=True t=11:53:15
+who=big p=42413 g=30 read=232 write=87.3 wall=0.5 finish=tool_calls think=0 kind=tool turn=14 ok=True t=11:53:16
+who=big p=44969 g=83 read=1041 write=47.3 wall=4.2 finish=stop think=0 kind=answer turn=14 ok=True t=11:53:20
+who=chat2 p=1003 g=1703 read=761 write=36.5 wall=48.0 finish=stop think=3717 kind=story ok=True t=11:53:20
+who=big p=45077 g=30 read=242 write=4.4 wall=7.1 finish=tool_calls think=0 kind=tool turn=15 ok=True t=11:53:27
+who=chat2 p=6738 g=46 read=1044 write=19.3 wall=8.9 finish=tool_calls think=0 kind=tool ok=True t=11:53:29
+who=chat2 p=6801 g=27 read=43 write=7.8 wall=3.9 finish=stop think=5 kind=sum ok=True t=11:53:33
+who=big p=47637 g=82 read=1088 write=61.6 wall=25.0 finish=stop think=0 kind=answer turn=15 ok=True t=11:53:52
+who=big p=47745 g=10 read=226 write=114.5 wall=0.3 finish=stop think=0 kind=recall turn=15 ok=True t=11:53:52
+who=big p=47780 g=30 read=232 write=97.2 wall=0.5 finish=tool_calls think=0 kind=tool turn=16 ok=True t=11:53:53
+who=big p=50342 g=130 read=970 write=61.8 wall=4.8 finish=stop think=0 kind=answer turn=16 ok=True t=11:53:57
+who=big p=50497 g=30 read=228 write=86.3 wall=0.5 finish=tool_calls think=0 kind=tool turn=17 ok=True t=11:53:58
+who=big p=53059 g=106 read=963 write=62.6 wall=4.4 finish=stop think=0 kind=answer turn=17 ok=True t=11:54:02
+who=big p=53190 g=30 read=220 write=73.2 wall=0.6 finish=tool_calls think=0 kind=tool turn=18 ok=True t=11:54:03
+who=big p=55752 g=107 read=957 write=55.1 wall=4.7 finish=stop think=0 kind=answer turn=18 ok=True t=11:54:08
+who=big p=55884 g=30 read=224 write=75.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=19 ok=True t=11:54:08
+who=big p=58445 g=105 read=760 write=24.8 wall=7.7 finish=stop think=0 kind=answer turn=19 ok=True t=11:54:16
+who=big p=58575 g=30 read=226 write=50.1 wall=0.8 finish=tool_calls think=0 kind=tool turn=20 ok=True t=11:54:16
+who=chat1 p=6645 g=2100 read=820 write=52.5 wall=84.4 finish=stop think=4984 kind=story ok=True t=11:54:19
+who=chat1 p=1110 g=49 read=1020 write=52.7 wall=2.0 finish=tool_calls think=9 kind=tool ok=True t=11:54:21
+who=chat1 p=1173 g=36 read=259 write=49.0 wall=1.0 finish=stop think=20 kind=sum ok=True t=11:54:22
+who=big p=61134 g=147 read=993 write=27.6 wall=7.9 finish=stop think=0 kind=answer turn=20 ok=True t=11:54:24
+who=big p=61307 g=29 read=218 write=55.3 wall=0.7 finish=stop think=48 kind=recall turn=20 ok=True t=11:54:25
+who=big p=61342 g=30 read=99 write=79.6 wall=0.8 finish=tool_calls think=0 kind=tool turn=21 ok=True t=11:54:26
+who=big p=63901 g=68 read=953 write=48.0 wall=4.2 finish=stop think=0 kind=answer turn=21 ok=True t=11:54:30
+who=big p=63994 g=30 read=221 write=88.9 wall=0.5 finish=tool_calls think=0 kind=tool turn=22 ok=True t=11:54:31
+who=big p=66555 g=74 read=953 write=60.0 wall=4.0 finish=stop think=0 kind=answer turn=22 ok=True t=11:54:35
+who=big p=66654 g=30 read=219 write=74.2 wall=0.6 finish=tool_calls think=0 kind=tool turn=23 ok=True t=11:54:35
+who=chat2 p=6637 g=2116 read=801 write=47.2 wall=69.0 finish=stop think=5389 kind=story ok=True t=11:54:42
+who=big p=69213 g=96 read=789 write=9.6 wall=15.4 finish=stop think=0 kind=answer turn=23 ok=True t=11:54:51
+who=chat2 p=6729 g=46 read=853 write=42.2 wall=9.0 finish=tool_calls think=0 kind=tool ok=True t=11:54:51
+who=big p=69334 g=30 read=230 write=68.1 wall=0.6 finish=tool_calls think=0 kind=tool turn=24 ok=True t=11:54:51
+who=chat2 p=6793 g=54 read=267 write=18.3 wall=3.1 finish=stop think=28 kind=sum ok=True t=11:54:54
+who=big p=71889 g=98 read=921 write=11.2 wall=11.6 finish=stop think=0 kind=answer turn=24 ok=True t=11:55:03
+who=big p=72012 g=30 read=215 write=70.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=25 ok=True t=11:55:03
+who=big p=74569 g=74 read=920 write=72.1 wall=3.9 finish=stop think=0 kind=answer turn=25 ok=True t=11:55:07
+who=big p=74669 g=10 read=218 write=91.0 wall=0.3 finish=stop think=0 kind=recall turn=25 ok=True t=11:55:08
+who=big p=7402 g=29 read=1052 write=37.0 wall=7.9 finish=tool_calls think=0 kind=tool turn=1 ok=True t=11:55:15
+who=chat1 p=1009 g=1372 read=718 write=25.5 wall=55.3 finish=stop think=2814 kind=story ok=True t=11:55:17
+who=chat1 p=1107 g=49 read=864 write=54.9 wall=2.6 finish=tool_calls think=9 kind=tool ok=True t=11:55:20
+who=chat1 p=1170 g=36 read=57 write=63.3 wall=1.7 finish=stop think=20 kind=sum ok=True t=11:55:22
+who=big p=9978 g=159 read=12 write=30.7 wall=9.0 finish=stop think=73 kind=answer turn=1 ok=True t=11:55:24
+who=big p=10133 g=29 read=1061 write=61.0 wall=3.1 finish=tool_calls think=0 kind=tool turn=2 ok=True t=11:55:28
+who=big p=12692 g=123 read=819 write=65.3 wall=5.0 finish=stop think=0 kind=answer turn=2 ok=True t=11:55:32
+who=big p=12839 g=29 read=193 write=86.3 wall=0.5 finish=tool_calls think=0 kind=tool turn=3 ok=True t=11:55:33
+who=big p=15395 g=177 read=1031 write=54.4 wall=5.7 finish=stop think=0 kind=answer turn=3 ok=True t=11:55:39
+who=big p=15596 g=29 read=162 write=80.6 wall=0.5 finish=tool_calls think=0 kind=tool turn=4 ok=True t=11:55:39
+who=big p=18153 g=83 read=741 write=43.6 wall=5.4 finish=stop think=0 kind=answer turn=4 ok=True t=11:55:45
+who=big p=18260 g=29 read=35 write=42.5 wall=1.4 finish=tool_calls think=0 kind=tool turn=5 ok=True t=11:55:46
+who=chat2 p=6632 g=1496 read=922 write=30.8 wall=55.9 finish=stop think=4115 kind=story ok=True t=11:55:50
+who=chat2 p=6740 g=46 read=1025 write=60.3 wall=7.4 finish=tool_calls think=0 kind=tool ok=True t=11:55:57
+who=big p=20817 g=129 read=886 write=13.7 wall=12.3 finish=stop think=0 kind=answer turn=5 ok=True t=11:55:58
+who=chat2 p=6804 g=52 read=237 write=56.1 wall=1.0 finish=stop think=26 kind=sum ok=True t=11:55:58
+who=big p=20972 g=27 read=6 write=41.9 wall=7.3 finish=stop think=46 kind=recall turn=5 ok=True t=11:56:06
+who=big p=21005 g=29 read=65 write=57.4 wall=1.1 finish=tool_calls think=0 kind=tool turn=6 ok=True t=11:56:07
+who=big p=23562 g=122 read=919 write=56.2 wall=5.0 finish=stop think=0 kind=answer turn=6 ok=True t=11:56:12
+who=big p=23708 g=29 read=36 write=86.5 wall=1.0 finish=tool_calls think=0 kind=tool turn=7 ok=True t=11:56:13
+who=chat1 p=1006 g=2113 read=194 write=112.8 wall=62.0 finish=stop think=5586 kind=story ok=True t=11:56:24
+who=big p=26267 g=167 read=845 write=11.7 wall=17.4 finish=stop think=0 kind=answer turn=7 ok=True t=11:56:30
+who=big p=26458 g=29 read=150 write=68.8 wall=0.6 finish=tool_calls think=0 kind=tool turn=8 ok=True t=11:56:31
+who=chat1 p=6734 g=46 read=1059 write=15.4 wall=9.4 finish=tool_calls think=0 kind=tool ok=True t=11:56:33
+who=chat1 p=6798 g=42 read=27 write=54.3 wall=1.8 finish=stop think=23 kind=sum ok=True t=11:56:35
+who=big p=29019 g=126 read=7 write=15.1 wall=11.8 finish=stop think=0 kind=answer turn=8 ok=True t=11:56:43
+who=big p=29169 g=29 read=47 write=87.2 wall=0.9 finish=tool_calls think=0 kind=tool turn=9 ok=True t=11:56:43
+who=big p=31724 g=73 read=814 write=78.3 wall=4.1 finish=stop think=0 kind=answer turn=9 ok=True t=11:56:48
+who=big p=31822 g=30 read=49 write=68.2 wall=1.0 finish=tool_calls think=0 kind=tool turn=10 ok=True t=11:56:49
+who=big p=34384 g=133 read=970 write=47.1 wall=5.5 finish=stop think=0 kind=answer turn=10 ok=True t=11:56:54
+who=big p=34543 g=9 read=213 write=76.3 wall=0.3 finish=stop think=0 kind=recall turn=10 ok=True t=11:56:54
+who=chat2 p=6643 g=1593 read=1045 write=32.1 wall=56.1 finish=stop think=3232 kind=story ok=True t=11:56:55
+who=big p=34577 g=30 read=220 write=20.2 wall=1.7 finish=tool_calls think=0 kind=tool turn=11 ok=True t=11:56:56
+who=chat2 p=1108 g=49 read=985 write=15.8 wall=4.2 finish=tool_calls think=9 kind=tool ok=True t=11:56:59
+who=chat2 p=1171 g=53 read=123 write=11.2 wall=5.4 finish=stop think=38 kind=sum ok=True t=11:57:04
+who=big p=37140 g=144 read=1153 write=38.1 wall=11.9 finish=stop think=0 kind=answer turn=11 ok=True t=11:57:08
+who=big p=37309 g=30 read=199 write=74.8 wall=0.6 finish=tool_calls think=0 kind=tool turn=12 ok=True t=11:57:08
+who=big p=39865 g=79 read=820 write=61.8 wall=4.4 finish=stop think=0 kind=answer turn=12 ok=True t=11:57:13
+who=big p=39969 g=30 read=209 write=74.3 wall=0.6 finish=tool_calls think=0 kind=tool turn=13 ok=True t=11:57:13
+who=big p=42529 g=131 read=811 write=53.8 wall=5.6 finish=stop think=0 kind=answer turn=13 ok=True t=11:57:19
+who=big p=42685 g=30 read=209 write=56.0 wall=0.7 finish=tool_calls think=0 kind=tool turn=14 ok=True t=11:57:20
+who=big p=45243 g=124 read=882 write=53.1 wall=5.3 finish=stop think=0 kind=answer turn=14 ok=True t=11:57:25
+who=big p=45392 g=30 read=217 write=65.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=15 ok=True t=11:57:26
+who=chat1 p=6637 g=1499 read=1069 write=30.4 wall=55.5 finish=stop think=3150 kind=story ok=True t=11:57:30
+who=big p=47955 g=94 read=874 write=23.7 wall=6.9 finish=stop think=0 kind=answer turn=15 ok=True t=11:57:33
+who=big p=48075 g=9 read=238 write=76.7 wall=0.3 finish=stop think=0 kind=recall turn=15 ok=True t=11:57:33
+who=chat1 p=1107 g=49 read=608 write=55.3 wall=2.7 finish=tool_calls think=9 kind=tool ok=True t=11:57:33
+who=big p=48109 g=30 read=243 write=44.4 wall=0.8 finish=tool_calls think=0 kind=tool turn=16 ok=True t=11:57:34
+who=chat1 p=1171 g=30 read=268 write=67.9 wall=0.7 finish=stop think=5 kind=sum ok=True t=11:57:34
+who=big p=50670 g=93 read=7 write=64.6 wall=5.4 finish=stop think=0 kind=answer turn=16 ok=True t=11:57:39
+who=big p=50788 g=30 read=212 write=71.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=17 ok=True t=11:57:40
+who=big p=53350 g=146 read=866 write=58.4 wall=5.5 finish=stop think=0 kind=answer turn=17 ok=True t=11:57:45
+who=big p=53521 g=30 read=210 write=63.2 wall=0.6 finish=tool_calls think=0 kind=tool turn=18 ok=True t=11:57:46
+who=big p=56079 g=74 read=866 write=51.4 wall=4.4 finish=stop think=0 kind=answer turn=18 ok=True t=11:57:50
+who=big p=56178 g=30 read=211 write=65.2 wall=0.6 finish=tool_calls think=0 kind=tool turn=19 ok=True t=11:57:51
+who=chat2 p=1007 g=1833 read=1102 write=36.6 wall=51.0 finish=stop think=4347 kind=story ok=True t=11:57:55
+who=chat2 p=6736 g=49 read=1044 write=69.2 wall=7.2 finish=tool_calls think=9 kind=tool ok=True t=11:58:02
+who=chat2 p=6799 g=48 read=215 write=58.4 wall=1.1 finish=stop think=25 kind=sum ok=True t=11:58:04
+who=big p=58735 g=145 read=852 write=8.2 wall=20.7 finish=stop think=0 kind=answer turn=19 ok=True t=11:58:12
+who=big p=58905 g=30 read=238 write=71.5 wall=0.6 finish=tool_calls think=0 kind=tool turn=20 ok=True t=11:58:12
+who=big p=61462 g=154 read=953 write=51.3 wall=5.7 finish=stop think=0 kind=answer turn=20 ok=True t=11:58:18
+who=big p=61642 g=9 read=204 write=87.0 wall=0.3 finish=stop think=0 kind=recall turn=20 ok=True t=11:58:18
+who=big p=61676 g=30 read=211 write=80.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=21 ok=True t=11:58:19
+who=big p=64241 g=155 read=852 write=48.2 wall=6.3 finish=stop think=0 kind=answer turn=21 ok=True t=11:58:25
+who=big p=64421 g=30 read=204 write=61.9 wall=0.7 finish=tool_calls think=0 kind=tool turn=22 ok=True t=11:58:26
+who=big p=66979 g=123 read=846 write=38.5 wall=6.3 finish=stop think=0 kind=answer turn=22 ok=True t=11:58:32
+who=big p=67127 g=30 read=213 write=57.5 wall=0.7 finish=tool_calls think=0 kind=tool turn=23 ok=True t=11:58:33
+who=big p=69686 g=98 read=897 write=51.6 wall=4.8 finish=stop think=0 kind=answer turn=23 ok=True t=11:58:38
+who=big p=69809 g=30 read=219 write=82.9 wall=0.5 finish=tool_calls think=0 kind=tool turn=24 ok=True t=11:58:38
+who=chat1 p=1010 g=1982 read=798 write=31.3 wall=67.1 finish=stop think=4598 kind=story ok=True t=11:58:41
+who=chat1 p=3451 g=49 read=1034 write=6.3 wall=11.2 finish=tool_calls think=9 kind=tool ok=True t=11:58:52
+who=chat1 p=3514 g=48 read=246 write=6.6 wall=9.5 finish=stop think=25 kind=sum ok=True t=11:59:02
+who=chat2 p=6635 g=2091 read=666 write=123.6 wall=89.9 finish=stop think=5068 kind=story ok=True t=11:59:33
+who=chat2 p=6738 g=46 read=984 write=65.1 wall=7.6 finish=tool_calls think=0 kind=tool ok=True t=11:59:41
+who=big p=72365 g=121 read=961 write=7.8 wall=63.2 finish=stop think=0 kind=answer turn=24 ok=True t=11:59:41
+who=big p=72511 g=30 read=214 write=67.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=25 ok=True t=11:59:42
+who=chat2 p=6801 g=48 read=240 write=54.1 wall=1.0 finish=stop think=25 kind=sum ok=True t=11:59:42
+who=big p=75066 g=126 read=1 write=58.7 wall=11.9 finish=stop think=0 kind=answer turn=25 ok=True t=11:59:54
+who=big p=75218 g=9 read=208 write=90.8 wall=0.3 finish=stop think=0 kind=recall turn=25 ok=True t=11:59:54
+who=big p=7401 g=29 read=979 write=71.2 wall=8.0 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:00:02
+who=big p=9978 g=116 read=742 write=41.0 wall=6.3 finish=stop think=118 kind=answer turn=1 ok=True t=12:00:08
+who=big p=10070 g=29 read=359 write=53.1 wall=0.8 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:00:09
+who=chat1 p=3350 g=1328 read=932 write=29.7 wall=72.7 finish=stop think=2659 kind=story ok=True t=12:00:14
+who=chat1 p=3455 g=49 read=968 write=62.8 wall=4.4 finish=tool_calls think=9 kind=tool ok=True t=12:00:19
+who=big p=12631 g=146 read=738 write=24.7 wall=9.4 finish=stop think=67 kind=answer turn=2 ok=True t=12:00:19
+who=big p=12774 g=29 read=170 write=74.8 wall=1.4 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:00:20
+who=chat1 p=3518 g=48 read=367 write=13.7 wall=3.7 finish=stop think=25 kind=sum ok=True t=12:00:22
+who=big p=15331 g=85 read=715 write=61.2 wall=11.2 finish=stop think=0 kind=answer turn=3 ok=True t=12:00:31
+who=big p=15440 g=29 read=170 write=65.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:00:32
+who=big p=17999 g=91 read=898 write=62.1 wall=4.3 finish=stop think=0 kind=answer turn=4 ok=True t=12:00:36
+who=big p=18114 g=29 read=168 write=51.0 wall=0.8 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:00:37
+who=chat2 p=6637 g=1426 read=1079 write=28.4 wall=59.0 finish=stop think=2984 kind=story ok=True t=12:00:41
+who=chat2 p=1107 g=46 read=1206 write=79.1 wall=1.5 finish=tool_calls think=0 kind=tool ok=True t=12:00:43
+who=chat2 p=1171 g=30 read=268 write=54.4 wall=0.6 finish=stop think=5 kind=sum ok=True t=12:00:43
+who=big p=20678 g=95 read=761 write=23.7 wall=7.4 finish=stop think=0 kind=answer turn=5 ok=True t=12:00:44
+who=big p=20799 g=30 read=60 write=42.2 wall=1.2 finish=stop think=51 kind=recall turn=5 ok=True t=12:00:46
+who=big p=20833 g=29 read=68 write=51.0 wall=1.1 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:00:47
+who=big p=23393 g=61 read=953 write=69.8 wall=3.6 finish=stop think=0 kind=answer turn=6 ok=True t=12:00:50
+who=big p=23478 g=29 read=34 write=76.1 wall=1.1 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:00:51
+who=big p=26036 g=81 read=827 write=71.6 wall=4.2 finish=stop think=0 kind=answer turn=7 ok=True t=12:00:56
+who=big p=26141 g=29 read=40 write=76.0 wall=1.0 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:00:57
+who=big p=28699 g=99 read=889 write=54.1 wall=4.7 finish=stop think=0 kind=answer turn=8 ok=True t=12:01:01
+who=big p=28822 g=29 read=33 write=67.5 wall=1.2 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:01:03
+who=big p=31382 g=97 read=865 write=62.2 wall=4.5 finish=stop think=0 kind=answer turn=9 ok=True t=12:01:07
+who=big p=31504 g=30 read=31 write=67.9 wall=1.3 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:01:09
+who=chat1 p=3354 g=1388 read=900 write=30.7 wall=49.2 finish=stop think=2933 kind=story ok=True t=12:01:12
+who=chat1 p=3455 g=46 read=1082 write=62.6 wall=3.9 finish=tool_calls think=0 kind=tool ok=True t=12:01:15
+who=big p=34068 g=79 read=998 write=16.3 wall=7.4 finish=stop think=0 kind=answer turn=10 ok=True t=12:01:16
+who=chat1 p=3518 g=48 read=245 write=59.7 wall=0.9 finish=stop think=25 kind=sum ok=True t=12:01:16
+who=big p=34173 g=30 read=223 write=6.9 wall=4.5 finish=stop think=51 kind=recall turn=10 ok=True t=12:01:20
+who=big p=34208 g=30 read=772 write=73.1 wall=4.0 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:01:24
+who=big p=36766 g=75 read=798 write=66.1 wall=4.4 finish=stop think=0 kind=answer turn=11 ok=True t=12:01:29
+who=big p=36866 g=30 read=209 write=97.8 wall=0.5 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:01:29
+who=chat2 p=1010 g=1411 read=991 write=28.4 wall=50.7 finish=stop think=2986 kind=story ok=True t=12:01:34
+who=big p=39418 g=110 read=880 write=11.7 wall=12.3 finish=stop think=0 kind=answer turn=12 ok=True t=12:01:42
+who=chat2 p=6746 g=46 read=944 write=45.0 wall=8.2 finish=tool_calls think=0 kind=tool ok=True t=12:01:42
+who=big p=39553 g=30 read=225 write=52.7 wall=0.7 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:01:42
+who=chat2 p=6809 g=48 read=245 write=16.6 wall=3.0 finish=stop think=25 kind=sum ok=True t=12:01:45
+who=big p=42109 g=77 read=944 write=9.8 wall=10.6 finish=stop think=0 kind=answer turn=13 ok=True t=12:01:53
+who=big p=42211 g=30 read=217 write=87.5 wall=0.5 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:01:53
+who=big p=44766 g=93 read=934 write=59.9 wall=4.3 finish=stop think=0 kind=answer turn=14 ok=True t=12:01:58
+who=big p=44884 g=30 read=222 write=88.2 wall=0.5 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:01:58
+who=big p=47445 g=116 read=933 write=59.2 wall=4.7 finish=stop think=0 kind=answer turn=15 ok=True t=12:02:03
+who=big p=47587 g=30 read=219 write=67.7 wall=0.6 finish=stop think=51 kind=recall turn=15 ok=True t=12:02:04
+who=big p=47622 g=30 read=51 write=77.9 wall=1.2 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:02:05
+who=big p=50186 g=132 read=986 write=49.0 wall=5.3 finish=stop think=0 kind=answer turn=16 ok=True t=12:02:10
+who=big p=50343 g=30 read=191 write=69.3 wall=0.6 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:02:11
+who=big p=52903 g=111 read=769 write=48.4 wall=5.7 finish=stop think=0 kind=answer turn=17 ok=True t=12:02:16
+who=big p=53039 g=30 read=202 write=78.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:02:17
+who=chat1 p=3354 g=2099 read=540 write=122.2 wall=68.3 finish=stop think=5363 kind=story ok=True t=12:02:25
+who=big p=55596 g=95 read=840 write=15.2 wall=9.3 finish=stop think=0 kind=answer turn=18 ok=True t=12:02:26
+who=big p=55716 g=30 read=226 write=70.2 wall=0.6 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:02:27
+who=chat1 p=1110 g=49 read=815 write=55.6 wall=2.3 finish=tool_calls think=9 kind=tool ok=True t=12:02:27
+who=chat1 p=1173 g=36 read=219 write=32.0 wall=4.0 finish=stop think=20 kind=sum ok=True t=12:02:31
+who=big p=58271 g=129 read=7 write=34.1 wall=7.0 finish=stop think=0 kind=answer turn=19 ok=True t=12:02:34
+who=big p=58425 g=30 read=222 write=65.1 wall=0.6 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:02:35
+who=big p=60989 g=141 read=974 write=49.2 wall=5.5 finish=stop think=0 kind=answer turn=20 ok=True t=12:02:40
+who=big p=61156 g=30 read=187 write=46.9 wall=0.9 finish=stop think=47 kind=recall turn=20 ok=True t=12:02:41
+who=big p=61191 g=30 read=54 write=64.8 wall=1.2 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:02:42
+who=big p=63754 g=105 read=951 write=49.6 wall=4.9 finish=stop think=0 kind=answer turn=21 ok=True t=12:02:47
+who=big p=63884 g=30 read=198 write=61.5 wall=0.7 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:02:48
+who=chat2 p=6645 g=2085 read=734 write=100.8 wall=70.2 finish=stop think=5539 kind=story ok=True t=12:02:55
+who=big p=66445 g=71 read=4 write=11.8 wall=12.1 finish=stop think=0 kind=answer turn=22 ok=True t=12:03:00
+who=chat2 p=3457 g=49 read=855 write=53.6 wall=5.0 finish=tool_calls think=9 kind=tool ok=True t=12:03:00
+who=big p=66541 g=30 read=214 write=30.6 wall=1.2 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:03:01
+who=chat2 p=3521 g=54 read=211 write=17.8 wall=3.4 finish=stop think=28 kind=sum ok=True t=12:03:04
+who=big p=69099 g=75 read=989 write=43.4 wall=46.1 finish=stop think=0 kind=answer turn=23 ok=True t=12:03:47
+who=big p=69199 g=30 read=212 write=46.5 wall=0.9 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:03:48
+who=big p=71757 g=70 read=873 write=41.0 wall=4.7 finish=stop think=0 kind=answer turn=24 ok=True t=12:03:53
+who=big p=71852 g=30 read=209 write=60.1 wall=0.7 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:03:53
+who=big p=74408 g=94 read=878 write=20.6 wall=7.5 finish=stop think=0 kind=answer turn=25 ok=True t=12:04:01
+who=big p=74528 g=30 read=214 write=42.2 wall=0.9 finish=stop think=51 kind=recall turn=25 ok=True t=12:04:02
+who=chat1 p=1009 g=2092 read=268 write=35.4 wall=94.1 finish=stop think=4422 kind=story ok=True t=12:04:05
+who=chat1 p=1107 g=49 read=1289 write=15.7 wall=4.3 finish=tool_calls think=9 kind=tool ok=True t=12:04:09
+who=big p=7399 g=29 read=876 write=16.1 wall=10.2 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:04:12
+who=chat1 p=1170 g=27 read=45 write=10.9 wall=4.6 finish=stop think=5 kind=sum ok=True t=12:04:14
+who=big p=9975 g=92 read=8 write=45.1 wall=6.2 finish=stop think=40 kind=answer turn=1 ok=True t=12:04:18
+who=big p=10074 g=29 read=123 write=88.6 wall=1.2 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:04:19
+who=big p=12631 g=89 read=906 write=68.3 wall=4.1 finish=stop think=0 kind=answer turn=2 ok=True t=12:04:23
+who=big p=12744 g=29 read=38 write=72.3 wall=1.1 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:04:24
+who=big p=15307 g=123 read=844 write=58.5 wall=5.1 finish=stop think=0 kind=answer turn=3 ok=True t=12:04:30
+who=big p=15454 g=29 read=42 write=66.0 wall=1.1 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:04:31
+who=big p=18015 g=80 read=884 write=60.8 wall=4.2 finish=stop think=0 kind=answer turn=4 ok=True t=12:04:35
+who=big p=18119 g=29 read=37 write=70.5 wall=1.1 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:04:36
+who=chat2 p=3360 g=2095 read=394 write=39.3 wall=105.2 finish=stop think=5441 kind=story ok=True t=12:04:49
+who=chat2 p=6739 g=46 read=875 write=69.5 wall=8.4 finish=tool_calls think=0 kind=tool ok=True t=12:04:57
+who=big p=20681 g=141 read=816 write=13.1 wall=21.6 finish=stop think=0 kind=answer turn=5 ok=True t=12:04:58
+who=chat2 p=6802 g=48 read=229 write=52.8 wall=1.0 finish=stop think=25 kind=sum ok=True t=12:04:58
+who=big p=20848 g=29 read=162 write=60.5 wall=0.7 finish=stop think=47 kind=recall turn=5 ok=True t=12:04:58
+who=chat1 p=1006 g=1363 read=737 write=27.7 wall=51.1 finish=stop think=2906 kind=story ok=True t=12:05:05
+who=big p=20882 g=29 read=53 write=90.3 wall=15.8 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:05:14
+who=chat1 p=6744 g=46 read=1073 write=14.9 wall=11.1 finish=tool_calls think=0 kind=tool ok=True t=12:05:16
+who=chat1 p=6808 g=30 read=27 write=13.1 wall=3.2 finish=stop think=5 kind=sum ok=True t=12:05:19
+who=big p=23437 g=65 read=871 write=66.5 wall=16.0 finish=stop think=0 kind=answer turn=6 ok=True t=12:05:30
+who=big p=23526 g=29 read=156 write=70.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:05:31
+who=big p=26085 g=89 read=779 write=69.5 wall=4.6 finish=stop think=0 kind=answer turn=7 ok=True t=12:05:35
+who=big p=26198 g=29 read=69 write=76.5 wall=0.8 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:05:36
+who=big p=28755 g=81 read=958 write=51.8 wall=4.2 finish=stop think=0 kind=answer turn=8 ok=True t=12:05:40
+who=big p=28860 g=29 read=43 write=41.8 wall=1.3 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:05:42
+who=big p=31420 g=124 read=849 write=50.7 wall=5.5 finish=stop think=0 kind=answer turn=9 ok=True t=12:05:47
+who=big p=31569 g=30 read=37 write=62.4 wall=1.2 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:05:48
+who=big p=34126 g=130 read=1041 write=45.3 wall=5.3 finish=stop think=0 kind=answer turn=10 ok=True t=12:05:54
+who=big p=34282 g=10 read=191 write=68.3 wall=0.3 finish=stop think=0 kind=recall turn=10 ok=True t=12:05:54
+who=big p=34317 g=30 read=198 write=59.9 wall=0.7 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:05:55
+who=big p=36876 g=130 read=789 write=45.9 wall=6.1 finish=stop think=0 kind=answer turn=11 ok=True t=12:06:01
+who=big p=37031 g=30 read=210 write=68.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:06:01
+who=big p=39593 g=83 read=853 write=42.1 wall=5.0 finish=stop think=0 kind=answer turn=12 ok=True t=12:06:06
+who=chat1 p=6647 g=1511 read=1018 write=31.0 wall=55.5 finish=stop think=3259 kind=story ok=True t=12:06:15
+who=big p=39701 g=30 read=89 write=6.8 wall=12.8 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:06:19
+who=chat2 p=6638 g=2073 read=430 write=26.7 wall=82.9 finish=stop think=4917 kind=story ok=True t=12:06:21
+who=chat1 p=3464 g=46 read=887 write=18.0 wall=6.5 finish=tool_calls think=0 kind=tool ok=True t=12:06:21
+who=chat1 p=3528 g=30 read=263 write=69.1 wall=2.0 finish=stop think=5 kind=sum ok=True t=12:06:23
+who=chat2 p=1108 g=49 read=853 write=13.7 wall=5.1 finish=tool_calls think=9 kind=tool ok=True t=12:06:26
+who=chat2 p=1172 g=30 read=228 write=65.7 wall=0.9 finish=stop think=5 kind=sum ok=True t=12:06:27
+who=big p=42262 g=95 read=7 write=15.8 wall=9.8 finish=stop think=0 kind=answer turn=13 ok=True t=12:06:29
+who=big p=42382 g=30 read=216 write=73.5 wall=0.6 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:06:30
+who=big p=44937 g=133 read=932 write=64.2 wall=4.8 finish=stop think=0 kind=answer turn=14 ok=True t=12:06:34
+who=big p=45095 g=30 read=220 write=65.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:06:35
+who=big p=47654 g=97 read=927 write=43.3 wall=5.0 finish=stop think=0 kind=answer turn=15 ok=True t=12:06:40
+who=big p=47777 g=10 read=220 write=65.1 wall=0.3 finish=stop think=0 kind=recall turn=15 ok=True t=12:06:40
+who=big p=47812 g=30 read=220 write=58.5 wall=0.7 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:06:41
+who=big p=50372 g=95 read=923 write=60.2 wall=4.4 finish=stop think=0 kind=answer turn=16 ok=True t=12:06:45
+who=big p=50492 g=30 read=220 write=53.4 wall=0.7 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:06:46
+who=big p=53047 g=163 read=872 write=49.1 wall=6.3 finish=stop think=0 kind=answer turn=17 ok=True t=12:06:52
+who=big p=53235 g=30 read=193 write=62.7 wall=0.7 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:06:53
+who=big p=55790 g=88 read=832 write=54.8 wall=4.7 finish=stop think=0 kind=answer turn=18 ok=True t=12:06:58
+who=big p=55903 g=30 read=209 write=86.2 wall=0.5 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:06:58
+who=big p=58456 g=138 read=823 write=61.0 wall=5.4 finish=stop think=0 kind=answer turn=19 ok=True t=12:07:04
+who=big p=58619 g=30 read=199 write=64.2 wall=0.6 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:07:04
+who=big p=61177 g=112 read=829 write=47.6 wall=5.5 finish=stop think=0 kind=answer turn=20 ok=True t=12:07:10
+who=big p=61315 g=10 read=192 write=65.8 wall=0.4 finish=stop think=0 kind=recall turn=20 ok=True t=12:07:10
+who=big p=61350 g=30 read=200 write=49.2 wall=0.8 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:07:11
+who=chat2 p=1011 g=1656 read=1015 write=36.1 wall=46.9 finish=stop think=3589 kind=story ok=True t=12:07:14
+who=chat1 p=3367 g=1741 read=1128 write=34.8 wall=53.1 finish=stop think=3892 kind=story ok=True t=12:07:17
+who=chat2 p=1109 g=49 read=863 write=12.5 wall=5.3 finish=tool_calls think=9 kind=tool ok=True t=12:07:19
+who=chat2 p=1173 g=30 read=264 write=61.2 wall=0.9 finish=stop think=5 kind=sum ok=True t=12:07:20
+who=chat1 p=3458 g=46 read=1118 write=23.8 wall=5.0 finish=tool_calls think=0 kind=tool ok=True t=12:07:22
+who=big p=63906 g=86 read=6 write=14.2 wall=10.7 finish=stop think=0 kind=answer turn=21 ok=True t=12:07:22
+who=big p=64017 g=30 read=223 write=92.8 wall=0.5 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:07:22
+who=chat1 p=3522 g=30 read=253 write=10.3 wall=3.0 finish=stop think=5 kind=sum ok=True t=12:07:25
+who=big p=66572 g=174 read=6 write=55.6 wall=9.6 finish=stop think=0 kind=answer turn=22 ok=True t=12:07:32
+who=big p=66771 g=30 read=216 write=66.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:07:33
+who=big p=69331 g=74 read=935 write=50.7 wall=4.2 finish=stop think=0 kind=answer turn=23 ok=True t=12:07:37
+who=big p=69430 g=30 read=149 write=65.2 wall=0.7 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:07:37
+who=big p=71985 g=166 read=779 write=46.2 wall=6.9 finish=stop think=0 kind=answer turn=24 ok=True t=12:07:44
+who=big p=72176 g=30 read=214 write=37.9 wall=1.0 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:07:45
+who=big p=74734 g=152 read=746 write=46.2 wall=6.8 finish=stop think=0 kind=answer turn=25 ok=True t=12:07:52
+who=big p=74912 g=10 read=194 write=40.8 wall=0.4 finish=stop think=0 kind=recall turn=25 ok=True t=12:07:53
+who=big p=7399 g=29 read=1082 write=84.4 wall=7.2 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:08:00
+who=big p=9974 g=125 read=825 write=39.8 wall=6.3 finish=stop think=49 kind=answer turn=1 ok=True t=12:08:06
+who=chat2 p=1012 g=1557 read=1031 write=34.4 wall=46.3 finish=stop think=3327 kind=story ok=True t=12:08:07
+who=big p=10101 g=29 read=438 write=16.8 wall=2.1 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:08:08
+who=chat2 p=1109 g=49 read=928 write=11.9 wall=5.3 finish=tool_calls think=9 kind=tool ok=True t=12:08:12
+who=chat2 p=1172 g=48 read=86 write=67.2 wall=1.5 finish=stop think=25 kind=sum ok=True t=12:08:13
+who=big p=12662 g=64 read=712 write=25.9 wall=6.1 finish=stop think=0 kind=answer turn=2 ok=True t=12:08:14
+who=big p=12750 g=29 read=34 write=64.6 wall=1.2 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:08:15
+who=chat1 p=3361 g=1729 read=958 write=33.9 wall=55.0 finish=stop think=4050 kind=story ok=True t=12:08:20
+who=chat1 p=3458 g=46 read=751 write=88.4 wall=5.1 finish=tool_calls think=0 kind=tool ok=True t=12:08:25
+who=big p=15313 g=88 read=881 write=13.4 wall=9.5 finish=stop think=0 kind=answer turn=3 ok=True t=12:08:25
+who=chat1 p=3521 g=27 read=275 write=52.5 wall=0.6 finish=stop think=5 kind=sum ok=True t=12:08:25
+who=big p=15425 g=29 read=169 write=6.3 wall=4.7 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:08:30
+who=big p=17978 g=65 read=912 write=50.6 wall=4.1 finish=stop think=0 kind=answer turn=4 ok=True t=12:08:34
+who=big p=18067 g=29 read=168 write=61.4 wall=0.7 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:08:34
+who=big p=20622 g=158 read=913 write=51.7 wall=5.9 finish=stop think=0 kind=answer turn=5 ok=True t=12:08:40
+who=big p=20806 g=26 read=162 write=60.7 wall=0.6 finish=stop think=45 kind=recall turn=5 ok=True t=12:08:41
+who=big p=20839 g=29 read=132 write=61.4 wall=0.8 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:08:42
+who=big p=23398 g=89 read=764 write=61.1 wall=4.8 finish=stop think=0 kind=answer turn=6 ok=True t=12:08:46
+who=big p=23511 g=29 read=43 write=65.0 wall=1.1 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:08:48
+who=big p=26067 g=64 read=876 write=64.9 wall=3.9 finish=stop think=0 kind=answer turn=7 ok=True t=12:08:51
+who=big p=26155 g=29 read=40 write=71.3 wall=1.1 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:08:53
+who=big p=28721 g=64 read=893 write=49.0 wall=4.2 finish=stop think=0 kind=answer turn=8 ok=True t=12:08:57
+who=big p=28809 g=29 read=54 write=64.7 wall=0.9 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:08:58
+who=big p=31362 g=63 read=829 write=58.3 wall=4.2 finish=stop think=0 kind=answer turn=9 ok=True t=12:09:02
+who=big p=31450 g=30 read=33 write=66.7 wall=1.3 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:09:03
+who=big p=34013 g=65 read=994 write=49.3 wall=3.9 finish=stop think=0 kind=answer turn=10 ok=True t=12:09:07
+who=big p=34104 g=9 read=231 write=72.5 wall=0.3 finish=stop think=0 kind=recall turn=10 ok=True t=12:09:07
+who=big p=34138 g=30 read=225 write=60.6 wall=0.7 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:09:08
+who=chat1 p=3357 g=1465 read=798 write=33.8 wall=47.6 finish=stop think=3082 kind=story ok=True t=12:09:13
+who=chat1 p=3459 g=46 read=922 write=60.1 wall=4.5 finish=tool_calls think=0 kind=tool ok=True t=12:09:17
+who=big p=36693 g=88 read=774 write=14.4 wall=9.4 finish=stop think=0 kind=answer turn=11 ok=True t=12:09:17
+who=big p=36806 g=30 read=112 write=68.2 wall=1.3 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:09:19
+who=chat1 p=3522 g=48 read=33 write=14.6 wall=3.8 finish=stop think=25 kind=sum ok=True t=12:09:21
+who=chat2 p=1008 g=2113 read=260 write=23.6 wall=84.3 finish=stop think=5496 kind=story ok=True t=12:09:38
+who=big p=39366 g=67 read=959 write=7.8 wall=26.6 finish=stop think=0 kind=answer turn=12 ok=True t=12:09:45
+who=chat2 p=6738 g=46 read=989 write=69.8 wall=7.5 finish=tool_calls think=0 kind=tool ok=True t=12:09:45
+who=big p=39458 g=30 read=32 write=66.8 wall=1.6 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:09:47
+who=chat2 p=6802 g=52 read=89 write=15.0 wall=3.7 finish=stop think=26 kind=sum ok=True t=12:09:49
+who=big p=42012 g=66 read=989 write=44.5 wall=21.4 finish=stop think=0 kind=answer turn=13 ok=True t=12:10:08
+who=big p=42103 g=30 read=197 write=53.0 wall=0.8 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:10:09
+who=big p=44660 g=43 read=767 write=37.9 wall=4.5 finish=stop think=0 kind=answer turn=14 ok=True t=12:10:14
+who=big p=44728 g=30 read=184 write=44.2 wall=0.9 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:10:14
+who=big p=47286 g=89 read=775 write=37.4 wall=5.7 finish=stop think=0 kind=answer turn=15 ok=True t=12:10:20
+who=big p=47401 g=9 read=208 write=40.3 wall=0.4 finish=stop think=0 kind=recall turn=15 ok=True t=12:10:21
+who=big p=47435 g=30 read=215 write=52.3 wall=0.7 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:10:21
+who=big p=49991 g=65 read=847 write=51.9 wall=4.3 finish=stop think=0 kind=answer turn=16 ok=True t=12:10:26
+who=big p=50081 g=30 read=204 write=50.4 wall=0.8 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:10:26
+who=big p=52636 g=111 read=850 write=53.5 wall=5.1 finish=stop think=0 kind=answer turn=17 ok=True t=12:10:31
+who=big p=52772 g=30 read=205 write=88.3 wall=0.5 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:10:32
+who=big p=55330 g=43 read=850 write=50.5 wall=3.9 finish=stop think=0 kind=answer turn=18 ok=True t=12:10:36
+who=big p=55398 g=30 read=206 write=78.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:10:36
+who=chat1 p=3358 g=1722 read=949 write=22.8 wall=79.3 finish=stop think=3712 kind=story ok=True t=12:10:41
+who=chat1 p=1108 g=49 read=791 write=75.9 wall=2.1 finish=tool_calls think=9 kind=tool ok=True t=12:10:43
+who=chat1 p=1172 g=30 read=249 write=71.2 wall=0.7 finish=stop think=5 kind=sum ok=True t=12:10:43
+who=big p=57958 g=134 read=842 write=24.0 wall=8.7 finish=stop think=0 kind=answer turn=19 ok=True t=12:10:45
+who=big p=58117 g=30 read=228 write=62.3 wall=0.7 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:10:46
+who=big p=60677 g=65 read=1035 write=39.8 wall=4.2 finish=stop think=0 kind=answer turn=20 ok=True t=12:10:50
+who=chat2 p=6641 g=1673 read=1000 write=30.9 wall=61.1 finish=stop think=3779 kind=story ok=True t=12:10:50
+who=big p=60768 g=9 read=197 write=6.3 wall=1.6 finish=stop think=0 kind=recall turn=20 ok=True t=12:10:52
+who=big p=60802 g=30 read=190 write=73.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:10:52
+who=chat2 p=1109 g=69 read=841 write=18.4 wall=5.1 finish=tool_calls think=25 kind=tool ok=True t=12:10:55
+who=chat2 p=1172 g=48 read=209 write=12.3 wall=4.4 finish=stop think=25 kind=sum ok=True t=12:11:00
+who=big p=63359 g=67 read=958 write=44.7 wall=38.9 finish=stop think=0 kind=answer turn=21 ok=True t=12:11:31
+who=big p=63451 g=30 read=205 write=56.1 wall=0.7 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:11:32
+who=big p=66009 g=42 read=844 write=54.8 wall=3.9 finish=stop think=0 kind=answer turn=22 ok=True t=12:11:36
+who=big p=66076 g=30 read=206 write=55.6 wall=0.7 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:11:36
+who=big p=68629 g=64 read=841 write=37.4 wall=4.8 finish=stop think=0 kind=answer turn=23 ok=True t=12:11:41
+who=big p=68718 g=30 read=205 write=38.3 wall=1.0 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:11:42
+who=big p=71282 g=66 read=837 write=43.4 wall=4.6 finish=stop think=0 kind=answer turn=24 ok=True t=12:11:47
+who=big p=71373 g=30 read=201 write=56.3 wall=0.8 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:11:48
+who=big p=73931 g=89 read=844 write=42.3 wall=5.2 finish=stop think=0 kind=answer turn=25 ok=True t=12:11:53
+who=big p=74046 g=9 read=215 write=49.2 wall=0.4 finish=stop think=0 kind=recall turn=25 ok=True t=12:11:53
+who=chat1 p=1011 g=1573 read=838 write=21.0 wall=76.2 finish=stop think=3340 kind=story ok=True t=12:12:00
+who=big p=7386 g=29 read=12 write=78.2 wall=10.4 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:12:04
+who=chat1 p=3454 g=46 read=1118 write=14.7 wall=6.6 finish=tool_calls think=0 kind=tool ok=True t=12:12:06
+who=chat1 p=3517 g=48 read=23 write=41.6 wall=2.0 finish=stop think=25 kind=sum ok=True t=12:12:08
+who=chat2 p=1008 g=1482 read=804 write=21.5 wall=71.9 finish=stop think=3304 kind=story ok=True t=12:12:12
+who=big p=9957 g=97 read=992 write=17.1 wall=8.2 finish=stop think=39 kind=answer turn=1 ok=True t=12:12:12
+who=chat2 p=1110 g=46 read=964 write=23.5 wall=3.4 finish=tool_calls think=0 kind=tool ok=True t=12:12:15
+who=big p=10061 g=29 read=112 write=20.6 wall=4.0 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:12:16
+who=chat2 p=1174 g=30 read=22 write=11.1 wall=3.6 finish=stop think=5 kind=sum ok=True t=12:12:18
+who=big p=12621 g=95 read=1051 write=63.0 wall=8.0 finish=stop think=0 kind=answer turn=2 ok=True t=12:12:24
+who=big p=12740 g=29 read=46 write=68.7 wall=1.0 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:12:25
+who=big p=15300 g=150 read=847 write=58.5 wall=5.6 finish=stop think=0 kind=answer turn=3 ok=True t=12:12:30
+who=big p=15474 g=29 read=44 write=65.7 wall=1.0 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:12:32
+who=big p=18034 g=75 read=1012 write=58.8 wall=3.8 finish=stop think=0 kind=answer turn=4 ok=True t=12:12:35
+who=big p=18133 g=29 read=42 write=65.9 wall=1.1 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:12:36
+who=big p=20688 g=89 read=977 write=60.8 wall=4.1 finish=stop think=0 kind=answer turn=5 ok=True t=12:12:40
+who=big p=20803 g=30 read=161 write=39.9 wall=0.9 finish=stop think=50 kind=recall turn=5 ok=True t=12:12:41
+who=big p=20837 g=29 read=44 write=43.3 wall=1.5 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:12:43
+who=big p=23395 g=104 read=914 write=53.3 wall=4.8 finish=stop think=0 kind=answer turn=6 ok=True t=12:12:48
+who=big p=23523 g=29 read=42 write=64.0 wall=1.1 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:12:49
+who=big p=26081 g=85 read=813 write=52.1 wall=4.8 finish=stop think=0 kind=answer turn=7 ok=True t=12:12:54
+who=chat1 p=3353 g=1398 read=2 write=33.8 wall=46.7 finish=stop think=2796 kind=story ok=True t=12:12:55
+who=big p=26190 g=29 read=40 write=7.2 wall=4.7 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:12:58
+who=chat1 p=3453 g=46 read=1036 write=15.5 wall=6.3 finish=tool_calls think=0 kind=tool ok=True t=12:13:01
+who=chat1 p=3517 g=54 read=40 write=18.3 wall=3.5 finish=stop think=28 kind=sum ok=True t=12:13:05
+who=big p=28747 g=98 read=890 write=19.5 wall=11.4 finish=stop think=0 kind=answer turn=8 ok=True t=12:13:10
+who=big p=28869 g=29 read=122 write=77.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:13:10
+who=big p=31427 g=67 read=819 write=52.0 wall=4.4 finish=stop think=0 kind=answer turn=9 ok=True t=12:13:15
+who=big p=31519 g=30 read=48 write=63.8 wall=1.0 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:13:16
+who=big p=34080 g=118 read=911 write=22.9 wall=8.0 finish=stop think=0 kind=answer turn=10 ok=True t=12:13:24
+who=big p=34224 g=10 read=215 write=58.4 wall=0.3 finish=stop think=0 kind=recall turn=10 ok=True t=12:13:24
+who=big p=34259 g=30 read=218 write=54.7 wall=0.7 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:13:25
+who=chat2 p=1013 g=2095 read=235 write=39.5 wall=70.0 finish=stop think=4543 kind=story ok=True t=12:13:29
+who=chat2 p=3462 g=46 read=956 write=66.2 wall=4.3 finish=tool_calls think=0 kind=tool ok=True t=12:13:33
+who=chat2 p=3526 g=52 read=249 write=54.1 wall=1.1 finish=stop think=26 kind=sum ok=True t=12:13:34
+who=big p=36818 g=174 read=894 write=16.3 wall=13.6 finish=stop think=0 kind=answer turn=11 ok=True t=12:13:38
+who=big p=37017 g=30 read=218 write=71.5 wall=0.6 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:13:39
+who=big p=39581 g=148 read=942 write=61.2 wall=5.2 finish=stop think=0 kind=answer turn=12 ok=True t=12:13:44
+who=big p=39754 g=30 read=210 write=66.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:13:45
+who=big p=42311 g=82 read=866 write=49.5 wall=4.6 finish=stop think=0 kind=answer turn=13 ok=True t=12:13:49
+who=big p=42418 g=30 read=211 write=64.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:13:50
+who=big p=44973 g=78 read=864 write=39.5 wall=5.0 finish=stop think=0 kind=answer turn=14 ok=True t=12:13:55
+who=big p=45076 g=30 read=210 write=60.3 wall=0.7 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:13:56
+who=big p=47632 g=122 read=862 write=55.2 wall=5.2 finish=stop think=0 kind=answer turn=15 ok=True t=12:14:01
+who=big p=47780 g=28 read=210 write=44.0 wall=0.8 finish=stop think=46 kind=recall turn=15 ok=True t=12:14:02
+who=big p=47815 g=30 read=110 write=56.8 wall=0.9 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:14:03
+who=chat1 p=3356 g=2101 read=520 write=12.3 wall=81.0 finish=stop think=5043 kind=story ok=True t=12:14:26
+who=chat2 p=3365 g=1444 read=986 write=24.6 wall=62.2 finish=stop think=2834 kind=story ok=True t=12:14:36
+who=chat1 p=6741 g=46 read=974 write=9.9 wall=14.0 finish=tool_calls think=0 kind=tool ok=True t=12:14:40
+who=chat1 p=6804 g=48 read=259 write=62.4 wall=3.0 finish=stop think=25 kind=sum ok=True t=12:14:43
+who=chat2 p=6744 g=46 read=1184 write=11.6 wall=9.7 finish=tool_calls think=0 kind=tool ok=True t=12:14:46
+who=chat2 p=6807 g=36 read=252 write=63.4 wall=2.8 finish=stop think=20 kind=sum ok=True t=12:14:49
+who=big p=50374 g=115 read=629 write=5.6 wall=53.5 finish=stop think=0 kind=answer turn=16 ok=True t=12:14:56
+who=big p=50514 g=30 read=224 write=77.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:14:57
+who=big p=53068 g=119 read=919 write=63.6 wall=4.7 finish=stop think=0 kind=answer turn=17 ok=True t=12:15:01
+who=big p=53212 g=30 read=221 write=69.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:15:02
+who=big p=55774 g=95 read=873 write=47.5 wall=5.0 finish=stop think=0 kind=answer turn=18 ok=True t=12:15:07
+who=big p=55894 g=30 read=215 write=36.8 wall=1.0 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:15:08
+who=big p=58448 g=110 read=865 write=42.6 wall=5.6 finish=stop think=0 kind=answer turn=19 ok=True t=12:15:14
+who=big p=58583 g=30 read=210 write=55.8 wall=0.7 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:15:14
+who=big p=61143 g=117 read=867 write=37.3 wall=6.1 finish=stop think=0 kind=answer turn=20 ok=True t=12:15:20
+who=big p=61286 g=10 read=216 write=39.8 wall=0.4 finish=stop think=0 kind=recall turn=20 ok=True t=12:15:21
+who=big p=61321 g=30 read=211 write=36.7 wall=1.0 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:15:22
+who=big p=63881 g=99 read=867 write=43.4 wall=5.3 finish=stop think=0 kind=answer turn=21 ok=True t=12:15:27
+who=big p=64005 g=30 read=210 write=59.7 wall=0.7 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:15:28
+who=big p=66563 g=186 read=867 write=45.6 wall=7.1 finish=stop think=0 kind=answer turn=22 ok=True t=12:15:35
+who=big p=66774 g=30 read=202 write=69.3 wall=0.6 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:15:36
+who=chat2 p=6643 g=1735 read=896 write=38.5 wall=52.5 finish=stop think=3494 kind=story ok=True t=12:15:41
+who=chat1 p=6640 g=2119 read=916 write=48.3 wall=63.3 finish=stop think=5440 kind=story ok=True t=12:15:46
+who=chat2 p=3448 g=49 read=982 write=20.4 wall=6.1 finish=tool_calls think=9 kind=tool ok=True t=12:15:47
+who=chat2 p=3511 g=32 read=74 write=71.0 wall=1.3 finish=stop think=7 kind=sum ok=True t=12:15:49
+who=chat1 p=1106 g=49 read=948 write=10.8 wall=5.7 finish=tool_calls think=9 kind=tool ok=True t=12:15:52
+who=big p=69339 g=98 read=865 write=6.8 wall=17.5 finish=stop think=0 kind=answer turn=23 ok=True t=12:15:53
+who=big p=69462 g=30 read=224 write=73.5 wall=0.6 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:15:54
+who=chat1 p=1170 g=54 read=262 write=19.7 wall=4.0 finish=stop think=28 kind=sum ok=True t=12:15:56
+who=big p=72025 g=106 read=2 write=69.4 wall=5.8 finish=stop think=0 kind=answer turn=24 ok=True t=12:16:00
+who=big p=72156 g=30 read=215 write=78.8 wall=0.6 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:16:00
+who=big p=74717 g=122 read=969 write=53.0 wall=5.0 finish=stop think=0 kind=answer turn=25 ok=True t=12:16:05
+who=big p=74865 g=10 read=179 write=62.0 wall=0.4 finish=stop think=0 kind=recall turn=25 ok=True t=12:16:05
+who=big p=7404 g=29 read=969 write=62.4 wall=8.1 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:16:14
+who=big p=9980 g=81 read=882 write=56.4 wall=4.3 finish=stop think=46 kind=answer turn=1 ok=True t=12:16:18
+who=big p=10068 g=29 read=343 write=60.0 wall=0.8 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:16:19
+who=big p=12628 g=64 read=771 write=53.3 wall=4.5 finish=stop think=0 kind=answer turn=2 ok=True t=12:16:23
+who=big p=12716 g=29 read=38 write=62.8 wall=1.1 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:16:24
+who=big p=15274 g=110 read=877 write=58.8 wall=4.8 finish=stop think=0 kind=answer turn=3 ok=True t=12:16:29
+who=big p=15408 g=29 read=48 write=65.5 wall=1.0 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:16:30
+who=big p=17967 g=88 read=874 write=48.3 wall=4.8 finish=stop think=0 kind=answer turn=4 ok=True t=12:16:35
+who=big p=18079 g=29 read=42 write=68.9 wall=1.1 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:16:36
+who=big p=20639 g=87 read=859 write=54.7 wall=4.6 finish=stop think=0 kind=answer turn=5 ok=True t=12:16:41
+who=big p=20752 g=27 read=36 write=66.2 wall=1.2 finish=stop think=50 kind=recall turn=5 ok=True t=12:16:42
+who=big p=20785 g=29 read=133 write=70.5 wall=0.7 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:16:43
+who=big p=23345 g=42 read=1048 write=46.1 wall=3.4 finish=stop think=0 kind=answer turn=6 ok=True t=12:16:46
+who=big p=23411 g=29 read=36 write=76.7 wall=1.1 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:16:47
+who=big p=25966 g=64 read=862 write=48.2 wall=4.3 finish=stop think=0 kind=answer turn=7 ok=True t=12:16:51
+who=big p=26054 g=29 read=36 write=70.6 wall=1.1 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:16:52
+who=chat2 p=3347 g=1953 read=813 write=30.6 wall=67.9 finish=stop think=4935 kind=story ok=True t=12:16:56
+who=big p=28611 g=65 read=884 write=11.9 wall=8.4 finish=stop think=0 kind=answer turn=8 ok=True t=12:17:01
+who=big p=28700 g=29 read=51 write=77.2 wall=0.9 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:17:02
+who=chat2 p=3456 g=46 read=868 write=34.7 wall=5.3 finish=tool_calls think=0 kind=tool ok=True t=12:17:02
+who=chat2 p=3519 g=48 read=114 write=18.6 wall=5.0 finish=stop think=25 kind=sum ok=True t=12:17:07
+who=big p=31255 g=41 read=9 write=9.6 wall=9.5 finish=stop think=0 kind=answer turn=9 ok=True t=12:17:11
+who=chat1 p=1009 g=2112 read=266 write=45.3 wall=76.0 finish=stop think=4820 kind=story ok=True t=12:17:12
+who=big p=31321 g=30 read=131 write=4.1 wall=7.6 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:17:19
+who=chat1 p=6741 g=49 read=982 write=16.9 wall=9.8 finish=tool_calls think=9 kind=tool ok=True t=12:17:22
+who=chat1 p=6805 g=30 read=101 write=12.3 wall=3.3 finish=stop think=5 kind=sum ok=True t=12:17:25
+who=big p=33880 g=65 read=7 write=58.9 wall=15.1 finish=stop think=0 kind=answer turn=10 ok=True t=12:17:34
+who=big p=33971 g=9 read=217 write=76.1 wall=0.3 finish=stop think=0 kind=recall turn=10 ok=True t=12:17:34
+who=big p=34005 g=30 read=215 write=65.3 wall=0.6 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:17:35
+who=big p=36561 g=130 read=915 write=48.1 wall=5.5 finish=stop think=0 kind=answer turn=11 ok=True t=12:17:40
+who=big p=36716 g=30 read=218 write=56.9 wall=0.7 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:17:41
+who=big p=39273 g=42 read=912 write=42.2 wall=3.8 finish=stop think=0 kind=answer turn=12 ok=True t=12:17:45
+who=big p=39340 g=30 read=216 write=55.9 wall=0.7 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:17:46
+who=big p=41894 g=65 read=902 write=53.6 wall=4.1 finish=stop think=0 kind=answer turn=13 ok=True t=12:17:50
+who=big p=41984 g=30 read=219 write=66.2 wall=0.6 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:17:50
+who=big p=44544 g=64 read=903 write=62.3 wall=3.9 finish=stop think=0 kind=answer turn=14 ok=True t=12:17:54
+who=big p=44633 g=30 read=218 write=76.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:17:55
+who=big p=47184 g=110 read=902 write=56.3 wall=4.8 finish=stop think=0 kind=answer turn=15 ok=True t=12:18:00
+who=big p=47320 g=28 read=215 write=41.3 wall=0.9 finish=stop think=49 kind=recall turn=15 ok=True t=12:18:00
+who=big p=47354 g=30 read=58 write=76.1 wall=1.1 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:18:01
+who=chat2 p=3355 g=1567 read=1003 write=28.6 wall=58.3 finish=stop think=3447 kind=story ok=True t=12:18:05
+who=chat2 p=3458 g=46 read=960 write=63.9 wall=4.3 finish=tool_calls think=0 kind=tool ok=True t=12:18:10
+who=big p=49917 g=88 read=893 write=16.2 wall=8.3 finish=stop think=0 kind=answer turn=16 ok=True t=12:18:10
+who=big p=50030 g=30 read=214 write=64.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:18:10
+who=chat2 p=3522 g=30 read=240 write=37.7 wall=0.9 finish=stop think=5 kind=sum ok=True t=12:18:10
+who=big p=52589 g=65 read=6 write=51.8 wall=7.9 finish=stop think=0 kind=answer turn=17 ok=True t=12:18:18
+who=big p=52679 g=30 read=215 write=66.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:18:19
+who=big p=55237 g=66 read=895 write=56.6 wall=4.0 finish=stop think=0 kind=answer turn=18 ok=True t=12:18:23
+who=big p=55328 g=30 read=213 write=84.2 wall=0.5 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:18:24
+who=chat1 p=6644 g=2106 read=647 write=124.0 wall=66.9 finish=stop think=5478 kind=story ok=True t=12:18:32
+who=big p=57888 g=112 read=878 write=12.4 wall=12.0 finish=stop think=0 kind=answer turn=19 ok=True t=12:18:36
+who=big p=58025 g=30 read=191 write=65.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:18:36
+who=chat1 p=3457 g=46 read=941 write=12.8 wall=7.3 finish=tool_calls think=0 kind=tool ok=True t=12:18:39
+who=chat1 p=3521 g=30 read=82 write=44.7 wall=1.3 finish=stop think=5 kind=sum ok=True t=12:18:40
+who=big p=60584 g=43 read=6 write=9.2 wall=8.3 finish=stop think=0 kind=answer turn=20 ok=True t=12:18:45
+who=big p=60653 g=9 read=218 write=45.0 wall=0.4 finish=stop think=0 kind=recall turn=20 ok=True t=12:18:45
+who=big p=60687 g=30 read=215 write=56.6 wall=0.7 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:18:46
+who=big p=63242 g=42 read=921 write=49.5 wall=3.7 finish=stop think=0 kind=answer turn=21 ok=True t=12:18:49
+who=big p=63309 g=30 read=216 write=69.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:18:50
+who=big p=65869 g=300 read=915 write=53.7 wall=8.4 finish=length think=0 kind=answer turn=22 ok=True t=12:18:58
+who=big p=66195 g=30 read=216 write=67.5 wall=0.7 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:18:59
+who=chat2 p=3361 g=1410 read=963 write=31.2 wall=51.7 finish=stop think=2995 kind=story ok=True t=12:19:02
+who=chat2 p=1107 g=49 read=822 write=6.0 wall=9.7 finish=tool_calls think=9 kind=tool ok=True t=12:19:12
+who=chat2 p=1170 g=36 read=95 write=8.2 wall=5.5 finish=stop think=20 kind=sum ok=True t=12:19:17
+who=chat1 p=3360 g=1296 read=905 write=21.1 wall=65.0 finish=stop think=2560 kind=story ok=True t=12:19:45
+who=big p=68755 g=42 read=951 write=4.9 wall=53.2 finish=stop think=0 kind=answer turn=23 ok=True t=12:19:52
+who=chat1 p=6738 g=46 read=1094 write=65.4 wall=6.9 finish=tool_calls think=0 kind=tool ok=True t=12:19:52
+who=big p=68822 g=30 read=37 write=101.1 wall=1.4 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:19:54
+who=chat1 p=6802 g=54 read=68 write=15.1 wall=3.9 finish=stop think=28 kind=sum ok=True t=12:19:56
+who=big p=71382 g=89 read=1 write=70.8 wall=11.8 finish=stop think=0 kind=answer turn=24 ok=True t=12:20:05
+who=big p=71496 g=30 read=232 write=72.1 wall=0.6 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:20:06
+who=big p=74051 g=42 read=894 write=67.2 wall=3.5 finish=stop think=0 kind=answer turn=25 ok=True t=12:20:10
+who=big p=74119 g=9 read=217 write=81.2 wall=0.3 finish=stop think=0 kind=recall turn=25 ok=True t=12:20:10
+who=big p=7397 g=29 read=971 write=77.0 wall=8.0 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:20:18
+who=big p=9970 g=161 read=991 write=37.6 wall=6.9 finish=stop think=72 kind=answer turn=1 ok=True t=12:20:25
+who=big p=10128 g=29 read=192 write=61.2 wall=1.3 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:20:26
+who=big p=12688 g=92 read=780 write=70.6 wall=4.6 finish=stop think=0 kind=answer turn=2 ok=True t=12:20:31
+who=big p=12804 g=29 read=192 write=58.0 wall=0.7 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:20:31
+who=big p=15358 g=159 read=635 write=59.1 wall=6.7 finish=stop think=0 kind=answer turn=3 ok=True t=12:20:38
+who=big p=15541 g=29 read=185 write=66.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:20:39
+who=big p=18099 g=88 read=760 write=58.9 wall=4.8 finish=stop think=0 kind=answer turn=4 ok=True t=12:20:43
+who=big p=18211 g=29 read=37 write=74.0 wall=1.1 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:20:45
+who=big p=20770 g=126 read=1070 write=65.2 wall=4.3 finish=stop think=0 kind=answer turn=5 ok=True t=12:20:49
+who=big p=20922 g=29 read=35 write=37.4 wall=1.6 finish=stop think=51 kind=recall turn=5 ok=True t=12:20:50
+who=big p=20956 g=29 read=136 write=62.7 wall=0.8 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:20:51
+who=chat2 p=1006 g=2048 read=854 write=29.8 wall=96.4 finish=stop think=4303 kind=story ok=True t=12:20:54
+who=chat2 p=1105 g=46 read=1196 write=38.6 wall=2.3 finish=tool_calls think=0 kind=tool ok=True t=12:20:56
+who=chat2 p=1169 g=30 read=260 write=70.5 wall=0.5 finish=stop think=5 kind=sum ok=True t=12:20:57
+who=big p=23521 g=109 read=11 write=38.7 wall=6.5 finish=stop think=0 kind=answer turn=6 ok=True t=12:20:58
+who=big p=23654 g=29 read=56 write=83.8 wall=0.8 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:20:59
+who=big p=26208 g=90 read=887 write=54.9 wall=4.5 finish=stop think=0 kind=answer turn=7 ok=True t=12:21:03
+who=big p=26322 g=29 read=38 write=53.9 wall=1.2 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:21:04
+who=chat1 p=6641 g=1858 read=998 write=29.0 wall=70.8 finish=stop think=3955 kind=story ok=True t=12:21:07
+who=chat1 p=1107 g=49 read=885 write=20.0 wall=3.8 finish=tool_calls think=9 kind=tool ok=True t=12:21:11
+who=chat1 p=1171 g=36 read=400 write=13.2 wall=3.0 finish=stop think=8 kind=sum ok=True t=12:21:14
+who=big p=28880 g=111 read=868 write=34.1 wall=12.8 finish=stop think=0 kind=answer turn=8 ok=True t=12:21:17
+who=big p=29015 g=29 read=139 write=65.3 wall=0.7 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:21:18
+who=big p=31574 g=180 read=821 write=52.4 wall=6.6 finish=stop think=0 kind=answer turn=9 ok=True t=12:21:24
+who=big p=31779 g=30 read=38 write=43.8 wall=1.4 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:21:26
+who=big p=34336 g=164 read=872 write=40.4 wall=7.0 finish=stop think=0 kind=answer turn=10 ok=True t=12:21:33
+who=big p=34526 g=29 read=210 write=42.6 wall=0.8 finish=stop think=51 kind=recall turn=10 ok=True t=12:21:34
+who=big p=34561 g=30 read=54 write=48.6 wall=1.3 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:21:35
+who=big p=37123 g=160 read=1060 write=38.8 wall=6.6 finish=stop think=0 kind=answer turn=11 ok=True t=12:21:42
+who=chat2 p=1008 g=1723 read=855 write=38.6 wall=45.8 finish=stop think=3547 kind=story ok=True t=12:21:42
+who=big p=37308 g=30 read=198 write=13.7 wall=2.4 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:21:44
+who=chat2 p=1106 g=49 read=730 write=19.6 wall=4.0 finish=tool_calls think=9 kind=tool ok=True t=12:21:46
+who=chat2 p=1170 g=28 read=278 write=7.7 wall=4.0 finish=stop think=0 kind=sum ok=True t=12:21:50
+who=big p=39869 g=100 read=739 write=68.9 wall=13.9 finish=stop think=0 kind=answer turn=12 ok=True t=12:21:58
+who=big p=39994 g=30 read=199 write=67.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:21:59
+who=big p=42554 g=167 read=800 write=51.4 wall=6.5 finish=stop think=0 kind=answer turn=13 ok=True t=12:22:05
+who=big p=42746 g=30 read=197 write=57.2 wall=0.7 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:22:06
+who=big p=45303 g=100 read=800 write=58.6 wall=4.9 finish=stop think=0 kind=answer turn=14 ok=True t=12:22:11
+who=big p=45428 g=30 read=214 write=70.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:22:11
+who=big p=47987 g=82 read=866 write=66.7 wall=4.2 finish=stop think=0 kind=answer turn=15 ok=True t=12:22:16
+who=big p=48095 g=10 read=206 write=76.3 wall=0.3 finish=stop think=0 kind=recall turn=15 ok=True t=12:22:16
+who=big p=48130 g=30 read=225 write=60.7 wall=0.7 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:22:17
+who=chat1 p=1010 g=2083 read=754 write=31.8 wall=67.1 finish=stop think=4620 kind=story ok=True t=12:22:21
+who=chat1 p=1109 g=46 read=787 write=72.8 wall=2.1 finish=tool_calls think=0 kind=tool ok=True t=12:22:23
+who=chat1 p=1173 g=30 read=271 write=62.4 wall=0.6 finish=stop think=5 kind=sum ok=True t=12:22:23
+who=big p=50685 g=109 read=853 write=21.9 wall=8.0 finish=stop think=0 kind=answer turn=16 ok=True t=12:22:25
+who=big p=50819 g=30 read=228 write=50.0 wall=0.8 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:22:25
+who=big p=53375 g=101 read=976 write=64.6 wall=4.2 finish=stop think=0 kind=answer turn=17 ok=True t=12:22:30
+who=big p=53501 g=30 read=222 write=69.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:22:30
+who=big p=56055 g=150 read=904 write=52.8 wall=5.7 finish=stop think=0 kind=answer turn=18 ok=True t=12:22:36
+who=big p=56230 g=30 read=214 write=56.4 wall=0.7 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:22:37
+who=big p=58786 g=83 read=902 write=56.1 wall=4.4 finish=stop think=0 kind=answer turn=19 ok=True t=12:22:41
+who=big p=58894 g=30 read=222 write=37.2 wall=1.0 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:22:42
+who=big p=61451 g=114 read=899 write=52.3 wall=5.1 finish=stop think=0 kind=answer turn=20 ok=True t=12:22:47
+who=big p=61591 g=10 read=216 write=61.1 wall=0.4 finish=stop think=0 kind=recall turn=20 ok=True t=12:22:47
+who=big p=61626 g=30 read=225 write=53.8 wall=0.7 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:22:48
+who=chat2 p=1009 g=2046 read=1018 write=35.2 wall=61.4 finish=stop think=4786 kind=story ok=True t=12:22:52
+who=chat2 p=3455 g=46 read=727 write=64.7 wall=5.5 finish=tool_calls think=0 kind=tool ok=True t=12:22:57
+who=big p=64188 g=89 read=898 write=14.0 wall=9.3 finish=stop think=0 kind=answer turn=21 ok=True t=12:22:57
+who=chat2 p=3518 g=27 read=30 write=37.1 wall=1.4 finish=stop think=5 kind=sum ok=True t=12:22:59
+who=big p=64302 g=30 read=88 write=76.8 wall=1.4 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:22:59
+who=big p=66865 g=95 read=763 write=65.4 wall=8.2 finish=stop think=0 kind=answer turn=22 ok=True t=12:23:07
+who=big p=66985 g=30 read=206 write=76.8 wall=0.6 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:23:07
+who=big p=69545 g=81 read=856 write=46.1 wall=4.8 finish=stop think=0 kind=answer turn=23 ok=True t=12:23:12
+who=big p=69651 g=30 read=217 write=71.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:23:13
+who=big p=72212 g=91 read=859 write=56.3 wall=4.6 finish=stop think=0 kind=answer turn=24 ok=True t=12:23:17
+who=big p=72328 g=30 read=209 write=63.2 wall=0.7 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:23:18
+who=chat1 p=1012 g=1860 read=1077 write=32.4 wall=58.4 finish=stop think=4300 kind=story ok=True t=12:23:22
+who=chat1 p=3455 g=46 read=940 write=66.8 wall=4.4 finish=tool_calls think=0 kind=tool ok=True t=12:23:26
+who=big p=74883 g=84 read=864 write=15.2 wall=8.5 finish=stop think=0 kind=answer turn=25 ok=True t=12:23:27
+who=chat1 p=3519 g=30 read=251 write=68.3 wall=0.5 finish=stop think=5 kind=sum ok=True t=12:23:27
+who=big p=74993 g=29 read=1 write=41.1 wall=5.2 finish=stop think=47 kind=recall turn=25 ok=True t=12:23:32
+who=big p=7397 g=29 read=1065 write=43.5 wall=7.7 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:23:40
+who=big p=9968 g=138 read=981 write=54.6 wall=5.1 finish=stop think=65 kind=answer turn=1 ok=True t=12:23:45
+who=big p=10105 g=29 read=365 write=67.0 wall=0.8 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:23:46
+who=big p=12663 g=92 read=666 write=45.6 wall=5.8 finish=stop think=45 kind=answer turn=2 ok=True t=12:23:51
+who=big p=12761 g=29 read=133 write=46.5 wall=1.4 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:23:53
+who=big p=15320 g=109 read=937 write=50.6 wall=4.9 finish=stop think=0 kind=answer turn=3 ok=True t=12:23:58
+who=big p=15453 g=29 read=166 write=38.7 wall=1.0 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:23:59
+who=big p=18012 g=113 read=730 write=43.8 wall=6.1 finish=stop think=0 kind=answer turn=4 ok=True t=12:24:05
+who=big p=18149 g=29 read=174 write=7.6 wall=4.0 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:24:09
+who=big p=20703 g=100 read=900 write=75.5 wall=4.2 finish=stop think=0 kind=answer turn=5 ok=True t=12:24:13
+who=big p=20829 g=29 read=39 write=73.9 wall=1.1 finish=stop think=52 kind=recall turn=5 ok=True t=12:24:14
+who=big p=20863 g=29 read=138 write=81.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:24:15
+who=chat2 p=3354 g=2113 read=517 write=23.8 wall=79.3 finish=stop think=4762 kind=story ok=True t=12:24:18
+who=chat2 p=3452 g=49 read=798 write=66.9 wall=5.1 finish=tool_calls think=9 kind=tool ok=True t=12:24:23
+who=big p=23426 g=95 read=1033 write=14.4 wall=9.1 finish=stop think=0 kind=answer turn=6 ok=True t=12:24:24
+who=big p=23545 g=29 read=56 write=62.8 wall=0.9 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:24:25
+who=chat2 p=3516 g=54 read=226 write=42.0 wall=1.6 finish=stop think=28 kind=sum ok=True t=12:24:25
+who=chat1 p=3358 g=2099 read=366 write=102.0 wall=71.7 finish=stop think=4761 kind=story ok=True t=12:24:38
+who=chat1 p=3459 g=46 read=976 write=71.3 wall=4.2 finish=tool_calls think=0 kind=tool ok=True t=12:24:43
+who=big p=26096 g=171 read=9 write=13.8 wall=18.3 finish=stop think=0 kind=answer turn=7 ok=True t=12:24:43
+who=big p=26291 g=29 read=155 write=77.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:24:44
+who=chat1 p=3523 g=54 read=242 write=17.4 wall=3.2 finish=stop think=28 kind=sum ok=True t=12:24:46
+who=big p=28847 g=94 read=9 write=60.7 wall=8.0 finish=stop think=0 kind=answer turn=8 ok=True t=12:24:52
+who=big p=28965 g=29 read=39 write=75.4 wall=1.1 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:24:53
+who=big p=31526 g=101 read=784 write=55.9 wall=5.1 finish=stop think=0 kind=answer turn=9 ok=True t=12:24:58
+who=big p=31652 g=30 read=147 write=73.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:24:58
+who=big p=34207 g=118 read=973 write=46.4 wall=5.2 finish=stop think=0 kind=answer turn=10 ok=True t=12:25:04
+who=big p=34351 g=30 read=198 write=36.3 wall=1.0 finish=stop think=51 kind=recall turn=10 ok=True t=12:25:05
+who=big p=34386 g=30 read=52 write=51.9 wall=1.3 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:25:06
+who=big p=36941 g=107 read=997 write=42.8 wall=5.1 finish=stop think=0 kind=answer turn=11 ok=True t=12:25:11
+who=big p=37073 g=30 read=200 write=50.7 wall=0.7 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:25:12
+who=big p=39631 g=110 read=809 write=49.6 wall=5.4 finish=stop think=0 kind=answer turn=12 ok=True t=12:25:17
+who=big p=39766 g=30 read=212 write=63.8 wall=0.7 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:25:18
+who=big p=42329 g=151 read=826 write=48.1 wall=6.3 finish=stop think=0 kind=answer turn=13 ok=True t=12:25:24
+who=big p=42505 g=30 read=204 write=74.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:25:25
+who=big p=45067 g=93 read=821 write=17.8 wall=8.4 finish=stop think=0 kind=answer turn=14 ok=True t=12:25:33
+who=big p=45185 g=30 read=234 write=53.0 wall=0.7 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:25:34
+who=chat2 p=3355 g=2122 read=549 write=49.7 wall=71.5 finish=stop think=5512 kind=story ok=True t=12:25:36
+who=chat2 p=1107 g=49 read=1105 write=53.4 wall=2.1 finish=tool_calls think=9 kind=tool ok=True t=12:25:38
+who=chat2 p=1170 g=27 read=239 write=56.6 wall=0.8 finish=stop think=5 kind=sum ok=True t=12:25:39
+who=big p=47751 g=77 read=7 write=51.2 wall=5.3 finish=stop think=0 kind=answer turn=15 ok=True t=12:25:39
+who=big p=47854 g=30 read=109 write=60.5 wall=2.1 finish=stop think=51 kind=recall turn=15 ok=True t=12:25:41
+who=big p=47889 g=30 read=117 write=70.0 wall=0.8 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:25:42
+who=big p=50450 g=116 read=1010 write=20.5 wall=8.2 finish=stop think=0 kind=answer turn=16 ok=True t=12:25:50
+who=big p=50591 g=30 read=227 write=48.9 wall=0.8 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:25:51
+who=chat1 p=3362 g=2109 read=487 write=58.9 wall=67.2 finish=stop think=4639 kind=story ok=True t=12:25:53
+who=chat1 p=6748 g=46 read=887 write=5.0 wall=17.2 finish=tool_calls think=0 kind=tool ok=True t=12:26:10
+who=chat1 p=6812 g=52 read=24 write=7.4 wall=8.2 finish=stop think=26 kind=sum ok=True t=12:26:18
+who=big p=53155 g=151 read=1141 write=13.5 wall=43.3 finish=stop think=0 kind=answer turn=17 ok=True t=12:26:34
+who=big p=53331 g=30 read=205 write=78.2 wall=0.6 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:26:35
+who=big p=55891 g=167 read=851 write=47.0 wall=6.6 finish=stop think=0 kind=answer turn=18 ok=True t=12:26:41
+who=big p=56083 g=30 read=203 write=47.0 wall=0.8 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:26:42
+who=chat2 p=1006 g=1559 read=783 write=25.2 wall=63.3 finish=stop think=3301 kind=story ok=True t=12:26:42
+who=chat2 p=1106 g=49 read=897 write=15.9 wall=4.4 finish=tool_calls think=9 kind=tool ok=True t=12:26:47
+who=chat2 p=1169 g=48 read=252 write=52.3 wall=1.2 finish=stop think=25 kind=sum ok=True t=12:26:48
+who=big p=58643 g=81 read=925 write=29.7 wall=6.8 finish=stop think=0 kind=answer turn=19 ok=True t=12:26:49
+who=big p=58749 g=30 read=219 write=66.3 wall=0.6 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:26:50
+who=big p=61301 g=159 read=977 write=57.5 wall=5.4 finish=stop think=0 kind=answer turn=20 ok=True t=12:26:55
+who=big p=61486 g=20 read=208 write=59.6 wall=0.5 finish=stop think=43 kind=recall turn=20 ok=True t=12:26:56
+who=big p=61521 g=30 read=70 write=73.7 wall=1.0 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:26:57
+who=big p=64080 g=119 read=888 write=43.6 wall=5.6 finish=stop think=0 kind=answer turn=21 ok=True t=12:27:02
+who=big p=64224 g=30 read=205 write=56.7 wall=0.7 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:27:03
+who=chat1 p=6651 g=1365 read=852 write=38.8 wall=47.7 finish=stop think=2822 kind=story ok=True t=12:27:06
+who=chat1 p=3459 g=46 read=928 write=57.7 wall=4.5 finish=tool_calls think=0 kind=tool ok=True t=12:27:11
+who=chat1 p=3522 g=49 read=240 write=38.9 wall=1.4 finish=stop think=25 kind=sum ok=True t=12:27:12
+who=big p=66783 g=123 read=878 write=12.7 wall=12.7 finish=stop think=0 kind=answer turn=22 ok=True t=12:27:16
+who=big p=66931 g=30 read=214 write=85.7 wall=0.5 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:27:16
+who=big p=69497 g=163 read=879 write=44.8 wall=6.6 finish=stop think=0 kind=answer turn=23 ok=True t=12:27:23
+who=big p=69685 g=30 read=213 write=69.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:27:24
+who=big p=72250 g=145 read=882 write=48.3 wall=6.0 finish=stop think=0 kind=answer turn=24 ok=True t=12:27:29
+who=big p=72420 g=30 read=210 write=64.4 wall=0.7 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:27:30
+who=big p=74983 g=107 read=876 write=48.2 wall=5.2 finish=stop think=0 kind=answer turn=25 ok=True t=12:27:35
+who=big p=75116 g=10 read=208 write=74.8 wall=0.4 finish=stop think=0 kind=recall turn=25 ok=True t=12:27:36
+who=big p=7400 g=29 read=1010 write=42.3 wall=8.1 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:27:44
+who=big p=9973 g=94 read=912 write=23.4 wall=6.8 finish=stop think=52 kind=answer turn=1 ok=True t=12:27:51
+who=big p=10073 g=29 read=90 write=43.1 wall=1.8 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:27:52
+who=chat2 p=1005 g=2103 read=234 write=34.0 wall=68.4 finish=stop think=5367 kind=story ok=True t=12:27:56
+who=big p=12626 g=84 read=875 write=18.4 wall=7.5 finish=stop think=0 kind=answer turn=2 ok=True t=12:28:00
+who=big p=12734 g=29 read=94 write=74.5 wall=3.3 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:28:03
+who=chat2 p=6745 g=46 read=1080 write=14.8 wall=9.4 finish=tool_calls think=0 kind=tool ok=True t=12:28:06
+who=chat2 p=6808 g=32 read=14 write=49.1 wall=2.1 finish=stop think=7 kind=sum ok=True t=12:28:08
+who=chat1 p=3359 g=1623 read=919 write=27.3 wall=63.1 finish=stop think=3405 kind=story ok=True t=12:28:15
+who=big p=15295 g=83 read=7 write=9.2 wall=13.1 finish=stop think=0 kind=answer turn=3 ok=True t=12:28:16
+who=chat1 p=1107 g=49 read=1240 write=34.8 wall=2.3 finish=tool_calls think=9 kind=tool ok=True t=12:28:17
+who=big p=15402 g=29 read=33 write=70.9 wall=1.2 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:28:17
+who=chat1 p=1171 g=30 read=51 write=10.6 wall=4.1 finish=stop think=5 kind=sum ok=True t=12:28:22
+who=big p=17960 g=64 read=2 write=72.2 wall=7.2 finish=stop think=0 kind=answer turn=4 ok=True t=12:28:25
+who=big p=18048 g=29 read=38 write=90.1 wall=1.0 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:28:26
+who=big p=20604 g=73 read=973 write=70.8 wall=3.7 finish=stop think=0 kind=answer turn=5 ok=True t=12:28:29
+who=big p=20703 g=29 read=170 write=47.0 wall=0.8 finish=stop think=45 kind=recall turn=5 ok=True t=12:28:30
+who=big p=20737 g=29 read=71 write=76.8 wall=0.9 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:28:31
+who=big p=23293 g=66 read=921 write=46.5 wall=4.2 finish=stop think=0 kind=answer turn=6 ok=True t=12:28:35
+who=big p=23383 g=29 read=43 write=64.5 wall=1.1 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:28:36
+who=big p=25940 g=80 read=1024 write=57.5 wall=3.9 finish=stop think=0 kind=answer turn=7 ok=True t=12:28:40
+who=big p=26044 g=29 read=42 write=64.3 wall=1.1 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:28:41
+who=big p=28606 g=78 read=817 write=60.6 wall=4.4 finish=stop think=0 kind=answer turn=8 ok=True t=12:28:46
+who=big p=28708 g=29 read=38 write=65.2 wall=1.1 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:28:47
+who=big p=31262 g=66 read=996 write=52.0 wall=3.8 finish=stop think=0 kind=answer turn=9 ok=True t=12:28:51
+who=big p=31353 g=30 read=38 write=42.7 wall=1.4 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:28:52
+who=big p=33913 g=69 read=974 write=48.5 wall=4.1 finish=stop think=0 kind=answer turn=10 ok=True t=12:28:56
+who=big p=34008 g=10 read=227 write=78.0 wall=0.3 finish=stop think=0 kind=recall turn=10 ok=True t=12:28:56
+who=big p=34043 g=30 read=233 write=55.0 wall=0.7 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:28:57
+who=big p=36597 g=67 read=966 write=40.9 wall=4.3 finish=stop think=0 kind=answer turn=11 ok=True t=12:29:01
+who=big p=36689 g=30 read=227 write=48.8 wall=0.8 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:29:02
+who=chat2 p=6644 g=1483 read=957 write=29.6 wall=57.1 finish=stop think=3083 kind=story ok=True t=12:29:05
+who=chat2 p=3460 g=46 read=933 write=9.4 wall=8.8 finish=tool_calls think=0 kind=tool ok=True t=12:29:14
+who=chat2 p=3523 g=51 read=103 write=22.3 wall=4.1 finish=stop think=25 kind=sum ok=True t=12:29:18
+who=chat1 p=1010 g=1775 read=802 write=29.7 wall=61.3 finish=stop think=3662 kind=story ok=True t=12:29:23
+who=big p=39243 g=87 read=1170 write=8.7 wall=24.7 finish=stop think=0 kind=answer turn=12 ok=True t=12:29:27
+who=chat1 p=3454 g=46 read=899 write=61.3 wall=4.6 finish=tool_calls think=0 kind=tool ok=True t=12:29:27
+who=big p=39355 g=30 read=210 write=44.1 wall=0.9 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:29:28
+who=chat1 p=3517 g=48 read=235 write=16.6 wall=3.0 finish=stop think=25 kind=sum ok=True t=12:29:30
+who=big p=41916 g=79 read=980 write=59.3 wall=18.4 finish=stop think=0 kind=answer turn=13 ok=True t=12:29:46
+who=big p=42020 g=30 read=217 write=61.1 wall=0.7 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:29:47
+who=big p=44574 g=124 read=917 write=52.9 wall=5.2 finish=stop think=0 kind=answer turn=14 ok=True t=12:29:52
+who=big p=44723 g=30 read=218 write=56.3 wall=0.7 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:29:53
+who=big p=47282 g=114 read=910 write=46.1 wall=5.3 finish=stop think=0 kind=answer turn=15 ok=True t=12:29:58
+who=big p=47422 g=10 read=217 write=61.2 wall=0.3 finish=stop think=0 kind=recall turn=15 ok=True t=12:29:58
+who=big p=47457 g=30 read=222 write=56.4 wall=0.7 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:29:59
+who=big p=50022 g=91 read=901 write=58.7 wall=4.4 finish=stop think=0 kind=answer turn=16 ok=True t=12:30:04
+who=big p=50138 g=30 read=224 write=56.2 wall=0.7 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:30:04
+who=big p=52700 g=101 read=901 write=61.9 wall=4.5 finish=stop think=0 kind=answer turn=17 ok=True t=12:30:09
+who=big p=52826 g=30 read=217 write=80.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:30:09
+who=chat2 p=3362 g=1456 read=885 write=27.9 wall=56.0 finish=stop think=3106 kind=story ok=True t=12:30:14
+who=big p=55382 g=70 read=751 write=12.4 wall=9.1 finish=stop think=0 kind=answer turn=18 ok=True t=12:30:18
+who=chat2 p=3458 g=46 read=880 write=38.8 wall=5.1 finish=tool_calls think=0 kind=tool ok=True t=12:30:19
+who=big p=55477 g=30 read=219 write=42.6 wall=0.9 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:30:19
+who=chat2 p=3522 g=52 read=238 write=13.4 wall=4.0 finish=stop think=26 kind=sum ok=True t=12:30:23
+who=big p=58038 g=95 read=936 write=21.0 wall=39.9 finish=stop think=0 kind=answer turn=19 ok=True t=12:30:59
+who=big p=58158 g=30 read=216 write=64.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:31:00
+who=chat1 p=3353 g=2115 read=571 write=52.4 wall=91.7 finish=stop think=5127 kind=story ok=True t=12:31:02
+who=chat1 p=6739 g=46 read=1060 write=38.8 wall=8.0 finish=tool_calls think=0 kind=tool ok=True t=12:31:10
+who=big p=60715 g=68 read=5 write=43.5 wall=10.9 finish=stop think=0 kind=answer turn=20 ok=True t=12:31:11
+who=big p=60809 g=10 read=188 write=73.5 wall=0.4 finish=stop think=0 kind=recall turn=20 ok=True t=12:31:11
+who=chat1 p=6802 g=48 read=245 write=41.6 wall=1.2 finish=stop think=25 kind=sum ok=True t=12:31:11
+who=big p=60844 g=30 read=198 write=3.8 wall=8.1 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:31:19
+who=big p=63399 g=156 read=847 write=49.0 wall=6.2 finish=stop think=0 kind=answer turn=21 ok=True t=12:31:25
+who=big p=63580 g=30 read=202 write=50.7 wall=0.8 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:31:26
+who=big p=66142 g=83 read=850 write=41.6 wall=5.0 finish=stop think=0 kind=answer turn=22 ok=True t=12:31:31
+who=big p=66250 g=30 read=214 write=70.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:31:32
+who=big p=68812 g=137 read=847 write=43.6 wall=6.2 finish=stop think=0 kind=answer turn=23 ok=True t=12:31:38
+who=chat2 p=3361 g=1751 read=1039 write=24.1 wall=75.8 finish=stop think=3985 kind=story ok=True t=12:31:39
+who=big p=68974 g=30 read=198 write=4.1 wall=7.5 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:31:46
+who=chat2 p=6749 g=46 read=1011 write=12.7 wall=10.3 finish=tool_calls think=0 kind=tool ok=True t=12:31:49
+who=chat2 p=6812 g=32 read=61 write=8.2 wall=4.3 finish=stop think=7 kind=sum ok=True t=12:31:53
+who=chat1 p=6638 g=1641 read=894 write=20.7 wall=86.6 finish=stop think=3495 kind=story ok=True t=12:32:38
+who=chat1 p=6742 g=46 read=864 write=43.4 wall=8.9 finish=tool_calls think=0 kind=tool ok=True t=12:32:47
+who=big p=71535 g=110 read=1015 write=10.4 wall=62.0 finish=stop think=0 kind=answer turn=24 ok=True t=12:32:48
+who=chat1 p=6806 g=42 read=252 write=40.0 wall=1.1 finish=stop think=23 kind=sum ok=True t=12:32:48
+who=big p=71670 g=30 read=202 write=3.7 wall=8.3 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:32:56
+who=big p=74226 g=120 read=844 write=46.9 wall=5.6 finish=stop think=0 kind=answer turn=25 ok=True t=12:33:01
+who=big p=74372 g=10 read=209 write=45.7 wall=0.4 finish=stop think=0 kind=recall turn=25 ok=True t=12:33:02
+who=big p=7393 g=29 read=956 write=75.0 wall=8.2 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:33:10
+who=big p=9970 g=105 read=718 write=66.2 wall=5.2 finish=stop think=74 kind=answer turn=1 ok=True t=12:33:15
+who=big p=10068 g=29 read=124 write=42.3 wall=1.5 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:33:17
+who=chat2 p=6648 g=1423 read=844 write=18.1 wall=86.8 finish=stop think=2987 kind=story ok=True t=12:33:20
+who=big p=12627 g=77 read=851 write=10.2 wall=10.6 finish=stop think=0 kind=answer turn=2 ok=True t=12:33:27
+who=big p=12728 g=29 read=88 write=75.1 wall=1.5 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:33:29
+who=chat2 p=6741 g=46 read=846 write=15.0 wall=11.0 finish=tool_calls think=0 kind=tool ok=True t=12:33:31
+who=chat2 p=6805 g=38 read=31 write=36.0 wall=1.8 finish=stop think=10 kind=sum ok=True t=12:33:33
+who=big p=15287 g=98 read=7 write=11.3 wall=12.0 finish=stop think=0 kind=answer turn=3 ok=True t=12:33:41
+who=big p=15409 g=29 read=40 write=59.6 wall=1.1 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:33:42
+who=big p=17965 g=104 read=991 write=67.9 wall=4.1 finish=stop think=0 kind=answer turn=4 ok=True t=12:33:46
+who=big p=18093 g=29 read=41 write=82.9 wall=1.0 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:33:47
+who=big p=20657 g=76 read=844 write=63.1 wall=4.3 finish=stop think=0 kind=answer turn=5 ok=True t=12:33:51
+who=big p=20759 g=29 read=171 write=39.4 wall=0.9 finish=stop think=45 kind=recall turn=5 ok=True t=12:33:52
+who=big p=20793 g=29 read=134 write=49.7 wall=0.9 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:33:53
+who=big p=23352 g=69 read=779 write=54.7 wall=4.6 finish=stop think=0 kind=answer turn=6 ok=True t=12:33:58
+who=big p=23445 g=29 read=48 write=66.9 wall=1.0 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:33:59
+who=big p=26006 g=53 read=887 write=56.2 wall=3.8 finish=stop think=0 kind=answer turn=7 ok=True t=12:34:02
+who=big p=26083 g=29 read=162 write=63.3 wall=0.7 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:34:03
+who=big p=28633 g=73 read=832 write=7.3 wall=13.0 finish=stop think=0 kind=answer turn=8 ok=True t=12:34:16
+who=big p=28730 g=29 read=142 write=38.7 wall=1.0 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:34:17
+who=chat1 p=6645 g=2088 read=411 write=43.0 wall=92.2 finish=stop think=5193 kind=story ok=True t=12:34:20
+who=chat1 p=6747 g=46 read=958 write=69.8 wall=7.7 finish=tool_calls think=0 kind=tool ok=True t=12:34:28
+who=big p=31290 g=69 read=861 write=8.1 wall=11.5 finish=stop think=0 kind=answer turn=9 ok=True t=12:34:29
+who=chat1 p=6811 g=52 read=226 write=51.6 wall=1.1 finish=stop think=26 kind=sum ok=True t=12:34:29
+who=chat2 p=6644 g=1407 read=925 write=25.3 wall=62.8 finish=stop think=3655 kind=story ok=True t=12:34:36
+who=big p=31384 g=30 read=141 write=2.7 wall=11.1 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:34:40
+who=chat2 p=3450 g=46 read=958 write=16.1 wall=6.6 finish=tool_calls think=0 kind=tool ok=True t=12:34:42
+who=chat2 p=3514 g=54 read=44 write=20.3 wall=3.3 finish=stop think=28 kind=sum ok=True t=12:34:46
+who=big p=33937 g=103 read=971 write=19.2 wall=11.4 finish=stop think=0 kind=answer turn=10 ok=True t=12:34:51
+who=big p=34066 g=30 read=203 write=38.9 wall=0.9 finish=stop think=50 kind=recall turn=10 ok=True t=12:34:52
+who=big p=34101 g=30 read=136 write=66.3 wall=0.8 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:34:53
+who=big p=36658 g=111 read=811 write=51.6 wall=5.3 finish=stop think=0 kind=answer turn=11 ok=True t=12:34:58
+who=big p=36794 g=30 read=208 write=46.8 wall=0.8 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:34:59
+who=big p=39349 g=85 read=830 write=39.6 wall=5.2 finish=stop think=0 kind=answer turn=12 ok=True t=12:35:04
+who=big p=39459 g=30 read=213 write=42.1 wall=0.9 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:35:05
+who=big p=42017 g=83 read=888 write=42.6 wall=4.9 finish=stop think=0 kind=answer turn=13 ok=True t=12:35:10
+who=big p=42125 g=30 read=220 write=55.7 wall=0.7 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:35:11
+who=big p=44683 g=95 read=882 write=55.0 wall=4.7 finish=stop think=0 kind=answer turn=14 ok=True t=12:35:15
+who=big p=44803 g=30 read=223 write=62.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:35:16
+who=big p=47362 g=94 read=878 write=43.7 wall=5.1 finish=stop think=0 kind=answer turn=15 ok=True t=12:35:21
+who=big p=47482 g=18 read=205 write=35.7 wall=0.7 finish=stop think=0 kind=recall turn=15 ok=True t=12:35:22
+who=big p=47517 g=30 read=49 write=48.4 wall=1.4 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:35:23
+who=big p=50077 g=169 read=1023 write=25.1 wall=9.2 finish=stop think=0 kind=answer turn=16 ok=True t=12:35:32
+who=big p=50271 g=36 read=222 write=49.2 wall=0.9 finish=tool_calls think=13 kind=tool turn=17 ok=True t=12:35:33
+who=chat1 p=6650 g=2101 read=704 write=40.6 wall=67.1 finish=stop think=4760 kind=story ok=True t=12:35:36
+who=chat1 p=1109 g=49 read=968 write=7.0 wall=8.3 finish=tool_calls think=9 kind=tool ok=True t=12:35:44
+who=chat1 p=1172 g=27 read=125 write=7.5 wall=4.6 finish=stop think=5 kind=sum ok=True t=12:35:49
+who=big p=52834 g=72 read=1061 write=13.7 wall=29.9 finish=stop think=0 kind=answer turn=17 ok=True t=12:36:03
+who=big p=52931 g=30 read=217 write=56.6 wall=0.7 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:36:04
+who=chat2 p=3353 g=2087 read=558 write=40.9 wall=80.9 finish=stop think=4446 kind=story ok=True t=12:36:07
+who=chat2 p=6741 g=49 read=923 write=6.5 wall=15.3 finish=tool_calls think=9 kind=tool ok=True t=12:36:22
+who=chat2 p=6804 g=48 read=73 write=12.9 wall=5.1 finish=stop think=25 kind=sum ok=True t=12:36:27
+who=big p=55491 g=112 read=1064 write=10.3 wall=45.3 finish=stop think=0 kind=answer turn=18 ok=True t=12:36:49
+who=big p=55628 g=30 read=175 write=66.2 wall=0.7 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:36:50
+who=big p=58185 g=98 read=734 write=51.5 wall=5.4 finish=stop think=0 kind=answer turn=19 ok=True t=12:36:55
+who=big p=58308 g=30 read=202 write=60.6 wall=0.7 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:36:56
+who=big p=60863 g=95 read=810 write=45.8 wall=5.2 finish=stop think=0 kind=answer turn=20 ok=True t=12:37:01
+who=big p=60984 g=29 read=198 write=48.3 wall=0.8 finish=stop think=47 kind=recall turn=20 ok=True t=12:37:02
+who=big p=61019 g=36 read=90 write=50.9 wall=1.2 finish=tool_calls think=13 kind=tool turn=21 ok=True t=12:37:03
+who=big p=63580 g=94 read=986 write=19.1 wall=7.6 finish=stop think=0 kind=answer turn=21 ok=True t=12:37:11
+who=big p=63699 g=30 read=225 write=51.5 wall=0.8 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:37:12
+who=chat1 p=1008 g=2087 read=290 write=42.6 wall=85.9 finish=stop think=4577 kind=story ok=True t=12:37:15
+who=chat1 p=3455 g=46 read=912 write=38.6 wall=5.0 finish=tool_calls think=0 kind=tool ok=True t=12:37:20
+who=big p=66263 g=98 read=961 write=16.2 wall=8.7 finish=stop think=0 kind=answer turn=22 ok=True t=12:37:20
+who=chat1 p=3519 g=54 read=246 write=57.0 wall=1.1 finish=stop think=28 kind=sum ok=True t=12:37:21
+who=big p=66386 g=30 read=213 write=6.5 wall=4.8 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:37:25
+who=big p=68947 g=119 read=998 write=45.3 wall=5.2 finish=stop think=0 kind=answer turn=23 ok=True t=12:37:30
+who=big p=69091 g=30 read=192 write=72.0 wall=0.6 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:37:31
+who=big p=71653 g=69 read=810 write=57.5 wall=4.4 finish=stop think=0 kind=answer turn=24 ok=True t=12:37:35
+who=big p=71747 g=30 read=207 write=72.3 wall=0.6 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:37:36
+who=big p=74306 g=78 read=807 write=59.5 wall=4.5 finish=stop think=0 kind=answer turn=25 ok=True t=12:37:41
+who=big p=74410 g=10 read=201 write=60.7 wall=0.4 finish=stop think=0 kind=recall turn=25 ok=True t=12:37:41
+who=chat2 p=6640 g=1912 read=764 write=30.9 wall=82.0 finish=stop think=4662 kind=story ok=True t=12:37:49
+who=big p=7407 g=29 read=937 write=7.1 wall=12.0 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:37:53
+who=chat2 p=6732 g=46 read=918 write=11.9 wall=11.2 finish=tool_calls think=0 kind=tool ok=True t=12:38:00
+who=chat2 p=6795 g=36 read=23 write=51.6 wall=1.5 finish=stop think=20 kind=sum ok=True t=12:38:02
+who=big p=9983 g=157 read=730 write=16.5 wall=16.4 finish=stop think=77 kind=answer turn=1 ok=True t=12:38:09
+who=big p=10132 g=29 read=159 write=62.4 wall=1.4 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:38:11
+who=chat1 p=3358 g=1068 read=874 write=21.2 wall=54.3 finish=stop think=2404 kind=story ok=True t=12:38:15
+who=chat1 p=1108 g=49 read=821 write=86.4 wall=1.9 finish=tool_calls think=9 kind=tool ok=True t=12:38:17
+who=big p=12686 g=116 read=1006 write=24.0 wall=7.4 finish=stop think=54 kind=answer turn=2 ok=True t=12:38:18
+who=chat1 p=1172 g=30 read=83 write=22.9 wall=2.1 finish=stop think=5 kind=sum ok=True t=12:38:19
+who=big p=12803 g=29 read=122 write=16.5 wall=2.8 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:38:21
+who=big p=15363 g=64 read=738 write=54.2 wall=4.6 finish=stop think=0 kind=answer turn=3 ok=True t=12:38:26
+who=big p=15451 g=29 read=40 write=52.9 wall=1.2 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:38:27
+who=big p=18012 g=90 read=900 write=40.5 wall=5.1 finish=stop think=0 kind=answer turn=4 ok=True t=12:38:32
+who=big p=18126 g=29 read=168 write=39.0 wall=0.9 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:38:33
+who=big p=20685 g=126 read=943 write=40.2 wall=5.9 finish=stop think=0 kind=answer turn=5 ok=True t=12:38:39
+who=big p=20837 g=28 read=166 write=65.0 wall=0.6 finish=stop think=49 kind=recall turn=5 ok=True t=12:38:39
+who=big p=20870 g=29 read=133 write=67.6 wall=0.7 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:38:40
+who=big p=23430 g=61 read=788 write=50.2 wall=4.5 finish=stop think=0 kind=answer turn=6 ok=True t=12:38:44
+who=big p=23515 g=29 read=59 write=69.1 wall=0.9 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:38:45
+who=big p=26072 g=91 read=925 write=61.4 wall=4.2 finish=stop think=0 kind=answer turn=7 ok=True t=12:38:50
+who=big p=26187 g=29 read=41 write=71.4 wall=1.0 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:38:51
+who=big p=28750 g=84 read=946 write=54.4 wall=4.3 finish=stop think=0 kind=answer turn=8 ok=True t=12:38:55
+who=big p=28858 g=29 read=35 write=89.7 wall=1.1 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:38:56
+who=chat1 p=1011 g=1450 read=740 write=36.6 wall=41.0 finish=stop think=3264 kind=story ok=True t=12:39:00
+who=chat1 p=3454 g=49 read=884 write=68.9 wall=4.6 finish=tool_calls think=9 kind=tool ok=True t=12:39:05
+who=chat1 p=3518 g=54 read=217 write=54.9 wall=1.3 finish=stop think=28 kind=sum ok=True t=12:39:06
+who=big p=31416 g=121 read=804 write=11.0 wall=14.2 finish=stop think=0 kind=answer turn=9 ok=True t=12:39:10
+who=big p=31562 g=30 read=126 write=3.5 wall=8.9 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:39:19
+who=chat2 p=6631 g=2089 read=423 write=50.9 wall=81.0 finish=stop think=5097 kind=story ok=True t=12:39:23
+who=chat2 p=1111 g=49 read=795 write=79.2 wall=2.0 finish=tool_calls think=9 kind=tool ok=True t=12:39:25
+who=big p=34117 g=77 read=883 write=21.5 wall=6.5 finish=stop think=0 kind=answer turn=10 ok=True t=12:39:25
+who=big p=34220 g=28 read=223 write=45.6 wall=0.8 finish=stop think=49 kind=recall turn=10 ok=True t=12:39:26
+who=chat2 p=1175 g=54 read=240 write=32.4 wall=2.0 finish=stop think=28 kind=sum ok=True t=12:39:27
+who=big p=34254 g=30 read=123 write=20.6 wall=1.8 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:39:28
+who=big p=36810 g=109 read=956 write=47.7 wall=5.0 finish=stop think=0 kind=answer turn=11 ok=True t=12:39:33
+who=big p=36944 g=30 read=232 write=72.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:39:34
+who=big p=39500 g=86 read=887 write=62.2 wall=4.3 finish=stop think=0 kind=answer turn=12 ok=True t=12:39:38
+who=big p=39611 g=30 read=216 write=90.3 wall=0.5 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:39:38
+who=big p=42172 g=71 read=854 write=56.4 wall=4.3 finish=stop think=0 kind=answer turn=13 ok=True t=12:39:43
+who=big p=42268 g=30 read=212 write=62.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:39:43
+who=big p=44827 g=72 read=858 write=63.3 wall=4.2 finish=stop think=0 kind=answer turn=14 ok=True t=12:39:47
+who=big p=44924 g=30 read=208 write=64.5 wall=0.6 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:39:48
+who=big p=47482 g=68 read=852 write=58.5 wall=4.2 finish=stop think=0 kind=answer turn=15 ok=True t=12:39:52
+who=big p=47576 g=28 read=205 write=56.6 wall=0.7 finish=stop think=49 kind=recall turn=15 ok=True t=12:39:53
+who=big p=47610 g=30 read=44 write=60.2 wall=1.3 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:39:54
+who=chat1 p=3357 g=1434 read=943 write=30.2 wall=51.0 finish=stop think=3028 kind=story ok=True t=12:39:57
+who=chat1 p=6748 g=46 read=858 write=63.9 wall=8.6 finish=tool_calls think=0 kind=tool ok=True t=12:40:06
+who=big p=50167 g=76 read=976 write=8.0 wall=12.2 finish=stop think=0 kind=answer turn=16 ok=True t=12:40:06
+who=big p=50268 g=30 read=203 write=80.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:40:07
+who=chat1 p=6811 g=48 read=217 write=50.1 wall=1.1 finish=stop think=25 kind=sum ok=True t=12:40:07
+who=big p=52821 g=79 read=5 write=60.8 wall=11.3 finish=stop think=0 kind=answer turn=17 ok=True t=12:40:18
+who=big p=52925 g=30 read=222 write=70.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:40:19
+who=big p=55476 g=108 read=940 write=61.5 wall=4.5 finish=stop think=0 kind=answer turn=18 ok=True t=12:40:23
+who=big p=55609 g=30 read=220 write=65.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:40:24
+who=big p=58170 g=112 read=878 write=47.8 wall=5.3 finish=stop think=0 kind=answer turn=19 ok=True t=12:40:29
+who=big p=58307 g=30 read=166 write=70.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:40:30
+who=big p=60865 g=73 read=776 write=45.6 wall=4.9 finish=stop think=0 kind=answer turn=20 ok=True t=12:40:35
+who=big p=60964 g=9 read=222 write=53.2 wall=0.4 finish=stop think=0 kind=recall turn=20 ok=True t=12:40:35
+who=big p=60998 g=30 read=221 write=47.2 wall=0.8 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:40:36
+who=big p=63556 g=107 read=839 write=21.6 wall=8.0 finish=stop think=0 kind=answer turn=21 ok=True t=12:40:44
+who=big p=63688 g=30 read=224 write=52.3 wall=0.8 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:40:45
+who=chat2 p=1014 g=2091 read=281 write=38.6 wall=81.6 finish=stop think=5254 kind=story ok=True t=12:40:48
+who=chat2 p=6737 g=46 read=962 write=5.4 wall=15.6 finish=tool_calls think=0 kind=tool ok=True t=12:41:04
+who=chat2 p=6801 g=30 read=24 write=7.6 wall=5.2 finish=stop think=5 kind=sum ok=True t=12:41:09
+who=chat1 p=6647 g=1586 read=1005 write=24.6 wall=74.2 finish=stop think=3231 kind=story ok=True t=12:41:21
+who=chat1 p=6744 g=46 read=1046 write=63.5 wall=23.8 finish=tool_calls think=0 kind=tool ok=True t=12:41:45
+who=big p=66248 g=84 read=1028 write=5.6 wall=61.0 finish=stop think=0 kind=answer turn=22 ok=True t=12:41:46
+who=chat1 p=6808 g=54 read=239 write=52.0 wall=1.1 finish=stop think=28 kind=sum ok=True t=12:41:46
+who=big p=66357 g=30 read=211 write=4.1 wall=7.5 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:41:53
+who=big p=68909 g=65 read=887 write=52.5 wall=4.2 finish=stop think=0 kind=answer turn=23 ok=True t=12:41:57
+who=big p=68999 g=30 read=211 write=60.3 wall=0.7 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:41:58
+who=big p=71557 g=91 read=884 write=51.5 wall=4.7 finish=stop think=0 kind=answer turn=24 ok=True t=12:42:03
+who=big p=71673 g=30 read=211 write=45.4 wall=0.9 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:42:04
+who=big p=74237 g=103 read=878 write=41.0 wall=5.5 finish=stop think=0 kind=answer turn=25 ok=True t=12:42:09
+who=big p=74366 g=28 read=208 write=38.3 wall=0.9 finish=stop think=45 kind=recall turn=25 ok=True t=12:42:10
+who=big p=7406 g=29 read=888 write=42.0 wall=9.1 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:42:19
+who=big p=9978 g=82 read=813 write=66.2 wall=4.4 finish=stop think=40 kind=answer turn=1 ok=True t=12:42:24
+who=big p=10067 g=29 read=356 write=40.9 wall=1.0 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:42:25
+who=big p=12625 g=82 read=824 write=52.2 wall=4.7 finish=stop think=0 kind=answer turn=2 ok=True t=12:42:29
+who=big p=12731 g=29 read=38 write=42.4 wall=1.3 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:42:31
+who=big p=15290 g=94 read=845 write=48.7 wall=5.0 finish=stop think=0 kind=answer turn=3 ok=True t=12:42:36
+who=big p=15408 g=29 read=39 write=69.5 wall=1.1 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:42:37
+who=big p=17968 g=126 read=963 write=22.8 wall=8.2 finish=stop think=0 kind=answer turn=4 ok=True t=12:42:45
+who=big p=18118 g=29 read=36 write=57.2 wall=1.2 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:42:46
+who=chat2 p=6640 g=2103 read=654 write=39.0 wall=99.6 finish=stop think=4927 kind=story ok=True t=12:42:49
+who=chat2 p=3456 g=46 read=885 write=15.6 wall=7.0 finish=tool_calls think=0 kind=tool ok=True t=12:42:56
+who=chat2 p=3520 g=30 read=236 write=62.7 wall=0.6 finish=stop think=5 kind=sum ok=True t=12:42:56
+who=big p=20680 g=129 read=862 write=21.9 wall=15.5 finish=stop think=0 kind=answer turn=5 ok=True t=12:43:02
+who=big p=20835 g=28 read=43 write=66.1 wall=9.4 finish=stop think=47 kind=recall turn=5 ok=True t=12:43:11
+who=big p=20869 g=29 read=110 write=41.6 wall=1.1 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:43:12
+who=chat1 p=6647 g=2089 read=436 write=37.6 wall=89.0 finish=stop think=5028 kind=story ok=True t=12:43:15
+who=chat1 p=6739 g=46 read=1073 write=65.2 wall=7.0 finish=tool_calls think=0 kind=tool ok=True t=12:43:22
+who=big p=23427 g=81 read=830 write=10.5 wall=10.8 finish=stop think=0 kind=answer turn=6 ok=True t=12:43:23
+who=chat1 p=6802 g=48 read=244 write=35.2 wall=1.5 finish=stop think=25 kind=sum ok=True t=12:43:24
+who=big p=23532 g=29 read=61 write=3.2 wall=9.4 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:43:32
+who=big p=26087 g=110 read=1049 write=55.9 wall=4.4 finish=stop think=0 kind=answer turn=7 ok=True t=12:43:37
+who=big p=26221 g=29 read=38 write=63.4 wall=1.1 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:43:38
+who=big p=28786 g=89 read=794 write=47.0 wall=5.1 finish=stop think=0 kind=answer turn=8 ok=True t=12:43:43
+who=big p=28899 g=29 read=40 write=76.3 wall=1.0 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:43:44
+who=big p=31453 g=137 read=798 write=57.3 wall=5.6 finish=stop think=0 kind=answer turn=9 ok=True t=12:43:50
+who=big p=31615 g=30 read=35 write=72.9 wall=1.2 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:43:51
+who=big p=34172 g=77 read=964 write=50.0 wall=4.2 finish=stop think=0 kind=answer turn=10 ok=True t=12:43:55
+who=big p=34275 g=10 read=200 write=68.1 wall=0.3 finish=stop think=0 kind=recall turn=10 ok=True t=12:43:55
+who=big p=34310 g=30 read=206 write=66.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:43:56
+who=big p=36872 g=71 read=803 write=52.9 wall=4.5 finish=stop think=0 kind=answer turn=11 ok=True t=12:44:00
+who=big p=36968 g=30 read=206 write=50.3 wall=0.8 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:44:01
+who=big p=39528 g=83 read=808 write=51.0 wall=4.8 finish=stop think=0 kind=answer turn=12 ok=True t=12:44:06
+who=big p=39636 g=30 read=208 write=5.7 wall=5.4 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:44:11
+who=chat2 p=3359 g=2094 read=407 write=46.7 wall=79.3 finish=stop think=4820 kind=story ok=True t=12:44:15
+who=big p=42195 g=99 read=972 write=17.5 wall=8.3 finish=stop think=0 kind=answer turn=13 ok=True t=12:44:20
+who=chat2 p=3454 g=49 read=948 write=56.1 wall=4.5 finish=tool_calls think=9 kind=tool ok=True t=12:44:20
+who=big p=42319 g=30 read=214 write=42.8 wall=0.9 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:44:21
+who=chat2 p=3517 g=27 read=226 write=10.0 wall=3.0 finish=stop think=5 kind=sum ok=True t=12:44:23
+who=big p=44878 g=74 read=1 write=65.3 wall=8.3 finish=stop think=0 kind=answer turn=14 ok=True t=12:44:29
+who=big p=44977 g=30 read=236 write=72.1 wall=0.6 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:44:30
+who=chat1 p=6638 g=1676 read=788 write=27.6 wall=69.2 finish=stop think=3507 kind=story ok=True t=12:44:33
+who=chat1 p=6744 g=46 read=909 write=60.1 wall=8.2 finish=tool_calls think=0 kind=tool ok=True t=12:44:41
+who=big p=47537 g=95 read=919 write=10.5 wall=11.9 finish=stop think=0 kind=answer turn=15 ok=True t=12:44:41
+who=big p=47658 g=10 read=203 write=71.1 wall=0.3 finish=stop think=0 kind=recall turn=15 ok=True t=12:44:42
+who=chat1 p=6807 g=49 read=222 write=47.8 wall=1.1 finish=stop think=25 kind=sum ok=True t=12:44:42
+who=big p=47693 g=30 read=206 write=3.8 wall=8.0 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:44:50
+who=big p=50252 g=110 read=917 write=42.9 wall=5.4 finish=stop think=0 kind=answer turn=16 ok=True t=12:44:55
+who=big p=50387 g=30 read=222 write=60.5 wall=0.7 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:44:56
+who=big p=52946 g=107 read=913 write=51.0 wall=4.9 finish=stop think=0 kind=answer turn=17 ok=True t=12:45:01
+who=big p=53078 g=30 read=224 write=62.1 wall=0.7 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:45:01
+who=big p=55641 g=64 read=896 write=46.0 wall=4.3 finish=stop think=0 kind=answer turn=18 ok=True t=12:45:06
+who=big p=55730 g=30 read=221 write=63.3 wall=0.6 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:45:06
+who=big p=58292 g=146 read=904 write=52.0 wall=5.7 finish=stop think=0 kind=answer turn=19 ok=True t=12:45:12
+who=big p=58463 g=30 read=219 write=62.5 wall=0.6 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:45:13
+who=big p=61022 g=65 read=895 write=52.7 wall=4.1 finish=stop think=0 kind=answer turn=20 ok=True t=12:45:17
+who=big p=61113 g=10 read=216 write=60.9 wall=0.3 finish=stop think=0 kind=recall turn=20 ok=True t=12:45:17
+who=big p=61148 g=30 read=218 write=62.6 wall=0.7 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:45:18
+who=chat1 p=6644 g=1372 read=900 write=38.8 wall=42.8 finish=stop think=2799 kind=story ok=True t=12:45:25
+who=big p=63707 g=174 read=824 write=31.2 wall=8.7 finish=stop think=0 kind=answer turn=21 ok=True t=12:45:27
+who=big p=63906 g=30 read=206 write=67.1 wall=0.6 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:45:27
+who=chat1 p=1110 g=49 read=743 write=16.1 wall=4.6 finish=tool_calls think=9 kind=tool ok=True t=12:45:29
+who=chat1 p=1174 g=30 read=73 write=54.6 wall=2.0 finish=stop think=5 kind=sum ok=True t=12:45:31
+who=chat2 p=3353 g=2084 read=939 write=60.5 wall=71.1 finish=stop think=5201 kind=story ok=True t=12:45:34
+who=chat2 p=3453 g=46 read=850 write=75.4 wall=4.7 finish=tool_calls think=0 kind=tool ok=True t=12:45:39
+who=big p=66461 g=158 read=6 write=16.7 wall=12.3 finish=stop think=0 kind=answer turn=22 ok=True t=12:45:39
+who=chat2 p=3516 g=48 read=232 write=63.0 wall=0.9 finish=stop think=25 kind=sum ok=True t=12:45:40
+who=big p=66644 g=30 read=210 write=8.1 wall=3.9 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:45:43
+who=big p=69198 g=155 read=928 write=57.2 wall=5.5 finish=stop think=0 kind=answer turn=23 ok=True t=12:45:49
+who=big p=69378 g=30 read=206 write=62.9 wall=0.7 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:45:50
+who=big p=71932 g=130 read=849 write=46.2 wall=5.9 finish=stop think=0 kind=answer turn=24 ok=True t=12:45:55
+who=big p=72087 g=30 read=201 write=55.2 wall=0.7 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:45:56
+who=big p=74642 g=86 read=841 write=35.8 wall=5.5 finish=stop think=0 kind=answer turn=25 ok=True t=12:46:02
+who=big p=74754 g=10 read=202 write=42.3 wall=0.4 finish=stop think=0 kind=recall turn=25 ok=True t=12:46:02
+who=big p=7405 g=29 read=1011 write=43.4 wall=8.0 finish=tool_calls think=0 kind=tool turn=1 ok=True t=12:46:10
+who=big p=9979 g=120 read=942 write=47.0 wall=5.3 finish=stop think=52 kind=answer turn=1 ok=True t=12:46:15
+who=big p=10105 g=29 read=424 write=40.2 wall=1.1 finish=tool_calls think=0 kind=tool turn=2 ok=True t=12:46:16
+who=chat1 p=1013 g=1412 read=801 write=29.3 wall=49.4 finish=stop think=3980 kind=story ok=True t=12:46:21
+who=big p=12664 g=117 read=640 write=14.9 wall=11.8 finish=stop think=40 kind=answer turn=2 ok=True t=12:46:28
+who=chat1 p=6749 g=46 read=942 write=22.2 wall=9.3 finish=tool_calls think=0 kind=tool ok=True t=12:46:30
+who=big p=12787 g=29 read=60 write=18.1 wall=3.7 finish=tool_calls think=0 kind=tool turn=3 ok=True t=12:46:32
+who=chat1 p=6813 g=30 read=22 write=9.2 wall=4.4 finish=stop think=5 kind=sum ok=True t=12:46:35
+who=chat2 p=3352 g=1494 read=990 write=28.9 wall=55.1 finish=stop think=3194 kind=story ok=True t=12:46:35
+who=chat2 p=3450 g=46 read=842 write=15.3 wall=13.7 finish=tool_calls think=0 kind=tool ok=True t=12:46:48
+who=chat2 p=3514 g=54 read=177 write=20.7 wall=2.8 finish=stop think=28 kind=sum ok=True t=12:46:51
+who=big p=15343 g=111 read=970 write=20.0 wall=24.9 finish=stop think=0 kind=answer turn=3 ok=True t=12:46:57
+who=big p=15478 g=29 read=170 write=67.5 wall=0.6 finish=tool_calls think=0 kind=tool turn=4 ok=True t=12:46:57
+who=big p=18029 g=113 read=797 write=55.3 wall=5.2 finish=stop think=0 kind=answer turn=4 ok=True t=12:47:03
+who=big p=18166 g=29 read=173 write=63.4 wall=0.6 finish=tool_calls think=0 kind=tool turn=5 ok=True t=12:47:03
+who=big p=20724 g=144 read=898 write=53.7 wall=5.5 finish=stop think=0 kind=answer turn=5 ok=True t=12:47:09
+who=big p=20894 g=29 read=156 write=38.5 wall=1.0 finish=stop think=48 kind=recall turn=5 ok=True t=12:47:10
+who=big p=20928 g=29 read=43 write=63.6 wall=1.3 finish=tool_calls think=0 kind=tool turn=6 ok=True t=12:47:11
+who=big p=23482 g=158 read=816 write=50.7 wall=6.3 finish=stop think=0 kind=answer turn=6 ok=True t=12:47:17
+who=big p=23664 g=29 read=143 write=54.4 wall=0.8 finish=tool_calls think=0 kind=tool turn=7 ok=True t=12:47:18
+who=big p=26221 g=103 read=720 write=48.3 wall=5.7 finish=stop think=0 kind=answer turn=7 ok=True t=12:47:24
+who=big p=26348 g=29 read=32 write=50.8 wall=1.4 finish=tool_calls think=0 kind=tool turn=8 ok=True t=12:47:25
+who=chat2 p=3353 g=1284 read=833 write=38.6 wall=37.4 finish=stop think=2537 kind=story ok=True t=12:47:29
+who=chat2 p=3458 g=46 read=891 write=50.5 wall=4.8 finish=tool_calls think=0 kind=tool ok=True t=12:47:33
+who=big p=28911 g=130 read=1015 write=19.2 wall=9.3 finish=stop think=0 kind=answer turn=8 ok=True t=12:47:34
+who=chat2 p=3522 g=42 read=246 write=33.4 wall=1.4 finish=stop think=23 kind=sum ok=True t=12:47:35
+who=big p=29065 g=29 read=148 write=7.9 wall=3.9 finish=tool_calls think=0 kind=tool turn=9 ok=True t=12:47:38
+who=big p=31622 g=90 read=807 write=8.5 wall=13.7 finish=stop think=0 kind=answer turn=9 ok=True t=12:47:52
+who=big p=31737 g=30 read=113 write=71.4 wall=0.7 finish=tool_calls think=0 kind=tool turn=10 ok=True t=12:47:53
+who=chat1 p=6652 g=2084 read=431 write=40.2 wall=80.9 finish=stop think=4716 kind=story ok=True t=12:47:55
+who=chat1 p=3458 g=49 read=966 write=16.3 wall=6.9 finish=tool_calls think=9 kind=tool ok=True t=12:48:02
+who=chat1 p=3522 g=52 read=231 write=66.2 wall=1.1 finish=stop think=26 kind=sum ok=True t=12:48:03
+who=big p=34294 g=149 read=960 write=21.6 wall=16.2 finish=stop think=0 kind=answer turn=10 ok=True t=12:48:09
+who=big p=34469 g=10 read=213 write=63.8 wall=0.3 finish=stop think=0 kind=recall turn=10 ok=True t=12:48:09
+who=big p=34504 g=30 read=220 write=66.1 wall=0.6 finish=tool_calls think=0 kind=tool turn=11 ok=True t=12:48:10
+who=big p=37067 g=126 read=899 write=51.5 wall=5.3 finish=stop think=0 kind=answer turn=11 ok=True t=12:48:15
+who=big p=37218 g=30 read=220 write=56.0 wall=0.7 finish=tool_calls think=0 kind=tool turn=12 ok=True t=12:48:16
+who=big p=39775 g=180 read=889 write=53.0 wall=6.3 finish=stop think=0 kind=answer turn=12 ok=True t=12:48:22
+who=big p=39980 g=30 read=211 write=57.2 wall=0.7 finish=tool_calls think=0 kind=tool turn=13 ok=True t=12:48:23
+who=big p=42541 g=166 read=891 write=54.3 wall=5.9 finish=stop think=0 kind=answer turn=13 ok=True t=12:48:29
+who=big p=42732 g=30 read=214 write=53.8 wall=0.7 finish=tool_calls think=0 kind=tool turn=14 ok=True t=12:48:30
+who=big p=45295 g=99 read=783 write=51.5 wall=5.2 finish=stop think=0 kind=answer turn=14 ok=True t=12:48:35
+who=big p=45419 g=30 read=188 write=64.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=15 ok=True t=12:48:35
+who=chat1 p=3361 g=1365 read=862 write=36.5 wall=41.3 finish=stop think=3712 kind=story ok=True t=12:48:45
+who=chat2 p=3361 g=2081 read=559 write=35.5 wall=73.9 finish=stop think=4701 kind=story ok=True t=12:48:49
+who=chat1 p=6741 g=46 read=1053 write=14.9 wall=9.6 finish=tool_calls think=0 kind=tool ok=True t=12:48:54
+who=big p=47978 g=137 read=742 write=8.6 wall=19.5 finish=stop think=0 kind=answer turn=15 ok=True t=12:48:55
+who=big p=48141 g=10 read=220 write=52.4 wall=0.4 finish=stop think=0 kind=recall turn=15 ok=True t=12:48:55
+who=chat2 p=3458 g=46 read=1080 write=53.7 wall=6.6 finish=tool_calls think=0 kind=tool ok=True t=12:48:55
+who=chat1 p=6805 g=54 read=251 write=37.4 wall=1.7 finish=stop think=28 kind=sum ok=True t=12:48:56
+who=chat2 p=3521 g=48 read=92 write=12.3 wall=4.2 finish=stop think=25 kind=sum ok=True t=12:49:00
+who=big p=48176 g=30 read=7 write=3.2 wall=10.0 finish=tool_calls think=0 kind=tool turn=16 ok=True t=12:49:05
+who=big p=50737 g=96 read=952 write=60.0 wall=4.3 finish=stop think=0 kind=answer turn=16 ok=True t=12:49:10
+who=big p=50858 g=30 read=199 write=80.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=17 ok=True t=12:49:10
+who=big p=53414 g=119 read=790 write=46.9 wall=5.8 finish=stop think=0 kind=answer turn=17 ok=True t=12:49:16
+who=big p=53558 g=30 read=198 write=35.3 wall=1.1 finish=tool_calls think=0 kind=tool turn=18 ok=True t=12:49:17
+who=big p=56119 g=157 read=784 write=37.4 wall=7.5 finish=stop think=0 kind=answer turn=18 ok=True t=12:49:24
+who=big p=56301 g=30 read=201 write=36.5 wall=1.0 finish=tool_calls think=0 kind=tool turn=19 ok=True t=12:49:25
+who=big p=58863 g=151 read=852 write=39.1 wall=6.9 finish=stop think=0 kind=answer turn=19 ok=True t=12:49:32
+who=big p=59039 g=30 read=208 write=47.0 wall=0.8 finish=tool_calls think=0 kind=tool turn=20 ok=True t=12:49:33
+who=chat1 p=6644 g=1544 read=1160 write=41.3 wall=43.2 finish=stop think=3208 kind=story ok=True t=12:49:39
+who=big p=61595 g=145 read=847 write=21.3 wall=9.9 finish=stop think=0 kind=answer turn=20 ok=True t=12:49:43
+who=big p=61766 g=10 read=221 write=67.4 wall=0.3 finish=stop think=0 kind=recall turn=20 ok=True t=12:49:43
+who=chat1 p=3461 g=46 read=984 write=52.7 wall=4.4 finish=tool_calls think=0 kind=tool ok=True t=12:49:44
+who=big p=61801 g=30 read=234 write=71.6 wall=0.6 finish=tool_calls think=0 kind=tool turn=21 ok=True t=12:49:44
+who=chat1 p=3525 g=52 read=252 write=15.5 wall=3.4 finish=stop think=26 kind=sum ok=True t=12:49:47
+who=chat2 p=3357 g=1873 read=1011 write=38.7 wall=53.9 finish=stop think=4716 kind=story ok=True t=12:49:53
+who=chat2 p=6743 g=46 read=1001 write=49.4 wall=7.7 finish=tool_calls think=0 kind=tool ok=True t=12:50:01
+who=big p=64363 g=158 read=898 write=10.8 wall=17.6 finish=stop think=0 kind=answer turn=21 ok=True t=12:50:02
+who=big p=64546 g=30 read=163 write=77.7 wall=0.6 finish=tool_calls think=0 kind=tool turn=22 ok=True t=12:50:02
+who=chat2 p=6806 g=48 read=179 write=12.0 wall=4.1 finish=stop think=25 kind=sum ok=True t=12:50:05
+who=big p=67107 g=101 read=972 write=58.9 wall=48.4 finish=stop think=0 kind=answer turn=22 ok=True t=12:50:51
+who=big p=67233 g=30 read=212 write=60.2 wall=0.7 finish=tool_calls think=0 kind=tool turn=23 ok=True t=12:50:51
+who=big p=69791 g=118 read=860 write=56.5 wall=5.1 finish=stop think=0 kind=answer turn=23 ok=True t=12:50:56
+who=big p=69934 g=30 read=208 write=73.9 wall=0.6 finish=tool_calls think=0 kind=tool turn=24 ok=True t=12:50:57
+who=big p=72495 g=103 read=857 write=37.9 wall=5.7 finish=stop think=0 kind=answer turn=24 ok=True t=12:51:03
+who=big p=72623 g=30 read=207 write=29.2 wall=1.2 finish=tool_calls think=0 kind=tool turn=25 ok=True t=12:51:04
+who=chat1 p=3364 g=1690 read=894 write=22.2 wall=79.8 finish=stop think=3456 kind=story ok=True t=12:51:07
+who=chat1 p=6741 g=49 read=869 write=11.0 wall=12.4 finish=tool_calls think=9 kind=tool ok=True t=12:51:19
+who=chat1 p=6804 g=48 read=56 write=13.6 wall=6.4 finish=stop think=25 kind=sum ok=True t=12:51:26
+who=chat2 p=6642 g=1685 read=972 write=15.8 wall=113.8 finish=stop think=3628 kind=story ok=True t=12:51:59
+who=big p=75180 g=104 read=994 write=11.8 wall=64.5 finish=stop think=0 kind=answer turn=25 ok=True t=12:52:08
+who=big p=75310 g=10 read=229 write=111.0 wall=0.3 finish=stop think=0 kind=recall turn=25 ok=True t=12:52:09
+who=chat1 p=6640 g=2103 read=694 write=177.5 wall=60.2 finish=stop think=4628 kind=story ok=True t=12:52:26
+who=end ok=True stopped_for_hang=False t=12:52:26
