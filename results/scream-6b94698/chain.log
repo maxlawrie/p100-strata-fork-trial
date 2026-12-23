@@ -1,0 +1,28 @@
+21:11:44 power limit: 140.00 W 140.00 W 140.00 W 
+21:11:54 building local/scream-p100:mg-6b94698
+21:13:56 built
+21:14:26 q4e-base: load (local/scream-p100:q35-90f961a), GPU C 48 50 60 
+21:16:00 q4e-base: megla
+21:17:14 q4e-base: bench
+21:18:48 q4e-base: done
+21:21:00 q4e-head: load (local/scream-p100:q4e-6b94698), GPU C 47 47 60 
+21:22:24 q4e-head: megla
+21:23:37 q4e-head: bench
+21:25:10 q4e-head: sampled
+21:27:03 q4e-head: code1
+21:29:56 q4e-head: needle
+21:34:20 q4e-head: done
+21:36:52 mg-base: load (local/scream-p100:mg-90f961a, drafter 1), GPU C 47 47 60 
+21:37:39 mg-base: bench
+21:40:17 mg-base: sampled
+21:43:05 mg-base: done
+21:45:17 mg-head: load (local/scream-p100:mg-6b94698, drafter 1), GPU C 47 47 60 
+21:45:54 mg-head: bench
+21:48:03 mg-head: sampled
+21:50:48 mg-head: code1
+21:57:41 mg-head: needle
+22:20:52 mg-head: done
+22:23:14 mg-head-nodraft: load (local/scream-p100:mg-6b94698, drafter 0), GPU C 48 48 60 
+22:23:51 mg-head-nodraft: sampled
+22:25:46 mg-head-nodraft: done
+22:26:42 serving: Up 55 seconds (health: starting) CHAIN-DONE

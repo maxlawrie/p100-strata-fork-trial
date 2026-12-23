@@ -1,0 +1,45 @@
+mg_server: starting /opt/scream/engine-mg/mg --serve --native /models/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf --max-context 262144
+mg_server: muse-glimmer-1.5 on 127.0.0.1:8080, ctx 262144
+mg: exchange card to card (P2P)
+mg: card 0: 9.01 GiB
+mg: card 1: 9.01 GiB
+mg: loaded in 12.3 s (context 262144, chunk 1024, window 2048, rope base 500000, logit scale 0.1961, softcap 20.0)
+mg_server: the engine is ready (READY 262144 stop)
+q4e serve: prompt 153 = 0 reused + 153 read in 521 ms (293.6 tok/s), 4 generated in 62 ms (64.6 tok/s), 3 windows, drafts 0 of 0, length
+mg_server: request: prompt 153 tokens (0 reused, 153 read in 0.5 s), tokenize 2 ms, 4 written in 0.1 s (64.6 tok/s), 0 tool calls, length
+mg serve: back to position 149 (asked 149 of 156)
+q4e serve: prompt 170 = 149 reused + 21 read in 129 ms (163.2 tok/s), 500 generated in 9364 ms (53.4 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 170 tokens (149 reused, 21 read in 0.1 s), tokenize 1 ms, 500 written in 9.4 s (53.4 tok/s), 0 tool calls, length
+mg serve: back to position 169 (asked 169 of 669)
+q4e serve: prompt 170 = 169 reused + 1 read in 19 ms (51.5 tok/s), 500 generated in 9363 ms (53.4 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 170 tokens (169 reused, 1 read in 0.0 s), tokenize 1 ms, 500 written in 9.4 s (53.4 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 669)
+q4e serve: prompt 181 = 151 reused + 30 read in 134 ms (223.3 tok/s), 500 generated in 9367 ms (53.4 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 181 tokens (151 reused, 30 read in 0.1 s), tokenize 1 ms, 500 written in 9.4 s (53.4 tok/s), 0 tool calls, length
+mg serve: back to position 180 (asked 180 of 680)
+q4e serve: prompt 181 = 180 reused + 1 read in 19 ms (51.4 tok/s), 500 generated in 9369 ms (53.4 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 181 tokens (180 reused, 1 read in 0.0 s), tokenize 1 ms, 500 written in 9.4 s (53.4 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 680)
+q4e serve: prompt 170 = 151 reused + 19 read in 129 ms (147.8 tok/s), 500 generated in 9424 ms (53.1 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 170 tokens (151 reused, 19 read in 0.1 s), tokenize 2 ms, 500 written in 9.4 s (53.1 tok/s), 0 tool calls, length
+mg serve: back to position 169 (asked 169 of 669)
+q4e serve: prompt 170 = 169 reused + 1 read in 19 ms (51.6 tok/s), 500 generated in 9427 ms (53.0 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 170 tokens (169 reused, 1 read in 0.0 s), tokenize 1 ms, 500 written in 9.4 s (53.0 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 669)
+q4e serve: prompt 181 = 151 reused + 30 read in 135 ms (222.7 tok/s), 500 generated in 9437 ms (53.0 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 181 tokens (151 reused, 30 read in 0.1 s), tokenize 2 ms, 500 written in 9.4 s (53.0 tok/s), 0 tool calls, length
+mg serve: back to position 180 (asked 180 of 680)
+q4e serve: prompt 181 = 180 reused + 1 read in 19 ms (51.4 tok/s), 500 generated in 9441 ms (53.0 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 181 tokens (180 reused, 1 read in 0.0 s), tokenize 2 ms, 500 written in 9.4 s (53.0 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 680)
+q4e serve: prompt 170 = 151 reused + 19 read in 131 ms (145.2 tok/s), 500 generated in 9463 ms (52.8 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 170 tokens (151 reused, 19 read in 0.1 s), tokenize 1 ms, 500 written in 9.5 s (52.8 tok/s), 0 tool calls, length
+mg serve: back to position 169 (asked 169 of 669)
+q4e serve: prompt 170 = 169 reused + 1 read in 19 ms (51.3 tok/s), 500 generated in 9480 ms (52.7 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 170 tokens (169 reused, 1 read in 0.0 s), tokenize 1 ms, 500 written in 9.5 s (52.7 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 669)
+q4e serve: prompt 181 = 151 reused + 30 read in 137 ms (219.7 tok/s), 500 generated in 9550 ms (52.4 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 181 tokens (151 reused, 30 read in 0.1 s), tokenize 2 ms, 500 written in 9.6 s (52.4 tok/s), 0 tool calls, length
+mg serve: back to position 180 (asked 180 of 680)
+q4e serve: prompt 181 = 180 reused + 1 read in 20 ms (50.7 tok/s), 500 generated in 9888 ms (50.6 tok/s), 499 windows, drafts 0 of 0, length
+mg_server: request: prompt 181 tokens (180 reused, 1 read in 0.0 s), tokenize 2 ms, 500 written in 9.9 s (50.6 tok/s), 0 tool calls, length

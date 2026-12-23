@@ -1,0 +1,8 @@
+15:45:40 power limit: 140.00 W 140.00 W 140.00 W 
+15:48:21 agent: load, GPU C 50 52 60 
+15:49:08 agent: start
+16:16:14 agent: done: mg total    44/44 passed, 1624 s, 0 malformed calls
+16:18:48 soak: load, GPU C 50 50 60 
+16:19:25 soak: start
+17:20:14 soak: done: who=end ok=True stopped_for_hang=False t=17:20:14
+17:21:13 serving: Up 55 seconds (health: starting) CHAIN-DONE

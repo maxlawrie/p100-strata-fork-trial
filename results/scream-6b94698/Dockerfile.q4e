@@ -1,0 +1,15 @@
+# Megla123/Scream-P100 at 6b94698 (23 Dec): q4e only (engine-q4e/build/q4e), built with the repo's own script on CUDA 12.9
+# for sm_60, plus what run.sh and Strata v0.2.9's server need. strata-split-2 is not built (unchanged since 90f961a).
+FROM nvidia/cuda:12.9.1-devel-ubuntu24.04 AS build
+RUN apt-get update && apt-get install -y --no-install-recommends git cmake build-essential ca-certificates python3 binutils \
+    && rm -rf /var/lib/apt/lists/*
+COPY . /opt/scream
+WORKDIR /opt/scream
+RUN bash engine-q4e/build.sh && test -x engine-q4e/build/q4e
+
+FROM nvidia/cuda:12.9.1-runtime-ubuntu24.04
+RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates python3 python3-pip python3-venv curl libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+COPY --from=build /opt/scream /opt/scream
+WORKDIR /opt/scream
+ENTRYPOINT ["/bin/bash"]

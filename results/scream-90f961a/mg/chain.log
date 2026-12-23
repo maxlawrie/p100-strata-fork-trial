@@ -1,0 +1,16 @@
+20:04:00 power limit: 140.00 W 140.00 W 140.00 W 
+20:04:09 mg-draft-low: load (effort low, drafter 1), GPU C 46 50 59 
+20:04:56 mg-draft-low: chat
+20:05:02 mg-draft-low: bench
+20:07:38 mg-draft-low: sampled
+20:10:21 mg-draft-low: needle
+20:34:54 mg-draft-low: code1
+20:41:48 mg-draft-low: done
+20:43:51 mg-nodraft-low: load (effort low, drafter 0), GPU C 47 46 61 
+20:44:28 mg-nodraft-low: sampled
+20:46:22 mg-nodraft-low: done
+20:48:34 mg-draft-high: load (effort high, drafter 1), GPU C 47 46 60 
+20:49:10 mg-draft-high: sampled
+20:50:18 mg-draft-high: code1hi
+21:28:27 mg-draft-high: done
+21:29:23 serving: Up 55 seconds (health: starting) CHAIN-DONE

@@ -1,0 +1,150 @@
+run.sh: Strata's server on http://127.0.0.1:8080 with /data/p18-q4e-four.json (the engine loads in about 5 minutes)
+loading the model (the first start takes a minute or two) ...
+[strata] layer split across GPUs [0, 1] (auto)
+[strata] starting the engine: reading the model's weights ...
+[strata] still starting (20 s) - please wait ...
+[strata] still starting (40 s) - please wait ...
+[strata] still starting (60 s) - please wait ...
+ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 786432 tokens)
+       open http://127.0.0.1:8080/ in a browser to chat; close this window to stop the model
+[strata] thinking: 120 of max 300 tokens, 139.1 tok/s, 1 s
+[strata] thinking: 260 of max 300 tokens, 139.0 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (137.6 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 141 of max 300 tokens, 160.8 tok/s, 1 s
+[strata] thinking: 300 of max 300 tokens, 159.3 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (159.3 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 132 of max 300 tokens, 152.4 tok/s, 1 s
+[strata] answering: 288 of max 300 tokens, 153.8 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (152.3 tok/s) (length, cancel=False)
+[strata] thinking: 128 of max 300 tokens, 146.2 tok/s, 1 s
+[strata] thinking: 292 of max 300 tokens, 155.0 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (154.5 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 114 of max 300 tokens, 130.9 tok/s, 1 s
+[strata] thinking: 254 of max 300 tokens, 135.1 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (133.9 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 142 of max 300 tokens, 163.6 tok/s, 1 s
+[strata] done: 300 tokens in 2 s (161.0 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 139 of max 300 tokens, 157.6 tok/s, 1 s
+[strata] thinking: 282 of max 300 tokens, 149.5 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (150.4 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 130 of max 300 tokens, 149.8 tok/s, 1 s
+[strata] thinking: 268 of max 300 tokens, 143.1 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (143.5 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 136 of max 300 tokens, 153.7 tok/s, 1 s
+[strata] thinking: 287 of max 300 tokens, 151.9 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (153.6 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 126 of max 300 tokens, 144.5 tok/s, 1 s
+[strata] thinking: 270 of max 300 tokens, 143.7 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (142.5 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 130 of max 300 tokens, 147.0 tok/s, 1 s
+[strata] thinking: 278 of max 300 tokens, 147.0 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (148.7 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 140 of max 300 tokens, 161.4 tok/s, 1 s
+[strata] thinking: 277 of max 300 tokens, 147.4 tok/s, 2 s
+[strata] done: 300 tokens in 2 s (147.6 tok/s) (length, cancel=False)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] answering: 70 of max 1600 tokens, 263.3 tok/s, 1 s
+[strata] answering: 422 of max 1600 tokens, 326.1 tok/s, 2 s
+[strata] answering: 696 of max 1600 tokens, 300.2 tok/s, 3 s
+[strata] answering: 1008 of max 1600 tokens, 301.5 tok/s, 4 s
+[strata] done: 1204 tokens in 5 s (305.2 tok/s) (stop, cancel=False)
+[strata] answering: 326 of max 1600 tokens, 321.2 tok/s, 1 s
+[strata] answering: 600 of max 1600 tokens, 294.3 tok/s, 2 s
+[strata] answering: 929 of max 1600 tokens, 302.7 tok/s, 3 s
+[strata] done: 1204 tokens in 4 s (304.8 tok/s) (stop, cancel=False)
+[strata] answering: 326 of max 1600 tokens, 319.9 tok/s, 1 s
+[strata] answering: 600 of max 1600 tokens, 293.4 tok/s, 2 s
+[strata] answering: 929 of max 1600 tokens, 302.0 tok/s, 3 s
+[strata] done: 1204 tokens in 4 s (304.1 tok/s) (stop, cancel=False)
+[strata] answering: 48 of max 1600 tokens, 192.0 tok/s, 1 s
+[strata] answering: 368 of max 1600 tokens, 285.8 tok/s, 2 s
+[strata] answering: 720 of max 1600 tokens, 309.0 tok/s, 3 s
+[strata] answering: 1056 of max 1600 tokens, 315.0 tok/s, 4 s
+[strata] done: 1226 tokens in 5 s (319.3 tok/s) (stop, cancel=False)
+[strata] answering: 272 of max 1600 tokens, 270.4 tok/s, 1 s
+[strata] answering: 624 of max 1600 tokens, 304.9 tok/s, 2 s
+[strata] answering: 960 of max 1600 tokens, 313.3 tok/s, 3 s
+[strata] done: 1226 tokens in 4 s (318.8 tok/s) (stop, cancel=False)
+[strata] answering: 272 of max 1600 tokens, 270.6 tok/s, 1 s
+[strata] answering: 624 of max 1600 tokens, 304.8 tok/s, 2 s
+[strata] answering: 960 of max 1600 tokens, 312.9 tok/s, 3 s
+[strata] done: 1226 tokens in 4 s (318.4 tok/s) (stop, cancel=False)
+[strata] reading the prompt: 2,048 of 38,844 tokens, 2 s so far
+[strata] reading the prompt: 4,096 of 38,844 tokens, 3 s so far
+[strata] reading the prompt: 6,144 of 38,844 tokens, 4 s so far
+[strata] reading the prompt: 8,192 of 38,844 tokens, 6 s so far
+[strata] reading the prompt: 10,240 of 38,844 tokens, 7 s so far
+[strata] reading the prompt: 12,288 of 38,844 tokens, 8 s so far
+[strata] reading the prompt: 14,336 of 38,844 tokens, 9 s so far
+[strata] reading the prompt: 16,384 of 38,844 tokens, 10 s so far
+[strata] reading the prompt: 18,432 of 38,844 tokens, 12 s so far
+[strata] reading the prompt: 20,480 of 38,844 tokens, 13 s so far
+[strata] reading the prompt: 22,528 of 38,844 tokens, 14 s so far
+[strata] reading the prompt: 24,576 of 38,844 tokens, 15 s so far
+[strata] reading the prompt: 26,624 of 38,844 tokens, 16 s so far
+[strata] reading the prompt: 28,672 of 38,844 tokens, 18 s so far
+[strata] reading the prompt: 30,720 of 38,844 tokens, 19 s so far
+[strata] reading the prompt: 32,768 of 38,844 tokens, 20 s so far
+[strata] reading the prompt: 34,816 of 38,844 tokens, 21 s so far
+[strata] reading the prompt: 36,864 of 38,844 tokens, 23 s so far
+[strata] answering: 69 of max 200 tokens, 138.6 tok/s, 24 s
+[strata] answering: 200 of max 200 tokens, 132.8 tok/s, 25 s
+[strata] done: 200 tokens in 25 s (132.8 tok/s) (length, cancel=False)
+[strata] answering: 104 of max 500 tokens, 130.5 tok/s, 1 s
+[strata] answering: 246 of max 500 tokens, 136.4 tok/s, 2 s
+[strata] answering: 381 of max 500 tokens, 135.7 tok/s, 3 s
+[strata] done: 500 tokens in 4 s (137.5 tok/s) (length, cancel=False)
+[strata] answering: 129 of max 500 tokens, 129.6 tok/s, 1 s
+[strata] answering: 273 of max 500 tokens, 136.7 tok/s, 2 s
+[strata] answering: 409 of max 500 tokens, 136.4 tok/s, 3 s
+[strata] done: 500 tokens in 4 s (137.7 tok/s) (length, cancel=False)
+[strata] answering: 147 of max 500 tokens, 167.5 tok/s, 1 s
+[strata] answering: 321 of max 500 tokens, 170.5 tok/s, 2 s
+[strata] answering: 498 of max 500 tokens, 172.3 tok/s, 3 s
+[strata] done: 500 tokens in 3 s (171.8 tok/s) (length, cancel=False)
+[strata] answering: 165 of max 500 tokens, 167.2 tok/s, 1 s
+[strata] answering: 339 of max 500 tokens, 170.4 tok/s, 2 s
+[strata] done: 500 tokens in 3 s (171.8 tok/s) (length, cancel=False)
+[strata] answering: 118 of max 500 tokens, 133.9 tok/s, 1 s
+[strata] answering: 243 of max 500 tokens, 128.8 tok/s, 2 s
+[strata] answering: 376 of max 500 tokens, 130.0 tok/s, 3 s
+[strata] answering: 499 of max 500 tokens, 128.2 tok/s, 4 s
+[strata] done: 500 tokens in 4 s (128.3 tok/s) (length, cancel=False)
+[strata] answering: 128 of max 500 tokens, 129.2 tok/s, 1 s
+[strata] answering: 262 of max 500 tokens, 131.5 tok/s, 2 s
+[strata] answering: 388 of max 500 tokens, 129.5 tok/s, 3 s
+[strata] done: 500 tokens in 4 s (128.0 tok/s) (length, cancel=False)
+[strata] answering: 136 of max 500 tokens, 155.2 tok/s, 1 s
+[strata] answering: 305 of max 500 tokens, 162.3 tok/s, 2 s
+[strata] answering: 472 of max 500 tokens, 163.5 tok/s, 3 s
+[strata] done: 500 tokens in 3 s (163.9 tok/s) (length, cancel=False)
+[strata] answering: 158 of max 500 tokens, 159.5 tok/s, 1 s
+[strata] answering: 331 of max 500 tokens, 165.2 tok/s, 2 s
+[strata] answering: 494 of max 500 tokens, 164.1 tok/s, 3 s
+[strata] done: 500 tokens in 3 s (164.4 tok/s) (length, cancel=False)
+[strata] answering: 121 of max 500 tokens, 138.1 tok/s, 1 s
+[strata] answering: 252 of max 500 tokens, 134.0 tok/s, 2 s
+[strata] answering: 387 of max 500 tokens, 134.0 tok/s, 3 s
+[strata] done: 500 tokens in 4 s (132.7 tok/s) (length, cancel=False)
+[strata] answering: 134 of max 500 tokens, 135.4 tok/s, 1 s
+[strata] answering: 269 of max 500 tokens, 134.9 tok/s, 2 s
+[strata] answering: 387 of max 500 tokens, 129.1 tok/s, 3 s
+[strata] done: 500 tokens in 4 s (129.2 tok/s) (length, cancel=False)
+[strata] answering: 132 of max 500 tokens, 152.2 tok/s, 1 s
+[strata] answering: 305 of max 500 tokens, 162.1 tok/s, 2 s
+[strata] answering: 471 of max 500 tokens, 162.9 tok/s, 3 s
+[strata] done: 500 tokens in 3 s (163.5 tok/s) (length, cancel=False)
+[strata] answering: 160 of max 500 tokens, 162.3 tok/s, 1 s
+[strata] answering: 327 of max 500 tokens, 164.1 tok/s, 2 s
+[strata] answering: 492 of max 500 tokens, 164.0 tok/s, 3 s
+[strata] done: 500 tokens in 3 s (164.6 tok/s) (length, cancel=False)

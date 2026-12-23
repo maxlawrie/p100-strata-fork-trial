@@ -1,0 +1,1697 @@
+mg_server: starting /opt/scream/engine-mg/mg --serve --native /models/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf --max-context 262144 --mtp /models/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf --spec 7
+mg_server: muse-glimmer-1.5 on 127.0.0.1:8080, ctx 262144
+mg: exchange card to card (P2P)
+mg: card 0: 9.01 GiB
+mg: card 1: 9.01 GiB
+mg: loaded in 11.7 s (context 262144, chunk 1024, window 2048, rope base 500000, logit scale 0.1961, softcap 20.0)
+mg: drafter: card 0: 1.00 GiB
+mg: drafter: card 1: 1.00 GiB
+mg_server: the engine is ready (READY 262144 stop)
+q4e serve: prompt 153 = 0 reused + 153 read in 588 ms (260.3 tok/s), 4 generated in 33 ms (121.8 tok/s), 1 windows, drafts 2 of 2, length
+mg_server: request: prompt 153 tokens (0 reused, 153 read in 0.6 s), tokenize 2 ms, 4 written in 0.0 s (122.0 tok/s), 0 tool calls, length
+mg serve: back to position 41 (asked 41 of 156)
+q4e serve: prompt 3286 = 41 reused + 3245 read in 7997 ms (405.8 tok/s), 97 generated in 598 ms (162.3 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3286 tokens (41 reused, 3245 read in 8.0 s), tokenize 6 ms, 97 written in 0.6 s (162.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3286 tokens parked in RAM in 51 ms (1 parked, 0.2 GiB)
+mg serve: back to position 0 (asked 43 of 3383)
+q4e serve: prompt 6337 = 0 reused + 6337 read in 15640 ms (405.2 tok/s), 80 generated in 511 ms (156.7 tok/s), 11 windows, drafts 69 of 75, stop
+mg_server: request: prompt 6337 tokens (0 reused, 6337 read in 15.6 s), tokenize 15 ms, 80 written in 0.5 s (156.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 6337 tokens parked in RAM in 108 ms (2 parked, 0.6 GiB)
+mg serve: back to position 0 (asked 43 of 6417)
+q4e serve: prompt 3290 = 0 reused + 3290 read in 8298 ms (396.5 tok/s), 97 generated in 602 ms (161.2 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3290 tokens (0 reused, 3290 read in 8.3 s), tokenize 14 ms, 97 written in 0.6 s (161.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3290 tokens parked in RAM in 57 ms (3 parked, 0.8 GiB)
+mg serve: a conversation of 6337 tokens back from RAM in 21 ms (6337 shared)
+q4e serve: prompt 8475 = 6337 reused + 2138 read in 5607 ms (381.3 tok/s), 168 generated in 2161 ms (77.7 tok/s), 64 windows, drafts 103 of 162, stop
+mg_server: request: prompt 8475 tokens (6337 reused, 2138 read in 5.6 s), tokenize 32 ms, 168 written in 2.2 s (77.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 8475 tokens parked in RAM in 109 ms (3 parked, 1.0 GiB)
+mg serve: a conversation of 3290 tokens back from RAM in 18 ms (3290 shared)
+q4e serve: prompt 3391 = 3290 reused + 101 read in 499 ms (202.2 tok/s), 16 generated in 175 ms (91.4 tok/s), 5 windows, drafts 11 of 17, stop
+mg_server: request: prompt 3391 tokens (3290 reused, 101 read in 0.5 s), tokenize 9 ms, 16 written in 0.2 s (91.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3391 tokens parked in RAM in 54 ms (3 parked, 1.2 GiB)
+mg serve: a conversation of 3286 tokens back from RAM in 18 ms (3286 shared)
+q4e serve: prompt 3387 = 3286 reused + 101 read in 504 ms (200.4 tok/s), 21 generated in 172 ms (122.3 tok/s), 5 windows, drafts 15 of 16, stop
+mg_server: request: prompt 3387 tokens (3286 reused, 101 read in 0.5 s), tokenize 9 ms, 21 written in 0.2 s (122.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3387 tokens parked in RAM in 51 ms (3 parked, 1.4 GiB)
+mg serve: a conversation of 3391 tokens back from RAM in 18 ms (2591 shared)
+mg serve: back to position 2591 (asked 2591 of 3391)
+q4e serve: prompt 2845 = 2591 reused + 254 read in 762 ms (333.3 tok/s), 823 generated in 7562 ms (108.8 tok/s), 205 windows, drafts 618 of 787, stop
+mg_server: request: prompt 2845 tokens (2591 reused, 254 read in 0.8 s), tokenize 7 ms, 823 written in 7.6 s (108.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2845 tokens parked in RAM in 3 ms (3 parked, 1.2 GiB)
+mg serve: a conversation of 8475 tokens back from RAM in 23 ms (8475 shared)
+q4e serve: prompt 8511 = 8475 reused + 36 read in 263 ms (137.1 tok/s), 76 generated in 501 ms (151.7 tok/s), 11 windows, drafts 65 of 68, stop
+mg_server: request: prompt 8511 tokens (8475 reused, 36 read in 0.3 s), tokenize 17 ms, 76 written in 0.5 s (151.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 8511 tokens parked in RAM in 9 ms (3 parked, 1.4 GiB)
+mg serve: back to position 0 (asked 43 of 8587)
+q4e serve: prompt 5822 = 0 reused + 5822 read in 14552 ms (400.1 tok/s), 97 generated in 618 ms (157.0 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5822 tokens (0 reused, 5822 read in 14.6 s), tokenize 22 ms, 97 written in 0.6 s (157.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5822 tokens parked in RAM in 112 ms (4 parked, 1.7 GiB)
+mg serve: a conversation of 3387 tokens back from RAM in 18 ms (2587 shared)
+mg serve: back to position 2587 (asked 2587 of 3387)
+q4e serve: prompt 2841 = 2587 reused + 254 read in 769 ms (330.1 tok/s), 1402 generated in 11568 ms (121.2 tok/s), 300 windows, drafts 1101 of 1271, stop
+mg_server: request: prompt 2841 tokens (2587 reused, 254 read in 0.8 s), tokenize 12 ms, 1402 written in 11.6 s (121.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2841 tokens parked in RAM in 3 ms (4 parked, 1.5 GiB)
+mg serve: a conversation of 8511 tokens back from RAM in 23 ms (8511 shared)
+q4e serve: prompt 10632 = 8511 reused + 2121 read in 5670 ms (374.1 tok/s), 58 generated in 638 ms (90.9 tok/s), 16 windows, drafts 42 of 65, stop
+mg_server: request: prompt 10632 tokens (8511 reused, 2121 read in 5.7 s), tokenize 30 ms, 58 written in 0.6 s (90.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 10632 tokens parked in RAM in 11 ms (4 parked, 1.6 GiB)
+mg serve: a conversation of 5822 tokens back from RAM in 21 ms (5822 shared)
+q4e serve: prompt 5922 = 5822 reused + 100 read in 418 ms (239.2 tok/s), 23 generated in 272 ms (84.4 tok/s), 8 windows, drafts 15 of 22, stop
+mg_server: request: prompt 5922 tokens (5822 reused, 100 read in 0.4 s), tokenize 11 ms, 23 written in 0.3 s (84.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5922 tokens parked in RAM in 66 ms (4 parked, 1.8 GiB)
+mg serve: a conversation of 10632 tokens back from RAM in 25 ms (10632 shared)
+q4e serve: prompt 10668 = 10632 reused + 36 read in 269 ms (133.9 tok/s), 76 generated in 495 ms (153.7 tok/s), 10 windows, drafts 66 of 70, stop
+mg_server: request: prompt 10668 tokens (10632 reused, 36 read in 0.3 s), tokenize 42 ms, 76 written in 0.5 s (153.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 10668 tokens parked in RAM in 11 ms (4 parked, 1.8 GiB)
+mg serve: back to position 0 (asked 43 of 10744)
+q4e serve: prompt 5827 = 0 reused + 5827 read in 16157 ms (360.6 tok/s), 97 generated in 647 ms (150.0 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5827 tokens (0 reused, 5827 read in 16.2 s), tokenize 22 ms, 97 written in 0.6 s (150.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5827 tokens parked in RAM in 104 ms (5 parked, 2.1 GiB)
+mg serve: a conversation of 10668 tokens back from RAM in 25 ms (10668 shared)
+q4e serve: prompt 12788 = 10668 reused + 2120 read in 7814 ms (271.3 tok/s), 27 generated in 247 ms (109.4 tok/s), 5 windows, drafts 22 of 29, stop
+mg_server: request: prompt 12788 tokens (10668 reused, 2120 read in 7.8 s), tokenize 21 ms, 27 written in 0.2 s (109.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 12788 tokens parked in RAM in 13 ms (5 parked, 2.1 GiB)
+mg serve: a conversation of 5922 tokens back from RAM in 21 ms (5123 shared)
+mg serve: back to position 5123 (asked 5123 of 5922)
+q4e serve: prompt 5375 = 5123 reused + 252 read in 997 ms (252.9 tok/s), 927 generated in 11040 ms (84.0 tok/s), 232 windows, drafts 694 of 866, stop
+mg_server: request: prompt 5375 tokens (5123 reused, 252 read in 1.0 s), tokenize 19 ms, 927 written in 11.0 s (84.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5375 tokens parked in RAM in 6 ms (5 parked, 1.9 GiB)
+mg serve: a conversation of 5827 tokens back from RAM in 21 ms (5827 shared)
+q4e serve: prompt 5928 = 5827 reused + 101 read in 622 ms (162.4 tok/s), 25 generated in 349 ms (71.7 tok/s), 7 windows, drafts 18 of 27, stop
+mg_server: request: prompt 5928 tokens (5827 reused, 101 read in 0.6 s), tokenize 25 ms, 25 written in 0.3 s (71.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5928 tokens parked in RAM in 6 ms (5 parked, 2.1 GiB)
+mg serve: back to position 0 (asked 65 of 5953)
+q4e serve: prompt 5820 = 0 reused + 5820 read in 25176 ms (231.2 tok/s), 97 generated in 716 ms (135.5 tok/s), 13 windows, drafts 84 of 90, stop
+mg_server: request: prompt 5820 tokens (0 reused, 5820 read in 25.2 s), tokenize 13 ms, 97 written in 0.7 s (135.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5820 tokens parked in RAM in 105 ms (6 parked, 2.4 GiB)
+mg serve: a conversation of 12788 tokens back from RAM in 27 ms (12788 shared)
+q4e serve: prompt 12824 = 12788 reused + 36 read in 305 ms (118.1 tok/s), 76 generated in 538 ms (141.2 tok/s), 10 windows, drafts 66 of 70, stop
+mg_server: request: prompt 12824 tokens (12788 reused, 36 read in 0.3 s), tokenize 51 ms, 76 written in 0.5 s (141.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 12824 tokens parked in RAM in 13 ms (6 parked, 2.4 GiB)
+mg serve: a conversation of 5820 tokens back from RAM in 21 ms (5820 shared)
+q4e serve: prompt 5920 = 5820 reused + 100 read in 531 ms (188.2 tok/s), 23 generated in 249 ms (92.5 tok/s), 7 windows, drafts 15 of 17, stop
+mg_server: request: prompt 5920 tokens (5820 reused, 100 read in 0.5 s), tokenize 10 ms, 23 written in 0.2 s (92.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5920 tokens parked in RAM in 107 ms (6 parked, 2.6 GiB)
+mg serve: a conversation of 12824 tokens back from RAM in 27 ms (12824 shared)
+q4e serve: prompt 14940 = 12824 reused + 2116 read in 8116 ms (260.7 tok/s), 16 generated in 147 ms (108.9 tok/s), 3 windows, drafts 13 of 17, stop
+mg_server: request: prompt 14940 tokens (12824 reused, 2116 read in 8.1 s), tokenize 59 ms, 16 written in 0.1 s (108.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 14940 tokens parked in RAM in 15 ms (6 parked, 2.6 GiB)
+mg serve: a conversation of 5920 tokens back from RAM in 21 ms (5121 shared)
+mg serve: back to position 5121 (asked 5121 of 5920)
+q4e serve: prompt 5373 = 5121 reused + 252 read in 1045 ms (241.0 tok/s), 1139 generated in 12253 ms (93.0 tok/s), 254 windows, drafts 885 of 993, stop
+mg_server: request: prompt 5373 tokens (5121 reused, 252 read in 1.0 s), tokenize 19 ms, 1139 written in 12.3 s (93.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5373 tokens parked in RAM in 6 ms (6 parked, 2.4 GiB)
+mg serve: a conversation of 5928 tokens back from RAM in 21 ms (5128 shared)
+mg serve: back to position 5128 (asked 5128 of 5928)
+q4e serve: prompt 5382 = 5128 reused + 254 read in 1281 ms (198.2 tok/s), 862 generated in 11432 ms (75.4 tok/s), 230 windows, drafts 631 of 734, stop
+mg_server: request: prompt 5382 tokens (5128 reused, 254 read in 1.3 s), tokenize 14 ms, 862 written in 11.4 s (75.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5382 tokens parked in RAM in 6 ms (6 parked, 2.2 GiB)
+mg serve: back to position 0 (asked 62 of 6243)
+q4e serve: prompt 3292 = 0 reused + 3292 read in 14497 ms (227.1 tok/s), 97 generated in 869 ms (111.7 tok/s), 15 windows, drafts 82 of 86, stop
+mg_server: request: prompt 3292 tokens (0 reused, 3292 read in 14.5 s), tokenize 9 ms, 97 written in 0.9 s (111.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3292 tokens parked in RAM in 3 ms (7 parked, 2.4 GiB)
+mg serve: a conversation of 14940 tokens back from RAM in 30 ms (14940 shared)
+q4e serve: prompt 14976 = 14940 reused + 36 read in 344 ms (104.7 tok/s), 76 generated in 718 ms (105.8 tok/s), 12 windows, drafts 64 of 70, stop
+mg_server: request: prompt 14976 tokens (14940 reused, 36 read in 0.3 s), tokenize 54 ms, 76 written in 0.7 s (105.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 14976 tokens parked in RAM in 15 ms (7 parked, 2.4 GiB)
+mg serve: back to position 0 (asked 43 of 15052)
+q4e serve: prompt 1432 = 0 reused + 1432 read in 6272 ms (228.3 tok/s), 97 generated in 842 ms (115.2 tok/s), 15 windows, drafts 82 of 86, stop
+mg_server: request: prompt 1432 tokens (0 reused, 1432 read in 6.3 s), tokenize 6 ms, 97 written in 0.8 s (115.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1432 tokens parked in RAM in 60 ms (8 parked, 2.6 GiB)
+mg serve: a conversation of 3292 tokens back from RAM in 18 ms (3292 shared)
+q4e serve: prompt 3393 = 3292 reused + 101 read in 685 ms (147.5 tok/s), 25 generated in 374 ms (66.9 tok/s), 10 windows, drafts 14 of 23, stop
+mg_server: request: prompt 3393 tokens (3292 reused, 101 read in 0.7 s), tokenize 9 ms, 25 written in 0.4 s (66.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3393 tokens parked in RAM in 76 ms (8 parked, 2.8 GiB)
+mg serve: a conversation of 14976 tokens back from RAM in 30 ms (14976 shared)
+q4e serve: prompt 17093 = 14976 reused + 2117 read in 10188 ms (207.8 tok/s), 115 generated in 1982 ms (58.0 tok/s), 52 windows, drafts 63 of 85, stop
+mg_server: request: prompt 17093 tokens (14976 reused, 2117 read in 10.2 s), tokenize 54 ms, 115 written in 2.0 s (58.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 17093 tokens parked in RAM in 67 ms (8 parked, 2.9 GiB)
+mg serve: a conversation of 1432 tokens back from RAM in 9 ms (1432 shared)
+q4e serve: prompt 1533 = 1432 reused + 101 read in 614 ms (164.5 tok/s), 21 generated in 337 ms (62.3 tok/s), 8 windows, drafts 13 of 26, stop
+mg_server: request: prompt 1533 tokens (1432 reused, 101 read in 0.6 s), tokenize 6 ms, 21 written in 0.3 s (62.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1533 tokens parked in RAM in 60 ms (8 parked, 3.0 GiB)
+mg serve: a conversation of 17093 tokens back from RAM in 32 ms (17093 shared)
+q4e serve: prompt 17131 = 17093 reused + 38 read in 351 ms (108.4 tok/s), 64 generated in 748 ms (85.6 tok/s), 14 windows, drafts 50 of 60, stop
+mg_server: request: prompt 17131 tokens (17093 reused, 38 read in 0.4 s), tokenize 62 ms, 64 written in 0.7 s (85.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 17131 tokens parked in RAM in 17 ms (8 parked, 3.0 GiB)
+mg serve: a conversation of 3393 tokens back from RAM in 18 ms (2593 shared)
+mg serve: back to position 2593 (asked 2593 of 3393)
+q4e serve: prompt 2847 = 2593 reused + 254 read in 1203 ms (211.1 tok/s), 844 generated in 10319 ms (81.8 tok/s), 230 windows, drafts 613 of 727, stop
+mg_server: request: prompt 2847 tokens (2593 reused, 254 read in 1.2 s), tokenize 13 ms, 844 written in 10.3 s (81.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2847 tokens parked in RAM in 3 ms (8 parked, 2.8 GiB)
+mg serve: a conversation of 1533 tokens back from RAM in 9 ms (733 shared)
+mg serve: back to position 733 (asked 733 of 1533)
+q4e serve: prompt 987 = 733 reused + 254 read in 2031 ms (125.1 tok/s), 826 generated in 11025 ms (74.9 tok/s), 214 windows, drafts 612 of 721, stop
+mg_server: request: prompt 987 tokens (733 reused, 254 read in 2.0 s), tokenize 4 ms, 826 written in 11.0 s (74.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 17131 tokens back from RAM in 32 ms (17131 shared)
+q4e serve: prompt 17161 = 17131 reused + 30 read in 313 ms (95.8 tok/s), 76 generated in 922 ms (82.4 tok/s), 12 windows, drafts 64 of 71, stop
+mg_server: request: prompt 17161 tokens (17131 reused, 30 read in 0.3 s), tokenize 60 ms, 76 written in 0.9 s (82.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 17161 tokens parked in RAM in 17 ms (7 parked, 2.5 GiB)
+mg serve: back to position 0 (asked 43 of 17237)
+q4e serve: prompt 3292 = 0 reused + 3292 read in 15407 ms (213.7 tok/s), 97 generated in 865 ms (112.2 tok/s), 14 windows, drafts 83 of 86, stop
+mg_server: request: prompt 3292 tokens (0 reused, 3292 read in 15.4 s), tokenize 7 ms, 97 written in 0.9 s (112.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3292 tokens parked in RAM in 3 ms (8 parked, 2.8 GiB)
+mg serve: back to position 0 (asked 62 of 3389)
+q4e serve: prompt 3290 = 0 reused + 3290 read in 15470 ms (212.7 tok/s), 97 generated in 862 ms (112.5 tok/s), 14 windows, drafts 83 of 89, stop
+mg_server: request: prompt 3290 tokens (0 reused, 3290 read in 15.5 s), tokenize 9 ms, 97 written in 0.9 s (112.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3290 tokens parked in RAM in 3 ms (9 parked, 3.0 GiB)
+mg serve: a conversation of 17161 tokens back from RAM in 32 ms (17161 shared)
+q4e serve: prompt 19274 = 17161 reused + 2113 read in 10325 ms (204.6 tok/s), 16 generated in 171 ms (93.8 tok/s), 3 windows, drafts 13 of 18, stop
+mg_server: request: prompt 19274 tokens (17161 reused, 2113 read in 10.3 s), tokenize 45 ms, 16 written in 0.2 s (93.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 19274 tokens parked in RAM in 20 ms (9 parked, 3.0 GiB)
+mg serve: a conversation of 3292 tokens back from RAM in 18 ms (3292 shared)
+q4e serve: prompt 3392 = 3292 reused + 100 read in 666 ms (150.2 tok/s), 20 generated in 249 ms (80.4 tok/s), 8 windows, drafts 11 of 12, stop
+mg_server: request: prompt 3392 tokens (3292 reused, 100 read in 0.7 s), tokenize 19 ms, 20 written in 0.2 s (80.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3392 tokens parked in RAM in 58 ms (9 parked, 3.2 GiB)
+mg serve: a conversation of 19274 tokens back from RAM in 34 ms (19274 shared)
+q4e serve: prompt 19310 = 19274 reused + 36 read in 330 ms (109.2 tok/s), 76 generated in 541 ms (140.4 tok/s), 10 windows, drafts 66 of 66, stop
+mg_server: request: prompt 19310 tokens (19274 reused, 36 read in 0.3 s), tokenize 34 ms, 76 written in 0.5 s (140.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 19310 tokens parked in RAM in 20 ms (9 parked, 3.2 GiB)
+mg serve: a conversation of 3392 tokens back from RAM in 18 ms (2593 shared)
+mg serve: back to position 2593 (asked 2593 of 3392)
+q4e serve: prompt 2845 = 2593 reused + 252 read in 979 ms (257.5 tok/s), 960 generated in 12561 ms (76.4 tok/s), 265 windows, drafts 694 of 846, stop
+mg_server: request: prompt 2845 tokens (2593 reused, 252 read in 1.0 s), tokenize 7 ms, 960 written in 12.6 s (76.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2845 tokens parked in RAM in 3 ms (9 parked, 3.0 GiB)
+mg serve: a conversation of 19310 tokens back from RAM in 34 ms (19310 shared)
+q4e serve: prompt 21429 = 19310 reused + 2119 read in 11538 ms (183.7 tok/s), 16 generated in 175 ms (91.5 tok/s), 3 windows, drafts 12 of 17, stop
+mg_server: request: prompt 21429 tokens (19310 reused, 2119 read in 11.5 s), tokenize 36 ms, 16 written in 0.2 s (91.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 21429 tokens parked in RAM in 22 ms (9 parked, 3.1 GiB)
+mg serve: a conversation of 3290 tokens back from RAM in 18 ms (3290 shared)
+q4e serve: prompt 3391 = 3290 reused + 101 read in 603 ms (167.5 tok/s), 21 generated in 269 ms (78.1 tok/s), 7 windows, drafts 13 of 17, stop
+mg_server: request: prompt 3391 tokens (3290 reused, 101 read in 0.6 s), tokenize 9 ms, 21 written in 0.3 s (78.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3391 tokens parked in RAM in 51 ms (9 parked, 3.2 GiB)
+mg serve: a conversation of 21429 tokens back from RAM in 36 ms (21429 shared)
+q4e serve: prompt 21465 = 21429 reused + 36 read in 355 ms (101.3 tok/s), 76 generated in 612 ms (124.2 tok/s), 10 windows, drafts 66 of 66, stop
+mg_server: request: prompt 21465 tokens (21429 reused, 36 read in 0.4 s), tokenize 42 ms, 76 written in 0.6 s (124.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 21465 tokens parked in RAM in 22 ms (9 parked, 3.2 GiB)
+mg serve: back to position 0 (asked 43 of 21541)
+q4e serve: prompt 1432 = 0 reused + 1432 read in 5990 ms (239.1 tok/s), 97 generated in 675 ms (143.7 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1432 tokens (0 reused, 1432 read in 6.0 s), tokenize 8 ms, 97 written in 0.7 s (143.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1432 tokens parked in RAM in 55 ms (10 parked, 3.4 GiB)
+mg serve: a conversation of 3391 tokens back from RAM in 18 ms (2591 shared)
+mg serve: back to position 2591 (asked 2591 of 3391)
+q4e serve: prompt 2845 = 2591 reused + 254 read in 1031 ms (246.3 tok/s), 1004 generated in 12497 ms (80.3 tok/s), 244 windows, drafts 759 of 851, stop
+mg_server: request: prompt 2845 tokens (2591 reused, 254 read in 1.0 s), tokenize 10 ms, 1004 written in 12.5 s (80.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2845 tokens parked in RAM in 3 ms (10 parked, 3.2 GiB)
+mg serve: a conversation of 1432 tokens back from RAM in 9 ms (1432 shared)
+q4e serve: prompt 1533 = 1432 reused + 101 read in 683 ms (147.9 tok/s), 21 generated in 267 ms (78.7 tok/s), 6 windows, drafts 14 of 15, stop
+mg_server: request: prompt 1533 tokens (1432 reused, 101 read in 0.7 s), tokenize 10 ms, 21 written in 0.3 s (78.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1533 tokens parked in RAM in 2 ms (10 parked, 3.4 GiB)
+mg serve: back to position 0 (asked 62 of 1553)
+q4e serve: prompt 1431 = 0 reused + 1431 read in 7248 ms (197.4 tok/s), 97 generated in 802 ms (120.9 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1431 tokens (0 reused, 1431 read in 7.2 s), tokenize 8 ms, 97 written in 0.8 s (120.9 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1431 tokens parked in RAM in 55 ms (11 parked, 3.6 GiB)
+mg serve: a conversation of 21465 tokens back from RAM in 36 ms (21465 shared)
+q4e serve: prompt 23578 = 21465 reused + 2113 read in 9873 ms (214.0 tok/s), 16 generated in 181 ms (88.5 tok/s), 3 windows, drafts 13 of 21, stop
+mg_server: request: prompt 23578 tokens (21465 reused, 2113 read in 9.9 s), tokenize 44 ms, 16 written in 0.2 s (88.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 23578 tokens parked in RAM in 24 ms (11 parked, 3.6 GiB)
+mg serve: a conversation of 1533 tokens back from RAM in 10 ms (733 shared)
+mg serve: back to position 733 (asked 733 of 1533)
+q4e serve: prompt 987 = 733 reused + 254 read in 1071 ms (237.1 tok/s), 975 generated in 11154 ms (87.4 tok/s), 214 windows, drafts 761 of 1048, stop
+mg_server: request: prompt 987 tokens (733 reused, 254 read in 1.1 s), tokenize 5 ms, 975 written in 11.2 s (87.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1431 tokens back from RAM in 10 ms (1431 shared)
+q4e serve: prompt 1532 = 1431 reused + 101 read in 821 ms (122.9 tok/s), 25 generated in 449 ms (55.7 tok/s), 8 windows, drafts 16 of 22, stop
+mg_server: request: prompt 1532 tokens (1431 reused, 101 read in 0.8 s), tokenize 7 ms, 25 written in 0.4 s (55.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1532 tokens parked in RAM in 2 ms (10 parked, 3.4 GiB)
+mg serve: a conversation of 23578 tokens back from RAM in 39 ms (23578 shared)
+q4e serve: prompt 23614 = 23578 reused + 36 read in 469 ms (76.8 tok/s), 76 generated in 930 ms (81.7 tok/s), 11 windows, drafts 65 of 69, stop
+mg_server: request: prompt 23614 tokens (23578 reused, 36 read in 0.5 s), tokenize 70 ms, 76 written in 0.9 s (81.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 23614 tokens parked in RAM in 24 ms (10 parked, 3.4 GiB)
+mg serve: back to position 0 (asked 43 of 23690)
+q4e serve: prompt 3287 = 0 reused + 3287 read in 16011 ms (205.3 tok/s), 97 generated in 818 ms (118.6 tok/s), 14 windows, drafts 83 of 89, stop
+mg_server: request: prompt 3287 tokens (0 reused, 3287 read in 16.0 s), tokenize 10 ms, 97 written in 0.8 s (118.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3287 tokens parked in RAM in 55 ms (11 parked, 3.6 GiB)
+mg serve: a conversation of 23614 tokens back from RAM in 38 ms (23614 shared)
+q4e serve: prompt 25733 = 23614 reused + 2119 read in 10267 ms (206.4 tok/s), 16 generated in 173 ms (92.3 tok/s), 3 windows, drafts 12 of 17, stop
+mg_server: request: prompt 25733 tokens (23614 reused, 2119 read in 10.3 s), tokenize 79 ms, 16 written in 0.2 s (92.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 25733 tokens parked in RAM in 79 ms (11 parked, 3.7 GiB)
+mg serve: a conversation of 1532 tokens back from RAM in 9 ms (732 shared)
+mg serve: back to position 732 (asked 732 of 1532)
+q4e serve: prompt 985 = 732 reused + 253 read in 1031 ms (245.4 tok/s), 1315 generated in 17809 ms (73.8 tok/s), 343 windows, drafts 972 of 1213, stop
+mg_server: request: prompt 985 tokens (732 reused, 253 read in 1.0 s), tokenize 4 ms, 1315 written in 17.8 s (73.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 25733 tokens back from RAM in 41 ms (25733 shared)
+q4e serve: prompt 25769 = 25733 reused + 36 read in 416 ms (86.6 tok/s), 77 generated in 882 ms (87.3 tok/s), 11 windows, drafts 66 of 77, stop
+mg_server: request: prompt 25769 tokens (25733 reused, 36 read in 0.4 s), tokenize 67 ms, 77 written in 0.9 s (87.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 25769 tokens parked in RAM in 26 ms (10 parked, 3.4 GiB)
+mg serve: a conversation of 3287 tokens back from RAM in 18 ms (3287 shared)
+q4e serve: prompt 3388 = 3287 reused + 101 read in 689 ms (146.6 tok/s), 22 generated in 326 ms (67.5 tok/s), 8 windows, drafts 13 of 15, stop
+mg_server: request: prompt 3388 tokens (3287 reused, 101 read in 0.7 s), tokenize 9 ms, 22 written in 0.3 s (67.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3388 tokens parked in RAM in 4 ms (10 parked, 3.6 GiB)
+mg serve: a conversation of 25769 tokens back from RAM in 41 ms (25769 shared)
+q4e serve: prompt 27888 = 25769 reused + 2119 read in 11286 ms (187.8 tok/s), 16 generated in 187 ms (85.6 tok/s), 3 windows, drafts 13 of 18, stop
+mg_server: request: prompt 27888 tokens (25769 reused, 2119 read in 11.3 s), tokenize 87 ms, 16 written in 0.2 s (85.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 27888 tokens parked in RAM in 28 ms (10 parked, 3.6 GiB)
+mg serve: back to position 0 (asked 43 of 27904)
+q4e serve: prompt 3291 = 0 reused + 3291 read in 15237 ms (216.0 tok/s), 97 generated in 751 ms (129.2 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3291 tokens (0 reused, 3291 read in 15.2 s), tokenize 7 ms, 97 written in 0.8 s (129.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3291 tokens parked in RAM in 51 ms (11 parked, 3.8 GiB)
+mg serve: a conversation of 27888 tokens back from RAM in 43 ms (27888 shared)
+q4e serve: prompt 27926 = 27888 reused + 38 read in 369 ms (102.9 tok/s), 49 generated in 669 ms (73.3 tok/s), 17 windows, drafts 32 of 39, stop
+mg_server: request: prompt 27926 tokens (27888 reused, 38 read in 0.4 s), tokenize 89 ms, 49 written in 0.7 s (73.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 27926 tokens parked in RAM in 28 ms (11 parked, 3.8 GiB)
+mg serve: a conversation of 3388 tokens back from RAM in 18 ms (2588 shared)
+mg serve: back to position 2588 (asked 2588 of 3388)
+q4e serve: prompt 2841 = 2588 reused + 253 read in 1036 ms (244.3 tok/s), 1500 generated in 17776 ms (84.4 tok/s), 327 windows, drafts 1173 of 1336, stop
+mg_server: request: prompt 2841 tokens (2588 reused, 253 read in 1.0 s), tokenize 7 ms, 1500 written in 17.8 s (84.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2841 tokens parked in RAM in 3 ms (11 parked, 3.6 GiB)
+mg serve: a conversation of 3291 tokens back from RAM in 18 ms (3291 shared)
+q4e serve: prompt 3392 = 3291 reused + 101 read in 714 ms (141.5 tok/s), 21 generated in 342 ms (61.5 tok/s), 8 windows, drafts 13 of 15, stop
+mg_server: request: prompt 3392 tokens (3291 reused, 101 read in 0.7 s), tokenize 9 ms, 21 written in 0.3 s (61.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3392 tokens parked in RAM in 4 ms (11 parked, 3.8 GiB)
+mg serve: a conversation of 27926 tokens back from RAM in 43 ms (27926 shared)
+q4e serve: prompt 27956 = 27926 reused + 30 read in 341 ms (87.9 tok/s), 77 generated in 902 ms (85.3 tok/s), 11 windows, drafts 66 of 69, stop
+mg_server: request: prompt 27956 tokens (27926 reused, 30 read in 0.3 s), tokenize 48 ms, 77 written in 0.9 s (85.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 27956 tokens parked in RAM in 28 ms (11 parked, 3.8 GiB)
+mg serve: back to position 0 (asked 43 of 28033)
+q4e serve: prompt 3288 = 0 reused + 3288 read in 15895 ms (206.9 tok/s), 97 generated in 780 ms (124.4 tok/s), 14 windows, drafts 83 of 88, stop
+mg_server: request: prompt 3288 tokens (0 reused, 3288 read in 15.9 s), tokenize 6 ms, 97 written in 0.8 s (124.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3288 tokens parked in RAM in 56 ms (12 parked, 4.1 GiB)
+mg serve: a conversation of 27956 tokens back from RAM in 43 ms (27956 shared)
+q4e serve: prompt 30072 = 27956 reused + 2116 read in 9556 ms (221.4 tok/s), 16 generated in 160 ms (99.8 tok/s), 3 windows, drafts 12 of 17, stop
+mg_server: request: prompt 30072 tokens (27956 reused, 2116 read in 9.6 s), tokenize 92 ms, 16 written in 0.2 s (99.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 30072 tokens parked in RAM in 30 ms (12 parked, 4.1 GiB)
+mg serve: a conversation of 3392 tokens back from RAM in 18 ms (2592 shared)
+mg serve: back to position 2592 (asked 2592 of 3392)
+q4e serve: prompt 2846 = 2592 reused + 254 read in 1049 ms (242.2 tok/s), 844 generated in 11192 ms (75.4 tok/s), 217 windows, drafts 626 of 776, stop
+mg_server: request: prompt 2846 tokens (2592 reused, 254 read in 1.0 s), tokenize 6 ms, 844 written in 11.2 s (75.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2846 tokens parked in RAM in 3 ms (12 parked, 3.9 GiB)
+mg serve: a conversation of 30072 tokens back from RAM in 45 ms (30072 shared)
+q4e serve: prompt 30108 = 30072 reused + 36 read in 440 ms (81.7 tok/s), 76 generated in 880 ms (86.3 tok/s), 11 windows, drafts 65 of 70, stop
+mg_server: request: prompt 30108 tokens (30072 reused, 36 read in 0.4 s), tokenize 92 ms, 76 written in 0.9 s (86.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 30108 tokens parked in RAM in 31 ms (12 parked, 3.9 GiB)
+mg serve: a conversation of 3288 tokens back from RAM in 18 ms (3288 shared)
+q4e serve: prompt 3388 = 3288 reused + 100 read in 691 ms (144.7 tok/s), 16 generated in 193 ms (82.8 tok/s), 4 windows, drafts 12 of 13, stop
+mg_server: request: prompt 3388 tokens (3288 reused, 100 read in 0.7 s), tokenize 9 ms, 16 written in 0.2 s (82.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3388 tokens parked in RAM in 4 ms (12 parked, 4.1 GiB)
+mg serve: a conversation of 30108 tokens back from RAM in 45 ms (30108 shared)
+q4e serve: prompt 32222 = 30108 reused + 2114 read in 11824 ms (178.8 tok/s), 16 generated in 173 ms (92.3 tok/s), 3 windows, drafts 12 of 14, stop
+mg_server: request: prompt 32222 tokens (30108 reused, 2114 read in 11.8 s), tokenize 65 ms, 16 written in 0.2 s (92.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 32222 tokens parked in RAM in 89 ms (12 parked, 4.1 GiB)
+mg serve: back to position 0 (asked 43 of 32237)
+q4e serve: prompt 3288 = 0 reused + 3288 read in 14163 ms (232.2 tok/s), 97 generated in 754 ms (128.6 tok/s), 15 windows, drafts 82 of 87, stop
+mg_server: request: prompt 3288 tokens (0 reused, 3288 read in 14.2 s), tokenize 6 ms, 97 written in 0.8 s (128.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3288 tokens parked in RAM in 59 ms (13 parked, 4.4 GiB)
+mg serve: a conversation of 32222 tokens back from RAM in 47 ms (32222 shared)
+q4e serve: prompt 32258 = 32222 reused + 36 read in 386 ms (93.2 tok/s), 76 generated in 672 ms (113.0 tok/s), 11 windows, drafts 65 of 70, stop
+mg_server: request: prompt 32258 tokens (32222 reused, 36 read in 0.4 s), tokenize 92 ms, 76 written in 0.7 s (113.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 32258 tokens parked in RAM in 33 ms (13 parked, 4.4 GiB)
+mg serve: a conversation of 3388 tokens back from RAM in 18 ms (2589 shared)
+mg serve: back to position 2589 (asked 2589 of 3388)
+q4e serve: prompt 2841 = 2589 reused + 252 read in 1062 ms (237.3 tok/s), 1116 generated in 12848 ms (86.9 tok/s), 255 windows, drafts 860 of 999, stop
+mg_server: request: prompt 2841 tokens (2589 reused, 252 read in 1.1 s), tokenize 13 ms, 1116 written in 12.8 s (86.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2841 tokens parked in RAM in 3 ms (13 parked, 4.2 GiB)
+mg serve: a conversation of 32258 tokens back from RAM in 47 ms (32258 shared)
+q4e serve: prompt 34378 = 32258 reused + 2120 read in 12144 ms (174.6 tok/s), 16 generated in 208 ms (76.8 tok/s), 3 windows, drafts 13 of 21, stop
+mg_server: request: prompt 34378 tokens (32258 reused, 2120 read in 12.1 s), tokenize 75 ms, 16 written in 0.2 s (76.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 34378 tokens parked in RAM in 35 ms (13 parked, 4.2 GiB)
+mg serve: a conversation of 3288 tokens back from RAM in 18 ms (3288 shared)
+q4e serve: prompt 3388 = 3288 reused + 100 read in 633 ms (157.9 tok/s), 20 generated in 210 ms (95.3 tok/s), 5 windows, drafts 15 of 15, stop
+mg_server: request: prompt 3388 tokens (3288 reused, 100 read in 0.6 s), tokenize 7 ms, 20 written in 0.2 s (95.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3388 tokens parked in RAM in 4 ms (13 parked, 4.4 GiB)
+mg serve: a conversation of 34378 tokens back from RAM in 49 ms (34378 shared)
+q4e serve: prompt 34414 = 34378 reused + 36 read in 406 ms (88.6 tok/s), 66 generated in 679 ms (97.2 tok/s), 10 windows, drafts 56 of 63, stop
+mg_server: request: prompt 34414 tokens (34378 reused, 36 read in 0.4 s), tokenize 100 ms, 66 written in 0.7 s (97.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 34414 tokens parked in RAM in 35 ms (13 parked, 4.4 GiB)
+mg serve: back to position 0 (asked 43 of 34480)
+q4e serve: prompt 5817 = 0 reused + 5817 read in 25349 ms (229.5 tok/s), 97 generated in 780 ms (124.4 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5817 tokens (0 reused, 5817 read in 25.3 s), tokenize 13 ms, 97 written in 0.8 s (124.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5817 tokens parked in RAM in 110 ms (14 parked, 4.7 GiB)
+mg serve: a conversation of 3388 tokens back from RAM in 18 ms (2589 shared)
+mg serve: back to position 2589 (asked 2589 of 3388)
+q4e serve: prompt 2841 = 2589 reused + 252 read in 1157 ms (217.8 tok/s), 980 generated in 12261 ms (79.9 tok/s), 249 windows, drafts 730 of 913, stop
+mg_server: request: prompt 2841 tokens (2589 reused, 252 read in 1.2 s), tokenize 5 ms, 980 written in 12.3 s (79.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2841 tokens parked in RAM in 3 ms (14 parked, 4.5 GiB)
+mg serve: a conversation of 34414 tokens back from RAM in 49 ms (34414 shared)
+q4e serve: prompt 36534 = 34414 reused + 2120 read in 12624 ms (167.9 tok/s), 16 generated in 176 ms (91.0 tok/s), 3 windows, drafts 12 of 17, stop
+mg_server: request: prompt 36534 tokens (34414 reused, 2120 read in 12.6 s), tokenize 70 ms, 16 written in 0.2 s (91.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 36534 tokens parked in RAM in 37 ms (14 parked, 4.6 GiB)
+mg serve: back to position 0 (asked 43 of 36549)
+q4e serve: prompt 1432 = 0 reused + 1432 read in 5944 ms (240.9 tok/s), 97 generated in 752 ms (129.0 tok/s), 14 windows, drafts 83 of 89, stop
+mg_server: request: prompt 1432 tokens (0 reused, 1432 read in 5.9 s), tokenize 8 ms, 97 written in 0.8 s (129.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1432 tokens parked in RAM in 51 ms (15 parked, 4.8 GiB)
+mg serve: a conversation of 36534 tokens back from RAM in 51 ms (36534 shared)
+q4e serve: prompt 36570 = 36534 reused + 36 read in 408 ms (88.2 tok/s), 66 generated in 725 ms (91.0 tok/s), 11 windows, drafts 55 of 72, stop
+mg_server: request: prompt 36570 tokens (36534 reused, 36 read in 0.4 s), tokenize 84 ms, 66 written in 0.7 s (91.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 36570 tokens parked in RAM in 37 ms (15 parked, 4.8 GiB)
+mg serve: a conversation of 5817 tokens back from RAM in 21 ms (5817 shared)
+q4e serve: prompt 5917 = 5817 reused + 100 read in 607 ms (164.7 tok/s), 13 generated in 123 ms (105.5 tok/s), 3 windows, drafts 9 of 11, stop
+mg_server: request: prompt 5917 tokens (5817 reused, 100 read in 0.6 s), tokenize 12 ms, 13 written in 0.1 s (105.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5917 tokens parked in RAM in 103 ms (15 parked, 4.9 GiB)
+mg serve: a conversation of 36570 tokens back from RAM in 52 ms (36570 shared)
+q4e serve: prompt 38685 = 36570 reused + 2115 read in 10679 ms (198.1 tok/s), 16 generated in 202 ms (79.0 tok/s), 3 windows, drafts 13 of 21, stop
+mg_server: request: prompt 38685 tokens (36570 reused, 2115 read in 10.7 s), tokenize 95 ms, 16 written in 0.2 s (79.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 38685 tokens parked in RAM in 39 ms (15 parked, 4.9 GiB)
+mg serve: a conversation of 1432 tokens back from RAM in 9 ms (1432 shared)
+q4e serve: prompt 1533 = 1432 reused + 101 read in 603 ms (167.4 tok/s), 22 generated in 232 ms (94.9 tok/s), 6 windows, drafts 15 of 17, stop
+mg_server: request: prompt 1533 tokens (1432 reused, 101 read in 0.6 s), tokenize 5 ms, 22 written in 0.2 s (94.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1533 tokens parked in RAM in 50 ms (15 parked, 5.1 GiB)
+mg serve: a conversation of 5917 tokens back from RAM in 21 ms (5118 shared)
+mg serve: back to position 5118 (asked 5118 of 5917)
+q4e serve: prompt 5370 = 5118 reused + 252 read in 1143 ms (220.4 tok/s), 1073 generated in 14163 ms (75.8 tok/s), 255 windows, drafts 817 of 930, stop
+mg_server: request: prompt 5370 tokens (5118 reused, 252 read in 1.1 s), tokenize 10 ms, 1073 written in 14.2 s (75.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5370 tokens parked in RAM in 6 ms (15 parked, 4.9 GiB)
+mg serve: a conversation of 1533 tokens back from RAM in 10 ms (733 shared)
+mg serve: back to position 733 (asked 733 of 1533)
+q4e serve: prompt 987 = 733 reused + 254 read in 1495 ms (169.9 tok/s), 844 generated in 11770 ms (71.7 tok/s), 221 windows, drafts 622 of 704, stop
+mg_server: request: prompt 987 tokens (733 reused, 254 read in 1.5 s), tokenize 4 ms, 844 written in 11.8 s (71.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 38685 tokens back from RAM in 54 ms (38685 shared)
+q4e serve: prompt 38723 = 38685 reused + 38 read in 450 ms (84.5 tok/s), 49 generated in 834 ms (58.8 tok/s), 17 windows, drafts 32 of 40, stop
+mg_server: request: prompt 38723 tokens (38685 reused, 38 read in 0.4 s), tokenize 87 ms, 49 written in 0.8 s (58.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 38723 tokens parked in RAM in 39 ms (14 parked, 4.6 GiB)
+mg serve: back to position 0 (asked 43 of 38772)
+q4e serve: prompt 3286 = 0 reused + 3286 read in 15972 ms (205.7 tok/s), 97 generated in 875 ms (110.8 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3286 tokens (0 reused, 3286 read in 16.0 s), tokenize 6 ms, 97 written in 0.9 s (110.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3286 tokens parked in RAM in 3 ms (15 parked, 4.8 GiB)
+mg serve: a conversation of 38723 tokens back from RAM in 53 ms (38723 shared)
+q4e serve: prompt 38753 = 38723 reused + 30 read in 366 ms (82.0 tok/s), 76 generated in 807 ms (94.2 tok/s), 12 windows, drafts 64 of 74, stop
+mg_server: request: prompt 38753 tokens (38723 reused, 30 read in 0.4 s), tokenize 91 ms, 76 written in 0.8 s (94.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 38753 tokens parked in RAM in 39 ms (15 parked, 4.8 GiB)
+mg serve: back to position 0 (asked 43 of 38829)
+q4e serve: prompt 1430 = 0 reused + 1430 read in 6178 ms (231.5 tok/s), 97 generated in 766 ms (126.6 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1430 tokens (0 reused, 1430 read in 6.2 s), tokenize 5 ms, 97 written in 0.8 s (126.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1430 tokens parked in RAM in 2 ms (16 parked, 5.0 GiB)
+mg serve: a conversation of 38753 tokens back from RAM in 53 ms (38753 shared)
+q4e serve: prompt 40873 = 38753 reused + 2120 read in 11094 ms (191.1 tok/s), 28 generated in 402 ms (69.7 tok/s), 8 windows, drafts 20 of 26, stop
+mg_server: request: prompt 40873 tokens (38753 reused, 2120 read in 11.1 s), tokenize 90 ms, 28 written in 0.4 s (69.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 40873 tokens parked in RAM in 41 ms (16 parked, 5.1 GiB)
+mg serve: a conversation of 3286 tokens back from RAM in 18 ms (3286 shared)
+q4e serve: prompt 3387 = 3286 reused + 101 read in 682 ms (148.1 tok/s), 21 generated in 279 ms (75.4 tok/s), 8 windows, drafts 13 of 15, stop
+mg_server: request: prompt 3387 tokens (3286 reused, 101 read in 0.7 s), tokenize 9 ms, 21 written in 0.3 s (75.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3387 tokens parked in RAM in 59 ms (16 parked, 5.2 GiB)
+mg serve: a conversation of 40873 tokens back from RAM in 56 ms (40873 shared)
+q4e serve: prompt 40909 = 40873 reused + 36 read in 420 ms (85.8 tok/s), 76 generated in 822 ms (92.4 tok/s), 13 windows, drafts 63 of 85, stop
+mg_server: request: prompt 40909 tokens (40873 reused, 36 read in 0.4 s), tokenize 112 ms, 76 written in 0.8 s (92.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 40909 tokens parked in RAM in 41 ms (16 parked, 5.2 GiB)
+mg serve: a conversation of 1430 tokens back from RAM in 9 ms (1430 shared)
+q4e serve: prompt 1530 = 1430 reused + 100 read in 570 ms (175.5 tok/s), 23 generated in 264 ms (87.2 tok/s), 8 windows, drafts 14 of 15, stop
+mg_server: request: prompt 1530 tokens (1430 reused, 100 read in 0.6 s), tokenize 6 ms, 23 written in 0.3 s (87.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1530 tokens parked in RAM in 51 ms (16 parked, 5.4 GiB)
+mg serve: a conversation of 40909 tokens back from RAM in 56 ms (40909 shared)
+q4e serve: prompt 43033 = 40909 reused + 2124 read in 10293 ms (206.4 tok/s), 16 generated in 194 ms (82.4 tok/s), 3 windows, drafts 13 of 21, stop
+mg_server: request: prompt 43033 tokens (40909 reused, 2124 read in 10.3 s), tokenize 88 ms, 16 written in 0.2 s (82.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 43033 tokens parked in RAM in 44 ms (16 parked, 5.4 GiB)
+mg serve: a conversation of 3387 tokens back from RAM in 18 ms (2587 shared)
+mg serve: back to position 2587 (asked 2587 of 3387)
+q4e serve: prompt 2841 = 2587 reused + 254 read in 1215 ms (209.0 tok/s), 893 generated in 13263 ms (67.3 tok/s), 247 windows, drafts 645 of 761, stop
+mg_server: request: prompt 2841 tokens (2587 reused, 254 read in 1.2 s), tokenize 9 ms, 893 written in 13.3 s (67.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2841 tokens parked in RAM in 3 ms (16 parked, 5.2 GiB)
+mg serve: a conversation of 43033 tokens back from RAM in 58 ms (43033 shared)
+q4e serve: prompt 43069 = 43033 reused + 36 read in 515 ms (69.9 tok/s), 66 generated in 784 ms (84.2 tok/s), 9 windows, drafts 56 of 58, stop
+mg_server: request: prompt 43069 tokens (43033 reused, 36 read in 0.5 s), tokenize 112 ms, 66 written in 0.8 s (84.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 43069 tokens parked in RAM in 44 ms (16 parked, 5.2 GiB)
+mg serve: a conversation of 1530 tokens back from RAM in 10 ms (731 shared)
+mg serve: back to position 731 (asked 731 of 1530)
+q4e serve: prompt 983 = 731 reused + 252 read in 1449 ms (174.0 tok/s), 1250 generated in 16780 ms (74.5 tok/s), 305 windows, drafts 944 of 1061, stop
+mg_server: request: prompt 983 tokens (731 reused, 252 read in 1.4 s), tokenize 3 ms, 1250 written in 16.8 s (74.5 tok/s), 0 tool calls, stop
+mg serve: back to position 0 (asked 65 of 2232)
+q4e serve: prompt 1434 = 0 reused + 1434 read in 7486 ms (191.6 tok/s), 97 generated in 837 ms (115.9 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1434 tokens (0 reused, 1434 read in 7.5 s), tokenize 5 ms, 97 written in 0.8 s (115.9 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1434 tokens parked in RAM in 2 ms (16 parked, 5.1 GiB)
+mg serve: a conversation of 43069 tokens back from RAM in 58 ms (43069 shared)
+q4e serve: prompt 45185 = 43069 reused + 2116 read in 11389 ms (185.8 tok/s), 16 generated in 181 ms (88.6 tok/s), 3 windows, drafts 13 of 15, stop
+mg_server: request: prompt 45185 tokens (43069 reused, 2116 read in 11.4 s), tokenize 92 ms, 16 written in 0.2 s (88.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 45185 tokens parked in RAM in 46 ms (16 parked, 5.1 GiB)
+mg serve: back to position 0 (asked 43 of 45201)
+q4e serve: prompt 5819 = 0 reused + 5819 read in 24956 ms (233.2 tok/s), 97 generated in 791 ms (122.7 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5819 tokens (0 reused, 5819 read in 25.0 s), tokenize 10 ms, 97 written in 0.8 s (122.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5819 tokens parked in RAM in 6 ms (17 parked, 5.4 GiB)
+mg serve: a conversation of 45185 tokens back from RAM in 60 ms (45185 shared)
+q4e serve: prompt 45221 = 45185 reused + 36 read in 448 ms (80.3 tok/s), 66 generated in 723 ms (91.3 tok/s), 11 windows, drafts 55 of 65, stop
+mg_server: request: prompt 45221 tokens (45185 reused, 36 read in 0.4 s), tokenize 106 ms, 66 written in 0.7 s (91.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 45221 tokens parked in RAM in 46 ms (17 parked, 5.4 GiB)
+mg serve: a conversation of 1434 tokens back from RAM in 9 ms (1434 shared)
+q4e serve: prompt 1535 = 1434 reused + 101 read in 604 ms (167.1 tok/s), 21 generated in 235 ms (89.5 tok/s), 7 windows, drafts 13 of 14, stop
+mg_server: request: prompt 1535 tokens (1434 reused, 101 read in 0.6 s), tokenize 5 ms, 21 written in 0.2 s (89.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1535 tokens parked in RAM in 50 ms (17 parked, 5.5 GiB)
+mg serve: a conversation of 45221 tokens back from RAM in 60 ms (45221 shared)
+q4e serve: prompt 47337 = 45221 reused + 2116 read in 11286 ms (187.5 tok/s), 16 generated in 210 ms (76.1 tok/s), 3 windows, drafts 13 of 21, stop
+mg_server: request: prompt 47337 tokens (45221 reused, 2116 read in 11.3 s), tokenize 126 ms, 16 written in 0.2 s (76.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 47337 tokens parked in RAM in 96 ms (17 parked, 5.6 GiB)
+mg serve: a conversation of 5819 tokens back from RAM in 21 ms (5819 shared)
+q4e serve: prompt 5919 = 5819 reused + 100 read in 577 ms (173.2 tok/s), 20 generated in 205 ms (97.7 tok/s), 6 windows, drafts 13 of 13, stop
+mg_server: request: prompt 5919 tokens (5819 reused, 100 read in 0.6 s), tokenize 12 ms, 20 written in 0.2 s (97.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5919 tokens parked in RAM in 108 ms (17 parked, 5.8 GiB)
+mg serve: a conversation of 47337 tokens back from RAM in 62 ms (47337 shared)
+q4e serve: prompt 47373 = 47337 reused + 36 read in 446 ms (80.7 tok/s), 66 generated in 652 ms (101.3 tok/s), 10 windows, drafts 56 of 65, stop
+mg_server: request: prompt 47373 tokens (47337 reused, 36 read in 0.4 s), tokenize 89 ms, 66 written in 0.7 s (101.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 47373 tokens parked in RAM in 48 ms (17 parked, 5.8 GiB)
+mg serve: a conversation of 1535 tokens back from RAM in 9 ms (735 shared)
+mg serve: back to position 735 (asked 735 of 1535)
+q4e serve: prompt 989 = 735 reused + 254 read in 1029 ms (246.9 tok/s), 915 generated in 11006 ms (83.1 tok/s), 241 windows, drafts 673 of 793, stop
+mg_server: request: prompt 989 tokens (735 reused, 254 read in 1.0 s), tokenize 4 ms, 915 written in 11.0 s (83.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 47373 tokens back from RAM in 62 ms (47373 shared)
+q4e serve: prompt 49489 = 47373 reused + 2116 read in 13282 ms (159.3 tok/s), 16 generated in 214 ms (74.7 tok/s), 3 windows, drafts 13 of 21, stop
+mg_server: request: prompt 49489 tokens (47373 reused, 2116 read in 13.3 s), tokenize 112 ms, 16 written in 0.2 s (74.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 49489 tokens parked in RAM in 50 ms (16 parked, 5.4 GiB)
+mg serve: a conversation of 5919 tokens back from RAM in 21 ms (5120 shared)
+mg serve: back to position 5120 (asked 5120 of 5919)
+q4e serve: prompt 5372 = 5120 reused + 252 read in 1265 ms (199.3 tok/s), 1181 generated in 13539 ms (87.2 tok/s), 275 windows, drafts 906 of 1002, stop
+mg_server: request: prompt 5372 tokens (5120 reused, 252 read in 1.3 s), tokenize 9 ms, 1181 written in 13.5 s (87.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5372 tokens parked in RAM in 6 ms (16 parked, 5.2 GiB)
+mg serve: a conversation of 49489 tokens back from RAM in 64 ms (49489 shared)
+q4e serve: prompt 49527 = 49489 reused + 38 read in 480 ms (79.2 tok/s), 70 generated in 1448 ms (48.3 tok/s), 32 windows, drafts 38 of 50, stop
+mg_server: request: prompt 49527 tokens (49489 reused, 38 read in 0.5 s), tokenize 131 ms, 70 written in 1.4 s (48.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 49527 tokens parked in RAM in 50 ms (16 parked, 5.2 GiB)
+mg serve: back to position 0 (asked 43 of 49597)
+q4e serve: prompt 3294 = 0 reused + 3294 read in 15418 ms (213.7 tok/s), 97 generated in 843 ms (115.1 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3294 tokens (0 reused, 3294 read in 15.4 s), tokenize 7 ms, 97 written in 0.8 s (115.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3294 tokens parked in RAM in 3 ms (17 parked, 5.5 GiB)
+mg serve: back to position 0 (asked 62 of 3391)
+q4e serve: prompt 3284 = 0 reused + 3284 read in 15309 ms (214.5 tok/s), 97 generated in 838 ms (115.8 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3284 tokens (0 reused, 3284 read in 15.3 s), tokenize 7 ms, 97 written in 0.8 s (115.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3284 tokens parked in RAM in 3 ms (18 parked, 5.8 GiB)
+mg serve: a conversation of 49527 tokens back from RAM in 64 ms (49527 shared)
+q4e serve: prompt 49557 = 49527 reused + 30 read in 411 ms (72.9 tok/s), 66 generated in 687 ms (96.1 tok/s), 10 windows, drafts 56 of 65, stop
+mg_server: request: prompt 49557 tokens (49527 reused, 30 read in 0.4 s), tokenize 102 ms, 66 written in 0.7 s (96.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 49557 tokens parked in RAM in 50 ms (18 parked, 5.8 GiB)
+mg serve: a conversation of 3294 tokens back from RAM in 18 ms (3294 shared)
+q4e serve: prompt 3395 = 3294 reused + 101 read in 659 ms (153.3 tok/s), 25 generated in 243 ms (102.9 tok/s), 6 windows, drafts 19 of 22, stop
+mg_server: request: prompt 3395 tokens (3294 reused, 101 read in 0.7 s), tokenize 9 ms, 25 written in 0.2 s (102.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3395 tokens parked in RAM in 57 ms (18 parked, 5.9 GiB)
+mg serve: a conversation of 49557 tokens back from RAM in 64 ms (49557 shared)
+q4e serve: prompt 51678 = 49557 reused + 2121 read in 10210 ms (207.7 tok/s), 16 generated in 205 ms (78.1 tok/s), 3 windows, drafts 13 of 21, stop
+mg_server: request: prompt 51678 tokens (49557 reused, 2121 read in 10.2 s), tokenize 138 ms, 16 written in 0.2 s (78.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 51678 tokens parked in RAM in 100 ms (18 parked, 6.0 GiB)
+mg serve: a conversation of 3284 tokens back from RAM in 18 ms (3284 shared)
+q4e serve: prompt 3384 = 3284 reused + 100 read in 623 ms (160.5 tok/s), 15 generated in 118 ms (127.2 tok/s), 3 windows, drafts 11 of 11, stop
+mg_server: request: prompt 3384 tokens (3284 reused, 100 read in 0.6 s), tokenize 19 ms, 15 written in 0.1 s (127.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3384 tokens parked in RAM in 53 ms (18 parked, 6.2 GiB)
+mg serve: a conversation of 51678 tokens back from RAM in 67 ms (51678 shared)
+q4e serve: prompt 51714 = 51678 reused + 36 read in 460 ms (78.3 tok/s), 66 generated in 766 ms (86.2 tok/s), 11 windows, drafts 55 of 77, stop
+mg_server: request: prompt 51714 tokens (51678 reused, 36 read in 0.5 s), tokenize 104 ms, 66 written in 0.8 s (86.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 51714 tokens parked in RAM in 52 ms (18 parked, 6.2 GiB)
+mg serve: a conversation of 3395 tokens back from RAM in 18 ms (2595 shared)
+mg serve: back to position 2595 (asked 2595 of 3395)
+q4e serve: prompt 2849 = 2595 reused + 254 read in 1045 ms (243.0 tok/s), 1185 generated in 16579 ms (71.5 tok/s), 277 windows, drafts 908 of 1025, stop
+mg_server: request: prompt 2849 tokens (2595 reused, 254 read in 1.0 s), tokenize 9 ms, 1185 written in 16.6 s (71.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2849 tokens parked in RAM in 3 ms (18 parked, 6.0 GiB)
+mg serve: a conversation of 51714 tokens back from RAM in 67 ms (51714 shared)
+q4e serve: prompt 53830 = 51714 reused + 2116 read in 13065 ms (162.0 tok/s), 16 generated in 149 ms (107.1 tok/s), 2 windows, drafts 14 of 14, stop
+mg_server: request: prompt 53830 tokens (51714 reused, 2116 read in 13.1 s), tokenize 123 ms, 16 written in 0.1 s (107.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 53830 tokens parked in RAM in 54 ms (18 parked, 6.0 GiB)
+mg serve: a conversation of 3384 tokens back from RAM in 18 ms (2585 shared)
+mg serve: back to position 2585 (asked 2585 of 3384)
+q4e serve: prompt 2836 = 2585 reused + 251 read in 1203 ms (208.6 tok/s), 887 generated in 10440 ms (85.0 tok/s), 222 windows, drafts 665 of 800, stop
+mg_server: request: prompt 2836 tokens (2585 reused, 251 read in 1.2 s), tokenize 7 ms, 887 written in 10.4 s (85.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2836 tokens parked in RAM in 3 ms (18 parked, 5.8 GiB)
+mg serve: a conversation of 53830 tokens back from RAM in 68 ms (53830 shared)
+q4e serve: prompt 53866 = 53830 reused + 36 read in 486 ms (74.1 tok/s), 66 generated in 683 ms (96.6 tok/s), 9 windows, drafts 56 of 58, stop
+mg_server: request: prompt 53866 tokens (53830 reused, 36 read in 0.5 s), tokenize 141 ms, 66 written in 0.7 s (96.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 53866 tokens parked in RAM in 54 ms (18 parked, 5.8 GiB)
+mg serve: back to position 0 (asked 43 of 53931)
+q4e serve: prompt 5814 = 0 reused + 5814 read in 25921 ms (224.3 tok/s), 97 generated in 809 ms (119.8 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5814 tokens (0 reused, 5814 read in 25.9 s), tokenize 10 ms, 97 written in 0.8 s (119.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5814 tokens parked in RAM in 6 ms (19 parked, 6.1 GiB)
+mg serve: a conversation of 53866 tokens back from RAM in 68 ms (53866 shared)
+q4e serve: prompt 55984 = 53866 reused + 2118 read in 12049 ms (175.8 tok/s), 16 generated in 195 ms (81.9 tok/s), 3 windows, drafts 13 of 16, stop
+mg_server: request: prompt 55984 tokens (53866 reused, 2118 read in 12.0 s), tokenize 106 ms, 16 written in 0.2 s (81.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 55984 tokens parked in RAM in 57 ms (19 parked, 6.2 GiB)
+mg serve: back to position 0 (asked 43 of 56000)
+q4e serve: prompt 5822 = 0 reused + 5822 read in 26164 ms (222.5 tok/s), 97 generated in 739 ms (131.3 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5822 tokens (0 reused, 5822 read in 26.2 s), tokenize 11 ms, 97 written in 0.7 s (131.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5822 tokens parked in RAM in 109 ms (20 parked, 6.5 GiB)
+mg serve: a conversation of 55984 tokens back from RAM in 71 ms (55984 shared)
+q4e serve: prompt 56020 = 55984 reused + 36 read in 482 ms (74.6 tok/s), 66 generated in 724 ms (91.2 tok/s), 10 windows, drafts 56 of 70, stop
+mg_server: request: prompt 56020 tokens (55984 reused, 36 read in 0.5 s), tokenize 122 ms, 66 written in 0.7 s (91.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 56020 tokens parked in RAM in 57 ms (20 parked, 6.5 GiB)
+mg serve: a conversation of 5814 tokens back from RAM in 21 ms (5814 shared)
+q4e serve: prompt 5915 = 5814 reused + 101 read in 599 ms (168.5 tok/s), 21 generated in 200 ms (105.2 tok/s), 5 windows, drafts 15 of 15, stop
+mg_server: request: prompt 5915 tokens (5814 reused, 101 read in 0.6 s), tokenize 12 ms, 21 written in 0.2 s (105.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5915 tokens parked in RAM in 104 ms (20 parked, 6.7 GiB)
+mg serve: a conversation of 56020 tokens back from RAM in 71 ms (56020 shared)
+q4e serve: prompt 58138 = 56020 reused + 2118 read in 11231 ms (188.6 tok/s), 16 generated in 272 ms (58.8 tok/s), 4 windows, drafts 12 of 18, stop
+mg_server: request: prompt 58138 tokens (56020 reused, 2118 read in 11.2 s), tokenize 108 ms, 16 written in 0.3 s (58.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 58138 tokens parked in RAM in 59 ms (20 parked, 6.7 GiB)
+mg serve: a conversation of 5822 tokens back from RAM in 20 ms (5822 shared)
+q4e serve: prompt 5922 = 5822 reused + 100 read in 699 ms (143.0 tok/s), 20 generated in 221 ms (90.7 tok/s), 5 windows, drafts 15 of 15, stop
+mg_server: request: prompt 5922 tokens (5822 reused, 100 read in 0.7 s), tokenize 12 ms, 20 written in 0.2 s (90.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5922 tokens parked in RAM in 108 ms (20 parked, 6.9 GiB)
+mg serve: a conversation of 58138 tokens back from RAM in 73 ms (58138 shared)
+q4e serve: prompt 58174 = 58138 reused + 36 read in 497 ms (72.5 tok/s), 66 generated in 829 ms (79.6 tok/s), 11 windows, drafts 55 of 72, stop
+mg_server: request: prompt 58174 tokens (58138 reused, 36 read in 0.5 s), tokenize 135 ms, 66 written in 0.8 s (79.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 58174 tokens parked in RAM in 59 ms (20 parked, 6.9 GiB)
+mg serve: a conversation of 5922 tokens back from RAM in 21 ms (5123 shared)
+mg serve: back to position 5123 (asked 5123 of 5922)
+q4e serve: prompt 5375 = 5123 reused + 252 read in 1077 ms (234.0 tok/s), 927 generated in 12217 ms (75.9 tok/s), 241 windows, drafts 685 of 817, stop
+mg_server: request: prompt 5375 tokens (5123 reused, 252 read in 1.1 s), tokenize 9 ms, 927 written in 12.2 s (75.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5375 tokens parked in RAM in 6 ms (20 parked, 6.7 GiB)
+mg serve: a conversation of 5915 tokens back from RAM in 21 ms (5115 shared)
+mg serve: back to position 5115 (asked 5115 of 5915)
+q4e serve: prompt 5369 = 5115 reused + 254 read in 1607 ms (158.0 tok/s), 850 generated in 12885 ms (66.0 tok/s), 219 windows, drafts 631 of 725, stop
+mg_server: request: prompt 5369 tokens (5115 reused, 254 read in 1.6 s), tokenize 10 ms, 850 written in 12.9 s (66.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5369 tokens parked in RAM in 6 ms (20 parked, 6.5 GiB)
+mg serve: a conversation of 58174 tokens back from RAM in 73 ms (58174 shared)
+q4e serve: prompt 60293 = 58174 reused + 2119 read in 13035 ms (162.6 tok/s), 16 generated in 192 ms (83.2 tok/s), 3 windows, drafts 13 of 14, stop
+mg_server: request: prompt 60293 tokens (58174 reused, 2119 read in 13.0 s), tokenize 121 ms, 16 written in 0.2 s (83.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 60293 tokens parked in RAM in 61 ms (20 parked, 6.5 GiB)
+mg serve: back to position 0 (asked 43 of 60309)
+q4e serve: prompt 3289 = 0 reused + 3289 read in 14647 ms (224.6 tok/s), 97 generated in 803 ms (120.8 tok/s), 13 windows, drafts 84 of 90, stop
+mg_server: request: prompt 3289 tokens (0 reused, 3289 read in 14.6 s), tokenize 6 ms, 97 written in 0.8 s (120.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3289 tokens parked in RAM in 3 ms (21 parked, 6.8 GiB)
+mg serve: back to position 0 (asked 62 of 3386)
+q4e serve: prompt 1430 = 0 reused + 1430 read in 6381 ms (224.1 tok/s), 97 generated in 784 ms (123.7 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1430 tokens (0 reused, 1430 read in 6.4 s), tokenize 7 ms, 97 written in 0.8 s (123.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1430 tokens parked in RAM in 52 ms (22 parked, 6.9 GiB)
+mg serve: a conversation of 60293 tokens back from RAM in 75 ms (60293 shared)
+q4e serve: prompt 60331 = 60293 reused + 38 read in 500 ms (76.0 tok/s), 10 generated in 172 ms (58.2 tok/s), 4 windows, drafts 5 of 7, stop
+mg_server: request: prompt 60331 tokens (60293 reused, 38 read in 0.5 s), tokenize 155 ms, 10 written in 0.2 s (58.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 60331 tokens parked in RAM in 61 ms (22 parked, 6.9 GiB)
+mg serve: a conversation of 3289 tokens back from RAM in 18 ms (3289 shared)
+q4e serve: prompt 3389 = 3289 reused + 100 read in 591 ms (169.3 tok/s), 21 generated in 245 ms (85.7 tok/s), 8 windows, drafts 12 of 12, stop
+mg_server: request: prompt 3389 tokens (3289 reused, 100 read in 0.6 s), tokenize 10 ms, 21 written in 0.2 s (85.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3389 tokens parked in RAM in 51 ms (22 parked, 7.1 GiB)
+mg serve: a conversation of 60331 tokens back from RAM in 75 ms (60331 shared)
+q4e serve: prompt 60361 = 60331 reused + 30 read in 429 ms (69.9 tok/s), 66 generated in 617 ms (107.0 tok/s), 10 windows, drafts 56 of 64, stop
+mg_server: request: prompt 60361 tokens (60331 reused, 30 read in 0.4 s), tokenize 155 ms, 66 written in 0.6 s (107.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 60361 tokens parked in RAM in 61 ms (22 parked, 7.1 GiB)
+mg serve: a conversation of 1430 tokens back from RAM in 9 ms (1430 shared)
+q4e serve: prompt 1530 = 1430 reused + 100 read in 494 ms (202.3 tok/s), 23 generated in 249 ms (92.3 tok/s), 8 windows, drafts 15 of 15, stop
+mg_server: request: prompt 1530 tokens (1430 reused, 100 read in 0.5 s), tokenize 4 ms, 23 written in 0.2 s (92.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1530 tokens parked in RAM in 50 ms (22 parked, 7.2 GiB)
+mg serve: a conversation of 3389 tokens back from RAM in 18 ms (2590 shared)
+mg serve: back to position 2590 (asked 2590 of 3389)
+q4e serve: prompt 2842 = 2590 reused + 252 read in 1014 ms (248.4 tok/s), 1115 generated in 14949 ms (74.6 tok/s), 276 windows, drafts 839 of 962, stop
+mg_server: request: prompt 2842 tokens (2590 reused, 252 read in 1.0 s), tokenize 7 ms, 1115 written in 14.9 s (74.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2842 tokens parked in RAM in 3 ms (22 parked, 7.1 GiB)
+mg serve: a conversation of 60361 tokens back from RAM in 75 ms (60361 shared)
+q4e serve: prompt 62483 = 60361 reused + 2122 read in 13571 ms (156.4 tok/s), 16 generated in 141 ms (113.5 tok/s), 2 windows, drafts 13 of 14, stop
+mg_server: request: prompt 62483 tokens (60361 reused, 2122 read in 13.6 s), tokenize 128 ms, 16 written in 0.1 s (113.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 62483 tokens parked in RAM in 63 ms (22 parked, 7.1 GiB)
+mg serve: a conversation of 1530 tokens back from RAM in 9 ms (731 shared)
+mg serve: back to position 731 (asked 731 of 1530)
+q4e serve: prompt 983 = 731 reused + 252 read in 1024 ms (246.1 tok/s), 1530 generated in 19156 ms (79.9 tok/s), 396 windows, drafts 1133 of 1316, stop
+mg_server: request: prompt 983 tokens (731 reused, 252 read in 1.0 s), tokenize 3 ms, 1530 written in 19.2 s (79.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 62483 tokens back from RAM in 77 ms (62483 shared)
+q4e serve: prompt 62519 = 62483 reused + 36 read in 547 ms (65.8 tok/s), 66 generated in 936 ms (70.5 tok/s), 10 windows, drafts 56 of 67, stop
+mg_server: request: prompt 62519 tokens (62483 reused, 36 read in 0.5 s), tokenize 158 ms, 66 written in 0.9 s (70.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 62519 tokens parked in RAM in 63 ms (21 parked, 6.8 GiB)
+mg serve: back to position 0 (asked 43 of 62585)
+q4e serve: prompt 3287 = 0 reused + 3287 read in 15462 ms (212.6 tok/s), 97 generated in 865 ms (112.1 tok/s), 14 windows, drafts 83 of 88, stop
+mg_server: request: prompt 3287 tokens (0 reused, 3287 read in 15.5 s), tokenize 10 ms, 97 written in 0.9 s (112.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3287 tokens parked in RAM in 3 ms (22 parked, 7.1 GiB)
+mg serve: back to position 0 (asked 62 of 3384)
+q4e serve: prompt 1426 = 0 reused + 1426 read in 6687 ms (213.3 tok/s), 97 generated in 791 ms (122.7 tok/s), 13 windows, drafts 84 of 85, stop
+mg_server: request: prompt 1426 tokens (0 reused, 1426 read in 6.7 s), tokenize 5 ms, 97 written in 0.8 s (122.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1426 tokens parked in RAM in 2 ms (23 parked, 7.2 GiB)
+mg serve: a conversation of 62519 tokens back from RAM in 77 ms (62519 shared)
+q4e serve: prompt 64639 = 62519 reused + 2120 read in 13047 ms (162.5 tok/s), 16 generated in 140 ms (114.1 tok/s), 2 windows, drafts 13 of 14, stop
+mg_server: request: prompt 64639 tokens (62519 reused, 2120 read in 13.0 s), tokenize 133 ms, 16 written in 0.1 s (114.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 64639 tokens parked in RAM in 65 ms (23 parked, 7.2 GiB)
+mg serve: a conversation of 3287 tokens back from RAM in 18 ms (3287 shared)
+q4e serve: prompt 3387 = 3287 reused + 100 read in 710 ms (140.8 tok/s), 23 generated in 276 ms (83.3 tok/s), 8 windows, drafts 15 of 15, stop
+mg_server: request: prompt 3387 tokens (3287 reused, 100 read in 0.7 s), tokenize 8 ms, 23 written in 0.3 s (83.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3387 tokens parked in RAM in 55 ms (23 parked, 7.4 GiB)
+mg serve: a conversation of 64639 tokens back from RAM in 79 ms (64639 shared)
+q4e serve: prompt 64675 = 64639 reused + 36 read in 506 ms (71.2 tok/s), 66 generated in 636 ms (103.8 tok/s), 10 windows, drafts 56 of 62, stop
+mg_server: request: prompt 64675 tokens (64639 reused, 36 read in 0.5 s), tokenize 163 ms, 66 written in 0.6 s (103.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 64675 tokens parked in RAM in 65 ms (23 parked, 7.4 GiB)
+mg serve: a conversation of 1426 tokens back from RAM in 9 ms (1426 shared)
+q4e serve: prompt 1526 = 1426 reused + 100 read in 509 ms (196.3 tok/s), 23 generated in 209 ms (110.0 tok/s), 6 windows, drafts 17 of 17, stop
+mg_server: request: prompt 1526 tokens (1426 reused, 100 read in 0.5 s), tokenize 6 ms, 23 written in 0.2 s (110.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1526 tokens parked in RAM in 51 ms (23 parked, 7.6 GiB)
+mg serve: a conversation of 64675 tokens back from RAM in 80 ms (64675 shared)
+q4e serve: prompt 66794 = 64675 reused + 2119 read in 10926 ms (193.9 tok/s), 16 generated in 188 ms (85.1 tok/s), 3 windows, drafts 13 of 15, stop
+mg_server: request: prompt 66794 tokens (64675 reused, 2119 read in 10.9 s), tokenize 135 ms, 16 written in 0.2 s (85.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 66794 tokens parked in RAM in 134 ms (23 parked, 7.6 GiB)
+mg serve: a conversation of 3387 tokens back from RAM in 18 ms (2588 shared)
+mg serve: back to position 2588 (asked 2588 of 3387)
+q4e serve: prompt 2840 = 2588 reused + 252 read in 1078 ms (233.8 tok/s), 911 generated in 11082 ms (82.2 tok/s), 238 windows, drafts 672 of 784, stop
+mg_server: request: prompt 2840 tokens (2588 reused, 252 read in 1.1 s), tokenize 8 ms, 911 written in 11.1 s (82.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2840 tokens parked in RAM in 3 ms (23 parked, 7.4 GiB)
+mg serve: a conversation of 1526 tokens back from RAM in 9 ms (727 shared)
+mg serve: back to position 727 (asked 727 of 1526)
+q4e serve: prompt 979 = 727 reused + 252 read in 1448 ms (174.0 tok/s), 793 generated in 10610 ms (74.7 tok/s), 202 windows, drafts 590 of 671, stop
+mg_server: request: prompt 979 tokens (727 reused, 252 read in 1.4 s), tokenize 4 ms, 793 written in 10.6 s (74.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 66794 tokens back from RAM in 82 ms (66794 shared)
+q4e serve: prompt 66830 = 66794 reused + 36 read in 556 ms (64.8 tok/s), 66 generated in 931 ms (70.9 tok/s), 10 windows, drafts 56 of 65, stop
+mg_server: request: prompt 66830 tokens (66794 reused, 36 read in 0.6 s), tokenize 136 ms, 66 written in 0.9 s (70.9 tok/s), 1 tool calls, stop
+mg serve: a conversation of 66830 tokens parked in RAM in 68 ms (22 parked, 7.1 GiB)
+mg serve: back to position 0 (asked 43 of 66896)
+q4e serve: prompt 5816 = 0 reused + 5816 read in 28019 ms (207.6 tok/s), 97 generated in 858 ms (113.0 tok/s), 17 windows, drafts 80 of 82, stop
+mg_server: request: prompt 5816 tokens (0 reused, 5816 read in 28.0 s), tokenize 13 ms, 97 written in 0.9 s (113.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5816 tokens parked in RAM in 6 ms (23 parked, 7.4 GiB)
+mg serve: a conversation of 66830 tokens back from RAM in 81 ms (66830 shared)
+q4e serve: prompt 68948 = 66830 reused + 2118 read in 12119 ms (174.8 tok/s), 16 generated in 178 ms (89.9 tok/s), 3 windows, drafts 12 of 12, stop
+mg_server: request: prompt 68948 tokens (66830 reused, 2118 read in 12.1 s), tokenize 178 ms, 16 written in 0.2 s (89.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 68948 tokens parked in RAM in 70 ms (23 parked, 7.4 GiB)
+mg serve: back to position 0 (asked 43 of 68963)
+q4e serve: prompt 3295 = 0 reused + 3295 read in 13996 ms (235.4 tok/s), 97 generated in 807 ms (120.2 tok/s), 16 windows, drafts 80 of 80, stop
+mg_server: request: prompt 3295 tokens (0 reused, 3295 read in 14.0 s), tokenize 8 ms, 97 written in 0.8 s (120.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3295 tokens parked in RAM in 60 ms (24 parked, 7.7 GiB)
+mg serve: a conversation of 68948 tokens back from RAM in 84 ms (68948 shared)
+q4e serve: prompt 68984 = 68948 reused + 36 read in 531 ms (67.8 tok/s), 66 generated in 798 ms (82.7 tok/s), 12 windows, drafts 54 of 55, stop
+mg_server: request: prompt 68984 tokens (68948 reused, 36 read in 0.5 s), tokenize 157 ms, 66 written in 0.8 s (82.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 68984 tokens parked in RAM in 70 ms (24 parked, 7.7 GiB)
+mg serve: a conversation of 5816 tokens back from RAM in 21 ms (5816 shared)
+q4e serve: prompt 5917 = 5816 reused + 101 read in 622 ms (162.5 tok/s), 21 generated in 272 ms (77.2 tok/s), 8 windows, drafts 12 of 14, stop
+mg_server: request: prompt 5917 tokens (5816 reused, 101 read in 0.6 s), tokenize 12 ms, 21 written in 0.3 s (77.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5917 tokens parked in RAM in 111 ms (24 parked, 7.9 GiB)
+mg serve: a conversation of 68984 tokens back from RAM in 84 ms (68984 shared)
+q4e serve: prompt 71103 = 68984 reused + 2119 read in 11377 ms (186.3 tok/s), 16 generated in 350 ms (45.7 tok/s), 4 windows, drafts 12 of 17, stop
+mg_server: request: prompt 71103 tokens (68984 reused, 2119 read in 11.4 s), tokenize 145 ms, 16 written in 0.4 s (45.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 71103 tokens parked in RAM in 121 ms (24 parked, 7.9 GiB)
+mg serve: a conversation of 5917 tokens back from RAM in 21 ms (5117 shared)
+mg serve: back to position 5117 (asked 5117 of 5917)
+q4e serve: prompt 5371 = 5117 reused + 254 read in 1545 ms (164.4 tok/s), 883 generated in 10037 ms (88.0 tok/s), 213 windows, drafts 670 of 741, stop
+mg_server: request: prompt 5371 tokens (5117 reused, 254 read in 1.5 s), tokenize 10 ms, 883 written in 10.0 s (88.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5371 tokens parked in RAM in 6 ms (24 parked, 7.8 GiB)
+mg serve: a conversation of 71103 tokens back from RAM in 86 ms (71103 shared)
+q4e serve: prompt 71141 = 71103 reused + 38 read in 541 ms (70.3 tok/s), 31 generated in 575 ms (53.9 tok/s), 11 windows, drafts 19 of 24, stop
+mg_server: request: prompt 71141 tokens (71103 reused, 38 read in 0.5 s), tokenize 154 ms, 31 written in 0.6 s (53.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 71141 tokens parked in RAM in 72 ms (24 parked, 7.8 GiB)
+mg serve: a conversation of 3295 tokens back from RAM in 18 ms (3295 shared)
+q4e serve: prompt 3396 = 3295 reused + 101 read in 603 ms (167.6 tok/s), 25 generated in 306 ms (81.6 tok/s), 8 windows, drafts 16 of 17, stop
+mg_server: request: prompt 3396 tokens (3295 reused, 101 read in 0.6 s), tokenize 7 ms, 25 written in 0.3 s (81.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3396 tokens parked in RAM in 4 ms (24 parked, 7.9 GiB)
+mg serve: a conversation of 71141 tokens back from RAM in 86 ms (71141 shared)
+q4e serve: prompt 71171 = 71141 reused + 30 read in 500 ms (60.0 tok/s), 66 generated in 820 ms (80.5 tok/s), 10 windows, drafts 56 of 65, stop
+mg_server: request: prompt 71171 tokens (71141 reused, 30 read in 0.5 s), tokenize 147 ms, 66 written in 0.8 s (80.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 71171 tokens parked in RAM in 72 ms (24 parked, 7.9 GiB)
+mg serve: back to position 0 (asked 43 of 71237)
+q4e serve: prompt 3295 = 0 reused + 3295 read in 15238 ms (216.2 tok/s), 97 generated in 749 ms (129.6 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3295 tokens (0 reused, 3295 read in 15.2 s), tokenize 7 ms, 97 written in 0.7 s (129.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3295 tokens parked in RAM in 3 ms (24 parked, 7.9 GiB)
+mg serve: a conversation of 71171 tokens back from RAM in 86 ms (71171 shared)
+q4e serve: prompt 73291 = 71171 reused + 2120 read in 12967 ms (163.5 tok/s), 16 generated in 255 ms (62.7 tok/s), 3 windows, drafts 13 of 21, stop
+mg_server: request: prompt 73291 tokens (71171 reused, 2120 read in 13.0 s), tokenize 154 ms, 16 written in 0.3 s (62.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 73291 tokens parked in RAM in 74 ms (24 parked, 7.9 GiB)
+mg serve: a conversation of 3396 tokens back from RAM in 18 ms (2596 shared)
+mg serve: back to position 2596 (asked 2596 of 3396)
+q4e serve: prompt 2849 = 2596 reused + 253 read in 1171 ms (216.1 tok/s), 831 generated in 10385 ms (80.0 tok/s), 222 windows, drafts 608 of 734, stop
+mg_server: request: prompt 2849 tokens (2596 reused, 253 read in 1.2 s), tokenize 9 ms, 831 written in 10.4 s (80.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2849 tokens parked in RAM in 3 ms (24 parked, 7.8 GiB)
+mg serve: a conversation of 3295 tokens back from RAM in 19 ms (3295 shared)
+q4e serve: prompt 3396 = 3295 reused + 101 read in 830 ms (121.7 tok/s), 21 generated in 286 ms (73.5 tok/s), 6 windows, drafts 14 of 15, stop
+mg_server: request: prompt 3396 tokens (3295 reused, 101 read in 0.8 s), tokenize 9 ms, 21 written in 0.3 s (73.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3396 tokens parked in RAM in 4 ms (24 parked, 7.9 GiB)
+mg serve: back to position 0 (asked 43 of 3416)
+q4e serve: prompt 6340 = 0 reused + 6340 read in 30617 ms (207.1 tok/s), 90 generated in 781 ms (115.2 tok/s), 15 windows, drafts 75 of 79, stop
+mg_server: request: prompt 6340 tokens (0 reused, 6340 read in 30.6 s), tokenize 16 ms, 90 written in 0.8 s (115.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 6340 tokens parked in RAM in 7 ms (24 parked, 8.0 GiB)
+mg serve: back to position 0 (asked 43 of 6430)
+q4e serve: prompt 1431 = 0 reused + 1431 read in 6107 ms (234.3 tok/s), 97 generated in 758 ms (128.0 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1431 tokens (0 reused, 1431 read in 6.1 s), tokenize 7 ms, 97 written in 0.8 s (128.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1431 tokens parked in RAM in 2 ms (24 parked, 7.9 GiB)
+mg serve: a conversation of 6340 tokens back from RAM in 21 ms (6340 shared)
+q4e serve: prompt 8476 = 6340 reused + 2136 read in 9549 ms (223.7 tok/s), 63 generated in 854 ms (73.8 tok/s), 21 windows, drafts 42 of 54, stop
+mg_server: request: prompt 8476 tokens (6340 reused, 2136 read in 9.5 s), tokenize 21 ms, 63 written in 0.9 s (73.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 8476 tokens parked in RAM in 9 ms (23 parked, 7.8 GiB)
+mg serve: a conversation of 3396 tokens back from RAM in 18 ms (2596 shared)
+mg serve: back to position 2596 (asked 2596 of 3396)
+q4e serve: prompt 2850 = 2596 reused + 254 read in 1160 ms (218.9 tok/s), 266 generated in 5120 ms (52.0 tok/s), 146 windows, drafts 120 of 228, stop
+mg_server: request: prompt 2850 tokens (2596 reused, 254 read in 1.2 s), tokenize 11 ms, 266 written in 5.1 s (52.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2850 tokens parked in RAM in 3 ms (23 parked, 7.6 GiB)
+mg serve: a conversation of 1431 tokens back from RAM in 9 ms (1431 shared)
+q4e serve: prompt 1532 = 1431 reused + 101 read in 571 ms (177.0 tok/s), 25 generated in 320 ms (78.1 tok/s), 7 windows, drafts 17 of 29, stop
+mg_server: request: prompt 1532 tokens (1431 reused, 101 read in 0.6 s), tokenize 10 ms, 25 written in 0.3 s (78.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1532 tokens parked in RAM in 2 ms (23 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 65 of 1556)
+q4e serve: prompt 3289 = 0 reused + 3289 read in 14156 ms (232.3 tok/s), 97 generated in 779 ms (124.5 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3289 tokens (0 reused, 3289 read in 14.2 s), tokenize 9 ms, 97 written in 0.8 s (124.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3289 tokens parked in RAM in 3 ms (24 parked, 7.9 GiB)
+mg serve: a conversation of 1532 tokens back from RAM in 9 ms (732 shared)
+mg serve: back to position 732 (asked 732 of 1532)
+q4e serve: prompt 986 = 732 reused + 254 read in 1136 ms (223.7 tok/s), 903 generated in 12241 ms (73.8 tok/s), 220 windows, drafts 683 of 841, stop
+mg_server: request: prompt 986 tokens (732 reused, 254 read in 1.1 s), tokenize 5 ms, 903 written in 12.2 s (73.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 8476 tokens back from RAM in 24 ms (8476 shared)
+q4e serve: prompt 8521 = 8476 reused + 45 read in 455 ms (99.0 tok/s), 76 generated in 894 ms (85.0 tok/s), 11 windows, drafts 65 of 71, stop
+mg_server: request: prompt 8521 tokens (8476 reused, 45 read in 0.5 s), tokenize 32 ms, 76 written in 0.9 s (85.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 8521 tokens parked in RAM in 9 ms (23 parked, 7.8 GiB)
+mg serve: a conversation of 3289 tokens back from RAM in 18 ms (3289 shared)
+q4e serve: prompt 3390 = 3289 reused + 101 read in 795 ms (127.1 tok/s), 16 generated in 327 ms (49.0 tok/s), 6 windows, drafts 10 of 19, stop
+mg_server: request: prompt 3390 tokens (3289 reused, 101 read in 0.8 s), tokenize 17 ms, 16 written in 0.3 s (49.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3390 tokens parked in RAM in 4 ms (23 parked, 8.0 GiB)
+mg serve: back to position 0 (asked 65 of 3406)
+q4e serve: prompt 3284 = 0 reused + 3284 read in 16165 ms (203.2 tok/s), 97 generated in 805 ms (120.5 tok/s), 14 windows, drafts 83 of 88, stop
+mg_server: request: prompt 3284 tokens (0 reused, 3284 read in 16.2 s), tokenize 6 ms, 97 written in 0.8 s (120.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3284 tokens parked in RAM in 3 ms (23 parked, 7.9 GiB)
+mg serve: a conversation of 3390 tokens back from RAM in 18 ms (2590 shared)
+mg serve: back to position 2590 (asked 2590 of 3390)
+q4e serve: prompt 2844 = 2590 reused + 254 read in 1199 ms (211.9 tok/s), 928 generated in 10180 ms (91.2 tok/s), 191 windows, drafts 737 of 968, stop
+mg_server: request: prompt 2844 tokens (2590 reused, 254 read in 1.2 s), tokenize 12 ms, 928 written in 10.2 s (91.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2844 tokens parked in RAM in 3 ms (23 parked, 7.8 GiB)
+mg serve: a conversation of 8521 tokens back from RAM in 24 ms (8521 shared)
+q4e serve: prompt 10635 = 8521 reused + 2114 read in 9956 ms (212.3 tok/s), 52 generated in 660 ms (78.8 tok/s), 14 windows, drafts 37 of 54, stop
+mg_server: request: prompt 10635 tokens (8521 reused, 2114 read in 10.0 s), tokenize 40 ms, 52 written in 0.7 s (78.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 10635 tokens parked in RAM in 11 ms (23 parked, 7.8 GiB)
+mg serve: back to position 0 (asked 43 of 10686)
+q4e serve: prompt 3286 = 0 reused + 3286 read in 14558 ms (225.7 tok/s), 97 generated in 804 ms (120.7 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3286 tokens (0 reused, 3286 read in 14.6 s), tokenize 10 ms, 97 written in 0.8 s (120.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3286 tokens parked in RAM in 3 ms (23 parked, 7.8 GiB)
+mg serve: a conversation of 3284 tokens back from RAM in 18 ms (3284 shared)
+q4e serve: prompt 3385 = 3284 reused + 101 read in 584 ms (172.9 tok/s), 21 generated in 274 ms (76.6 tok/s), 8 windows, drafts 13 of 14, stop
+mg_server: request: prompt 3385 tokens (3284 reused, 101 read in 0.6 s), tokenize 16 ms, 21 written in 0.3 s (76.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3385 tokens parked in RAM in 4 ms (23 parked, 8.0 GiB)
+mg serve: a conversation of 3286 tokens back from RAM in 18 ms (3286 shared)
+q4e serve: prompt 3387 = 3286 reused + 101 read in 583 ms (173.2 tok/s), 21 generated in 261 ms (80.3 tok/s), 7 windows, drafts 13 of 17, stop
+mg_server: request: prompt 3387 tokens (3286 reused, 101 read in 0.6 s), tokenize 10 ms, 21 written in 0.3 s (80.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3387 tokens parked in RAM in 4 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 3385 tokens back from RAM in 18 ms (2585 shared)
+mg serve: back to position 2585 (asked 2585 of 3385)
+q4e serve: prompt 2839 = 2585 reused + 254 read in 1204 ms (211.0 tok/s), 1107 generated in 14330 ms (77.2 tok/s), 265 windows, drafts 841 of 977, stop
+mg_server: request: prompt 2839 tokens (2585 reused, 254 read in 1.2 s), tokenize 8 ms, 1107 written in 14.3 s (77.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2839 tokens parked in RAM in 3 ms (22 parked, 7.8 GiB)
+mg serve: a conversation of 10635 tokens back from RAM in 26 ms (10635 shared)
+q4e serve: prompt 10680 = 10635 reused + 45 read in 433 ms (103.9 tok/s), 76 generated in 854 ms (89.0 tok/s), 11 windows, drafts 65 of 69, stop
+mg_server: request: prompt 10680 tokens (10635 reused, 45 read in 0.4 s), tokenize 44 ms, 76 written in 0.9 s (89.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 10680 tokens parked in RAM in 11 ms (22 parked, 7.8 GiB)
+mg serve: a conversation of 3387 tokens back from RAM in 18 ms (2587 shared)
+mg serve: back to position 2587 (asked 2587 of 3387)
+q4e serve: prompt 2841 = 2587 reused + 254 read in 1543 ms (164.7 tok/s), 841 generated in 12365 ms (68.0 tok/s), 222 windows, drafts 619 of 710, stop
+mg_server: request: prompt 2841 tokens (2587 reused, 254 read in 1.5 s), tokenize 14 ms, 841 written in 12.4 s (68.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2841 tokens parked in RAM in 3 ms (22 parked, 7.6 GiB)
+mg serve: a conversation of 10680 tokens back from RAM in 26 ms (10680 shared)
+q4e serve: prompt 12801 = 10680 reused + 2121 read in 11042 ms (192.1 tok/s), 41 generated in 411 ms (99.8 tok/s), 8 windows, drafts 33 of 37, stop
+mg_server: request: prompt 12801 tokens (10680 reused, 2121 read in 11.0 s), tokenize 30 ms, 41 written in 0.4 s (99.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 12801 tokens parked in RAM in 13 ms (22 parked, 7.6 GiB)
+mg serve: back to position 0 (asked 43 of 12842)
+q4e serve: prompt 1432 = 0 reused + 1432 read in 6237 ms (229.6 tok/s), 97 generated in 766 ms (126.7 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1432 tokens (0 reused, 1432 read in 6.2 s), tokenize 8 ms, 97 written in 0.8 s (126.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1432 tokens parked in RAM in 2 ms (23 parked, 7.8 GiB)
+mg serve: a conversation of 12801 tokens back from RAM in 27 ms (12801 shared)
+q4e serve: prompt 12849 = 12801 reused + 48 read in 358 ms (134.2 tok/s), 76 generated in 631 ms (120.4 tok/s), 10 windows, drafts 66 of 70, stop
+mg_server: request: prompt 12849 tokens (12801 reused, 48 read in 0.4 s), tokenize 51 ms, 76 written in 0.6 s (120.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 12849 tokens parked in RAM in 13 ms (23 parked, 7.8 GiB)
+mg serve: back to position 0 (asked 43 of 12925)
+q4e serve: prompt 5832 = 0 reused + 5832 read in 25724 ms (226.7 tok/s), 97 generated in 808 ms (120.0 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5832 tokens (0 reused, 5832 read in 25.7 s), tokenize 22 ms, 97 written in 0.8 s (120.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5832 tokens parked in RAM in 6 ms (23 parked, 7.8 GiB)
+mg serve: a conversation of 1432 tokens back from RAM in 9 ms (1432 shared)
+q4e serve: prompt 1533 = 1432 reused + 101 read in 579 ms (174.3 tok/s), 21 generated in 269 ms (78.0 tok/s), 7 windows, drafts 13 of 18, stop
+mg_server: request: prompt 1533 tokens (1432 reused, 101 read in 0.6 s), tokenize 11 ms, 21 written in 0.3 s (78.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1533 tokens parked in RAM in 2 ms (23 parked, 7.9 GiB)
+mg serve: a conversation of 5832 tokens back from RAM in 21 ms (5832 shared)
+q4e serve: prompt 5933 = 5832 reused + 101 read in 597 ms (169.2 tok/s), 21 generated in 254 ms (82.5 tok/s), 7 windows, drafts 13 of 14, stop
+mg_server: request: prompt 5933 tokens (5832 reused, 101 read in 0.6 s), tokenize 16 ms, 21 written in 0.3 s (82.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5933 tokens parked in RAM in 6 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 1533 tokens back from RAM in 9 ms (733 shared)
+mg serve: back to position 733 (asked 733 of 1533)
+q4e serve: prompt 987 = 733 reused + 254 read in 1162 ms (218.5 tok/s), 1510 generated in 17398 ms (86.8 tok/s), 362 windows, drafts 1148 of 1307, stop
+mg_server: request: prompt 987 tokens (733 reused, 254 read in 1.2 s), tokenize 5 ms, 1510 written in 17.4 s (86.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 12849 tokens back from RAM in 28 ms (12849 shared)
+q4e serve: prompt 14959 = 12849 reused + 2110 read in 10104 ms (208.8 tok/s), 25 generated in 293 ms (85.2 tok/s), 5 windows, drafts 20 of 29, stop
+mg_server: request: prompt 14959 tokens (12849 reused, 2110 read in 10.1 s), tokenize 56 ms, 25 written in 0.3 s (85.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 14959 tokens parked in RAM in 15 ms (21 parked, 7.6 GiB)
+mg serve: a conversation of 5933 tokens back from RAM in 21 ms (5133 shared)
+mg serve: back to position 5133 (asked 5133 of 5933)
+q4e serve: prompt 5387 = 5133 reused + 254 read in 1232 ms (206.2 tok/s), 820 generated in 11094 ms (73.9 tok/s), 208 windows, drafts 611 of 699, stop
+mg_server: request: prompt 5387 tokens (5133 reused, 254 read in 1.2 s), tokenize 23 ms, 820 written in 11.1 s (73.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5387 tokens parked in RAM in 6 ms (21 parked, 7.4 GiB)
+mg serve: back to position 0 (asked 65 of 6206)
+q4e serve: prompt 5830 = 0 reused + 5830 read in 27222 ms (214.2 tok/s), 97 generated in 840 ms (115.4 tok/s), 14 windows, drafts 83 of 88, stop
+mg_server: request: prompt 5830 tokens (0 reused, 5830 read in 27.2 s), tokenize 11 ms, 97 written in 0.8 s (115.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5830 tokens parked in RAM in 6 ms (22 parked, 7.7 GiB)
+mg serve: a conversation of 14959 tokens back from RAM in 30 ms (14959 shared)
+q4e serve: prompt 15004 = 14959 reused + 45 read in 365 ms (123.2 tok/s), 76 generated in 720 ms (105.5 tok/s), 11 windows, drafts 65 of 73, stop
+mg_server: request: prompt 15004 tokens (14959 reused, 45 read in 0.4 s), tokenize 60 ms, 76 written in 0.7 s (105.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 15004 tokens parked in RAM in 15 ms (22 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 43 of 15080)
+q4e serve: prompt 3294 = 0 reused + 3294 read in 15094 ms (218.2 tok/s), 97 generated in 819 ms (118.4 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3294 tokens (0 reused, 3294 read in 15.1 s), tokenize 9 ms, 97 written in 0.8 s (118.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3294 tokens parked in RAM in 3 ms (23 parked, 7.9 GiB)
+mg serve: a conversation of 15004 tokens back from RAM in 30 ms (15004 shared)
+q4e serve: prompt 17122 = 15004 reused + 2118 read in 9634 ms (219.9 tok/s), 39 generated in 347 ms (112.2 tok/s), 6 windows, drafts 33 of 40, stop
+mg_server: request: prompt 17122 tokens (15004 reused, 2118 read in 9.6 s), tokenize 65 ms, 39 written in 0.3 s (112.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 17122 tokens parked in RAM in 17 ms (23 parked, 8.0 GiB)
+mg serve: a conversation of 5830 tokens back from RAM in 21 ms (5830 shared)
+q4e serve: prompt 5931 = 5830 reused + 101 read in 564 ms (179.2 tok/s), 25 generated in 380 ms (65.7 tok/s), 10 windows, drafts 15 of 25, stop
+mg_server: request: prompt 5931 tokens (5830 reused, 101 read in 0.6 s), tokenize 12 ms, 25 written in 0.4 s (65.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5931 tokens parked in RAM in 6 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 17122 tokens back from RAM in 32 ms (17122 shared)
+q4e serve: prompt 17169 = 17122 reused + 47 read in 351 ms (133.7 tok/s), 200 generated in 3247 ms (61.6 tok/s), 90 windows, drafts 109 of 155, length
+mg_server: request: prompt 17169 tokens (17122 reused, 47 read in 0.4 s), tokenize 66 ms, 200 written in 3.2 s (61.6 tok/s), 0 tool calls, length
+mg serve: a conversation of 17169 tokens parked in RAM in 17 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 3294 tokens back from RAM in 18 ms (3294 shared)
+q4e serve: prompt 3394 = 3294 reused + 100 read in 563 ms (177.6 tok/s), 16 generated in 166 ms (96.2 tok/s), 4 windows, drafts 11 of 14, stop
+mg_server: request: prompt 3394 tokens (3294 reused, 100 read in 0.6 s), tokenize 8 ms, 16 written in 0.2 s (96.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3394 tokens parked in RAM in 4 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 17169 tokens back from RAM in 32 ms (17169 shared)
+q4e serve: prompt 17193 = 17169 reused + 24 read in 278 ms (86.4 tok/s), 79 generated in 699 ms (113.0 tok/s), 11 windows, drafts 68 of 75, stop
+mg_server: request: prompt 17193 tokens (17169 reused, 24 read in 0.3 s), tokenize 40 ms, 79 written in 0.7 s (113.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 17193 tokens parked in RAM in 17 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 5931 tokens back from RAM in 21 ms (5131 shared)
+mg serve: back to position 5131 (asked 5131 of 5931)
+q4e serve: prompt 5385 = 5131 reused + 254 read in 1160 ms (218.9 tok/s), 1326 generated in 18877 ms (70.2 tok/s), 331 windows, drafts 995 of 1300, stop
+mg_server: request: prompt 5385 tokens (5131 reused, 254 read in 1.2 s), tokenize 11 ms, 1326 written in 18.9 s (70.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5385 tokens parked in RAM in 6 ms (21 parked, 7.7 GiB)
+mg serve: a conversation of 3394 tokens back from RAM in 19 ms (2595 shared)
+mg serve: back to position 2595 (asked 2595 of 3394)
+q4e serve: prompt 2846 = 2595 reused + 251 read in 1492 ms (168.3 tok/s), 886 generated in 12725 ms (69.6 tok/s), 245 windows, drafts 640 of 716, stop
+mg_server: request: prompt 2846 tokens (2595 reused, 251 read in 1.5 s), tokenize 7 ms, 886 written in 12.7 s (69.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2846 tokens parked in RAM in 3 ms (21 parked, 7.5 GiB)
+mg serve: a conversation of 17193 tokens back from RAM in 32 ms (17193 shared)
+q4e serve: prompt 19313 = 17193 reused + 2120 read in 12212 ms (173.6 tok/s), 82 generated in 1304 ms (62.9 tok/s), 30 windows, drafts 51 of 64, stop
+mg_server: request: prompt 19313 tokens (17193 reused, 2120 read in 12.2 s), tokenize 49 ms, 82 written in 1.3 s (62.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 19313 tokens parked in RAM in 20 ms (21 parked, 7.5 GiB)
+mg serve: back to position 0 (asked 43 of 19394)
+q4e serve: prompt 1432 = 0 reused + 1432 read in 6635 ms (215.8 tok/s), 97 generated in 749 ms (129.6 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1432 tokens (0 reused, 1432 read in 6.6 s), tokenize 8 ms, 97 written in 0.7 s (129.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1432 tokens parked in RAM in 2 ms (22 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 62 of 1529)
+q4e serve: prompt 5824 = 0 reused + 5824 read in 24547 ms (237.3 tok/s), 97 generated in 771 ms (125.9 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5824 tokens (0 reused, 5824 read in 24.5 s), tokenize 20 ms, 97 written in 0.8 s (125.9 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5824 tokens parked in RAM in 6 ms (23 parked, 8.0 GiB)
+mg serve: a conversation of 19313 tokens back from RAM in 34 ms (19313 shared)
+q4e serve: prompt 19361 = 19313 reused + 48 read in 362 ms (132.5 tok/s), 76 generated in 714 ms (106.4 tok/s), 11 windows, drafts 65 of 77, stop
+mg_server: request: prompt 19361 tokens (19313 reused, 48 read in 0.4 s), tokenize 57 ms, 76 written in 0.7 s (106.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 19361 tokens parked in RAM in 20 ms (23 parked, 8.0 GiB)
+mg serve: a conversation of 1432 tokens back from RAM in 9 ms (1432 shared)
+q4e serve: prompt 1532 = 1432 reused + 100 read in 536 ms (186.6 tok/s), 20 generated in 240 ms (83.2 tok/s), 7 windows, drafts 12 of 13, stop
+mg_server: request: prompt 1532 tokens (1432 reused, 100 read in 0.5 s), tokenize 12 ms, 20 written in 0.2 s (83.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1532 tokens parked in RAM in 2 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 5824 tokens back from RAM in 21 ms (5824 shared)
+q4e serve: prompt 5925 = 5824 reused + 101 read in 571 ms (176.9 tok/s), 21 generated in 244 ms (85.9 tok/s), 7 windows, drafts 14 of 14, stop
+mg_server: request: prompt 5925 tokens (5824 reused, 101 read in 0.6 s), tokenize 12 ms, 21 written in 0.2 s (85.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5925 tokens parked in RAM in 6 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 1532 tokens back from RAM in 9 ms (733 shared)
+mg serve: back to position 733 (asked 733 of 1532)
+q4e serve: prompt 985 = 733 reused + 252 read in 1116 ms (225.7 tok/s), 869 generated in 12387 ms (70.2 tok/s), 234 windows, drafts 635 of 751, stop
+mg_server: request: prompt 985 tokens (733 reused, 252 read in 1.1 s), tokenize 3 ms, 869 written in 12.4 s (70.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5925 tokens back from RAM in 21 ms (5125 shared)
+mg serve: back to position 5125 (asked 5125 of 5925)
+q4e serve: prompt 5378 = 5125 reused + 253 read in 1625 ms (155.7 tok/s), 1202 generated in 14015 ms (85.8 tok/s), 272 windows, drafts 930 of 1044, stop
+mg_server: request: prompt 5378 tokens (5125 reused, 253 read in 1.6 s), tokenize 8 ms, 1202 written in 14.0 s (85.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5378 tokens parked in RAM in 6 ms (20 parked, 7.2 GiB)
+mg serve: a conversation of 19361 tokens back from RAM in 34 ms (19361 shared)
+q4e serve: prompt 21483 = 19361 reused + 2122 read in 11205 ms (189.4 tok/s), 25 generated in 268 ms (93.1 tok/s), 4 windows, drafts 21 of 28, stop
+mg_server: request: prompt 21483 tokens (19361 reused, 2122 read in 11.2 s), tokenize 54 ms, 25 written in 0.3 s (93.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 21483 tokens parked in RAM in 22 ms (20 parked, 7.3 GiB)
+mg serve: back to position 0 (asked 43 of 21508)
+q4e serve: prompt 1428 = 0 reused + 1428 read in 6721 ms (212.5 tok/s), 97 generated in 816 ms (118.8 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1428 tokens (0 reused, 1428 read in 6.7 s), tokenize 8 ms, 97 written in 0.8 s (118.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1428 tokens parked in RAM in 2 ms (21 parked, 7.5 GiB)
+mg serve: back to position 0 (asked 62 of 1525)
+q4e serve: prompt 1431 = 0 reused + 1431 read in 6745 ms (212.2 tok/s), 97 generated in 827 ms (117.3 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1431 tokens (0 reused, 1431 read in 6.7 s), tokenize 8 ms, 97 written in 0.8 s (117.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1431 tokens parked in RAM in 2 ms (22 parked, 7.7 GiB)
+mg serve: a conversation of 1428 tokens back from RAM in 9 ms (1428 shared)
+q4e serve: prompt 1529 = 1428 reused + 101 read in 616 ms (164.0 tok/s), 25 generated in 356 ms (70.2 tok/s), 9 windows, drafts 16 of 22, stop
+mg_server: request: prompt 1529 tokens (1428 reused, 101 read in 0.6 s), tokenize 6 ms, 25 written in 0.4 s (70.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1529 tokens parked in RAM in 2 ms (22 parked, 7.8 GiB)
+mg serve: a conversation of 1431 tokens back from RAM in 9 ms (1431 shared)
+q4e serve: prompt 1532 = 1431 reused + 101 read in 613 ms (164.9 tok/s), 21 generated in 232 ms (90.5 tok/s), 6 windows, drafts 14 of 14, stop
+mg_server: request: prompt 1532 tokens (1431 reused, 101 read in 0.6 s), tokenize 11 ms, 21 written in 0.2 s (90.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1532 tokens parked in RAM in 2 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 21483 tokens back from RAM in 36 ms (21483 shared)
+q4e serve: prompt 21528 = 21483 reused + 45 read in 383 ms (117.4 tok/s), 76 generated in 808 ms (94.0 tok/s), 12 windows, drafts 64 of 74, stop
+mg_server: request: prompt 21528 tokens (21483 reused, 45 read in 0.4 s), tokenize 76 ms, 76 written in 0.8 s (94.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 21528 tokens parked in RAM in 22 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 1532 tokens back from RAM in 9 ms (732 shared)
+mg serve: back to position 732 (asked 732 of 1532)
+q4e serve: prompt 986 = 732 reused + 254 read in 1236 ms (205.5 tok/s), 919 generated in 11653 ms (78.9 tok/s), 254 windows, drafts 664 of 814, stop
+mg_server: request: prompt 986 tokens (732 reused, 254 read in 1.2 s), tokenize 6 ms, 919 written in 11.7 s (78.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 21528 tokens back from RAM in 36 ms (21528 shared)
+q4e serve: prompt 23644 = 21528 reused + 2116 read in 10909 ms (194.0 tok/s), 28 generated in 456 ms (61.5 tok/s), 5 windows, drafts 23 of 35, stop
+mg_server: request: prompt 23644 tokens (21528 reused, 2116 read in 10.9 s), tokenize 56 ms, 28 written in 0.5 s (61.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 23644 tokens parked in RAM in 24 ms (21 parked, 7.6 GiB)
+mg serve: a conversation of 1529 tokens back from RAM in 10 ms (729 shared)
+mg serve: back to position 729 (asked 729 of 1529)
+q4e serve: prompt 983 = 729 reused + 254 read in 1889 ms (134.5 tok/s), 931 generated in 11962 ms (77.8 tok/s), 244 windows, drafts 687 of 807, stop
+mg_server: request: prompt 983 tokens (729 reused, 254 read in 1.9 s), tokenize 7 ms, 931 written in 12.0 s (77.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 23644 tokens back from RAM in 39 ms (23644 shared)
+q4e serve: prompt 23692 = 23644 reused + 48 read in 433 ms (110.9 tok/s), 76 generated in 880 ms (86.4 tok/s), 12 windows, drafts 64 of 73, stop
+mg_server: request: prompt 23692 tokens (23644 reused, 48 read in 0.4 s), tokenize 65 ms, 76 written in 0.9 s (86.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 23692 tokens parked in RAM in 24 ms (20 parked, 7.3 GiB)
+mg serve: back to position 0 (asked 43 of 23768)
+q4e serve: prompt 5821 = 0 reused + 5821 read in 29118 ms (199.9 tok/s), 97 generated in 763 ms (127.1 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5821 tokens (0 reused, 5821 read in 29.1 s), tokenize 13 ms, 97 written in 0.8 s (127.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5821 tokens parked in RAM in 6 ms (21 parked, 7.6 GiB)
+mg serve: a conversation of 23692 tokens back from RAM in 38 ms (23692 shared)
+q4e serve: prompt 25808 = 23692 reused + 2116 read in 10097 ms (209.6 tok/s), 28 generated in 320 ms (87.4 tok/s), 5 windows, drafts 22 of 35, stop
+mg_server: request: prompt 25808 tokens (23692 reused, 2116 read in 10.1 s), tokenize 61 ms, 28 written in 0.3 s (87.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 25808 tokens parked in RAM in 26 ms (21 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 43 of 25835)
+q4e serve: prompt 1431 = 0 reused + 1431 read in 6012 ms (238.0 tok/s), 98 generated in 746 ms (131.3 tok/s), 13 windows, drafts 85 of 91, stop
+mg_server: request: prompt 1431 tokens (0 reused, 1431 read in 6.0 s), tokenize 5 ms, 98 written in 0.7 s (131.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1431 tokens parked in RAM in 2 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 25808 tokens back from RAM in 40 ms (25808 shared)
+q4e serve: prompt 25856 = 25808 reused + 48 read in 393 ms (122.2 tok/s), 76 generated in 659 ms (115.3 tok/s), 10 windows, drafts 66 of 70, stop
+mg_server: request: prompt 25856 tokens (25808 reused, 48 read in 0.4 s), tokenize 83 ms, 76 written in 0.7 s (115.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 25856 tokens parked in RAM in 26 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 5821 tokens back from RAM in 21 ms (5821 shared)
+q4e serve: prompt 5922 = 5821 reused + 101 read in 571 ms (176.9 tok/s), 21 generated in 277 ms (75.9 tok/s), 8 windows, drafts 13 of 15, stop
+mg_server: request: prompt 5922 tokens (5821 reused, 101 read in 0.6 s), tokenize 10 ms, 21 written in 0.3 s (75.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5922 tokens parked in RAM in 6 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 25856 tokens back from RAM in 41 ms (25856 shared)
+q4e serve: prompt 27969 = 25856 reused + 2113 read in 10223 ms (206.7 tok/s), 28 generated in 305 ms (91.9 tok/s), 5 windows, drafts 22 of 30, stop
+mg_server: request: prompt 27969 tokens (25856 reused, 2113 read in 10.2 s), tokenize 92 ms, 28 written in 0.3 s (91.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 27969 tokens parked in RAM in 28 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 1431 tokens back from RAM in 9 ms (1431 shared)
+q4e serve: prompt 1533 = 1431 reused + 102 read in 535 ms (190.6 tok/s), 25 generated in 349 ms (71.6 tok/s), 9 windows, drafts 16 of 28, stop
+mg_server: request: prompt 1533 tokens (1431 reused, 102 read in 0.5 s), tokenize 4 ms, 25 written in 0.3 s (71.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1533 tokens parked in RAM in 2 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 27969 tokens back from RAM in 43 ms (27969 shared)
+q4e serve: prompt 28019 = 27969 reused + 50 read in 395 ms (126.6 tok/s), 69 generated in 944 ms (73.1 tok/s), 22 windows, drafts 46 of 56, stop
+mg_server: request: prompt 28019 tokens (27969 reused, 50 read in 0.4 s), tokenize 49 ms, 69 written in 0.9 s (73.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 28019 tokens parked in RAM in 28 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 5922 tokens back from RAM in 21 ms (5122 shared)
+mg serve: back to position 5122 (asked 5122 of 5922)
+q4e serve: prompt 5376 = 5122 reused + 254 read in 1153 ms (220.4 tok/s), 934 generated in 12320 ms (75.8 tok/s), 251 windows, drafts 682 of 816, stop
+mg_server: request: prompt 5376 tokens (5122 reused, 254 read in 1.2 s), tokenize 11 ms, 934 written in 12.3 s (75.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5376 tokens parked in RAM in 6 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 1533 tokens back from RAM in 9 ms (732 shared)
+mg serve: back to position 732 (asked 732 of 1533)
+q4e serve: prompt 987 = 732 reused + 255 read in 1244 ms (204.9 tok/s), 902 generated in 13466 ms (67.0 tok/s), 237 windows, drafts 665 of 802, stop
+mg_server: request: prompt 987 tokens (732 reused, 255 read in 1.2 s), tokenize 4 ms, 902 written in 13.5 s (67.0 tok/s), 0 tool calls, stop
+mg serve: back to position 0 (asked 62 of 1889)
+q4e serve: prompt 5824 = 0 reused + 5824 read in 26169 ms (222.6 tok/s), 97 generated in 827 ms (117.2 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5824 tokens (0 reused, 5824 read in 26.2 s), tokenize 12 ms, 97 written in 0.8 s (117.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5824 tokens parked in RAM in 6 ms (21 parked, 7.8 GiB)
+mg serve: back to position 0 (asked 62 of 5921)
+q4e serve: prompt 3285 = 0 reused + 3285 read in 14825 ms (221.6 tok/s), 97 generated in 821 ms (118.1 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3285 tokens (0 reused, 3285 read in 14.8 s), tokenize 12 ms, 97 written in 0.8 s (118.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3285 tokens parked in RAM in 3 ms (22 parked, 8.0 GiB)
+mg serve: a conversation of 28019 tokens back from RAM in 43 ms (28019 shared)
+q4e serve: prompt 28049 = 28019 reused + 30 read in 330 ms (90.9 tok/s), 79 generated in 768 ms (102.8 tok/s), 11 windows, drafts 68 of 73, stop
+mg_server: request: prompt 28049 tokens (28019 reused, 30 read in 0.3 s), tokenize 93 ms, 79 written in 0.8 s (102.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 28049 tokens parked in RAM in 28 ms (22 parked, 8.0 GiB)
+mg serve: a conversation of 5824 tokens back from RAM in 21 ms (5824 shared)
+q4e serve: prompt 5925 = 5824 reused + 101 read in 607 ms (166.4 tok/s), 21 generated in 254 ms (82.8 tok/s), 7 windows, drafts 13 of 14, stop
+mg_server: request: prompt 5925 tokens (5824 reused, 101 read in 0.6 s), tokenize 24 ms, 21 written in 0.3 s (82.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5925 tokens parked in RAM in 6 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 28049 tokens back from RAM in 43 ms (28049 shared)
+q4e serve: prompt 30171 = 28049 reused + 2122 read in 11100 ms (191.2 tok/s), 28 generated in 322 ms (86.9 tok/s), 5 windows, drafts 23 of 31, stop
+mg_server: request: prompt 30171 tokens (28049 reused, 2122 read in 11.1 s), tokenize 61 ms, 28 written in 0.3 s (86.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 30171 tokens parked in RAM in 31 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 3285 tokens back from RAM in 18 ms (3285 shared)
+q4e serve: prompt 3386 = 3285 reused + 101 read in 596 ms (169.4 tok/s), 25 generated in 375 ms (66.7 tok/s), 9 windows, drafts 16 of 28, stop
+mg_server: request: prompt 3386 tokens (3285 reused, 101 read in 0.6 s), tokenize 10 ms, 25 written in 0.4 s (66.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3386 tokens parked in RAM in 3 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 30171 tokens back from RAM in 45 ms (30171 shared)
+q4e serve: prompt 30219 = 30171 reused + 48 read in 408 ms (117.8 tok/s), 76 generated in 771 ms (98.6 tok/s), 11 windows, drafts 65 of 77, stop
+mg_server: request: prompt 30219 tokens (30171 reused, 48 read in 0.4 s), tokenize 52 ms, 76 written in 0.8 s (98.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 30219 tokens parked in RAM in 31 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 5925 tokens back from RAM in 21 ms (5125 shared)
+mg serve: back to position 5125 (asked 5125 of 5925)
+q4e serve: prompt 5379 = 5125 reused + 254 read in 1239 ms (204.9 tok/s), 1245 generated in 14958 ms (83.2 tok/s), 311 windows, drafts 933 of 1080, stop
+mg_server: request: prompt 5379 tokens (5125 reused, 254 read in 1.2 s), tokenize 9 ms, 1245 written in 15.0 s (83.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5379 tokens parked in RAM in 6 ms (20 parked, 7.6 GiB)
+mg serve: a conversation of 3386 tokens back from RAM in 18 ms (2586 shared)
+mg serve: back to position 2586 (asked 2586 of 3386)
+q4e serve: prompt 2839 = 2586 reused + 253 read in 1858 ms (136.2 tok/s), 972 generated in 12745 ms (76.3 tok/s), 254 windows, drafts 717 of 816, stop
+mg_server: request: prompt 2839 tokens (2586 reused, 253 read in 1.9 s), tokenize 12 ms, 972 written in 12.7 s (76.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2839 tokens parked in RAM in 3 ms (20 parked, 7.4 GiB)
+mg serve: a conversation of 30219 tokens back from RAM in 45 ms (30219 shared)
+q4e serve: prompt 32338 = 30219 reused + 2119 read in 10797 ms (196.3 tok/s), 28 generated in 311 ms (90.1 tok/s), 5 windows, drafts 23 of 30, stop
+mg_server: request: prompt 32338 tokens (30219 reused, 2119 read in 10.8 s), tokenize 89 ms, 28 written in 0.3 s (90.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 32338 tokens parked in RAM in 33 ms (20 parked, 7.5 GiB)
+mg serve: back to position 0 (asked 43 of 32366)
+q4e serve: prompt 1430 = 0 reused + 1430 read in 6195 ms (230.8 tok/s), 97 generated in 772 ms (125.7 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1430 tokens (0 reused, 1430 read in 6.2 s), tokenize 5 ms, 97 written in 0.8 s (125.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1430 tokens parked in RAM in 2 ms (21 parked, 7.7 GiB)
+mg serve: a conversation of 32338 tokens back from RAM in 47 ms (32338 shared)
+q4e serve: prompt 32386 = 32338 reused + 48 read in 415 ms (115.8 tok/s), 66 generated in 735 ms (89.9 tok/s), 11 windows, drafts 55 of 72, stop
+mg_server: request: prompt 32386 tokens (32338 reused, 48 read in 0.4 s), tokenize 67 ms, 66 written in 0.7 s (89.9 tok/s), 1 tool calls, stop
+mg serve: a conversation of 32386 tokens parked in RAM in 33 ms (21 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 43 of 32452)
+q4e serve: prompt 1430 = 0 reused + 1430 read in 6175 ms (231.6 tok/s), 97 generated in 768 ms (126.3 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1430 tokens (0 reused, 1430 read in 6.2 s), tokenize 5 ms, 97 written in 0.8 s (126.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1430 tokens parked in RAM in 2 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 32386 tokens back from RAM in 47 ms (32386 shared)
+q4e serve: prompt 34500 = 32386 reused + 2114 read in 10903 ms (193.9 tok/s), 28 generated in 316 ms (88.5 tok/s), 5 windows, drafts 23 of 30, stop
+mg_server: request: prompt 34500 tokens (32386 reused, 2114 read in 10.9 s), tokenize 101 ms, 28 written in 0.3 s (88.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 34500 tokens parked in RAM in 35 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 1430 tokens back from RAM in 9 ms (1430 shared)
+q4e serve: prompt 1531 = 1430 reused + 101 read in 563 ms (179.4 tok/s), 21 generated in 207 ms (101.5 tok/s), 5 windows, drafts 15 of 15, stop
+mg_server: request: prompt 1531 tokens (1430 reused, 101 read in 0.6 s), tokenize 6 ms, 21 written in 0.2 s (101.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1531 tokens parked in RAM in 2 ms (22 parked, 8.0 GiB)
+mg serve: a conversation of 34500 tokens back from RAM in 49 ms (34500 shared)
+q4e serve: prompt 34548 = 34500 reused + 48 read in 424 ms (113.3 tok/s), 66 generated in 731 ms (90.3 tok/s), 11 windows, drafts 55 of 67, stop
+mg_server: request: prompt 34548 tokens (34500 reused, 48 read in 0.4 s), tokenize 95 ms, 66 written in 0.7 s (90.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 34548 tokens parked in RAM in 35 ms (22 parked, 8.0 GiB)
+mg serve: a conversation of 1430 tokens back from RAM in 9 ms (1430 shared)
+q4e serve: prompt 1531 = 1430 reused + 101 read in 567 ms (178.2 tok/s), 25 generated in 342 ms (73.1 tok/s), 9 windows, drafts 16 of 21, stop
+mg_server: request: prompt 1531 tokens (1430 reused, 101 read in 0.6 s), tokenize 5 ms, 25 written in 0.3 s (73.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1531 tokens parked in RAM in 2 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 34548 tokens back from RAM in 49 ms (34548 shared)
+q4e serve: prompt 36661 = 34548 reused + 2113 read in 11011 ms (191.9 tok/s), 28 generated in 325 ms (86.1 tok/s), 5 windows, drafts 23 of 30, stop
+mg_server: request: prompt 36661 tokens (34548 reused, 2113 read in 11.0 s), tokenize 102 ms, 28 written in 0.3 s (86.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 36661 tokens parked in RAM in 37 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 1531 tokens back from RAM in 9 ms (731 shared)
+mg serve: back to position 731 (asked 731 of 1531)
+q4e serve: prompt 984 = 731 reused + 253 read in 1150 ms (220.0 tok/s), 819 generated in 11704 ms (70.0 tok/s), 203 windows, drafts 616 of 782, stop
+mg_server: request: prompt 984 tokens (731 reused, 253 read in 1.2 s), tokenize 4 ms, 819 written in 11.7 s (70.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 36661 tokens back from RAM in 51 ms (36661 shared)
+q4e serve: prompt 36709 = 36661 reused + 48 read in 532 ms (90.2 tok/s), 76 generated in 1038 ms (73.2 tok/s), 11 windows, drafts 65 of 69, stop
+mg_server: request: prompt 36709 tokens (36661 reused, 48 read in 0.5 s), tokenize 107 ms, 76 written in 1.0 s (73.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 36709 tokens parked in RAM in 37 ms (20 parked, 7.6 GiB)
+mg serve: a conversation of 1531 tokens back from RAM in 10 ms (731 shared)
+mg serve: back to position 731 (asked 731 of 1531)
+q4e serve: prompt 985 = 731 reused + 254 read in 1538 ms (165.2 tok/s), 906 generated in 14448 ms (62.7 tok/s), 253 windows, drafts 653 of 964, stop
+mg_server: request: prompt 985 tokens (731 reused, 254 read in 1.5 s), tokenize 4 ms, 906 written in 14.4 s (62.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 36709 tokens back from RAM in 52 ms (36709 shared)
+q4e serve: prompt 38830 = 36709 reused + 2121 read in 13101 ms (161.9 tok/s), 25 generated in 299 ms (83.6 tok/s), 4 windows, drafts 21 of 28, stop
+mg_server: request: prompt 38830 tokens (36709 reused, 2121 read in 13.1 s), tokenize 69 ms, 25 written in 0.3 s (83.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 38830 tokens parked in RAM in 39 ms (19 parked, 7.3 GiB)
+mg serve: back to position 0 (asked 43 of 38855)
+q4e serve: prompt 1432 = 0 reused + 1432 read in 6747 ms (212.2 tok/s), 97 generated in 761 ms (127.5 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1432 tokens (0 reused, 1432 read in 6.7 s), tokenize 5 ms, 97 written in 0.8 s (127.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1432 tokens parked in RAM in 2 ms (20 parked, 7.5 GiB)
+mg serve: back to position 0 (asked 62 of 1529)
+q4e serve: prompt 1431 = 0 reused + 1431 read in 6143 ms (232.9 tok/s), 97 generated in 757 ms (128.2 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1431 tokens (0 reused, 1431 read in 6.1 s), tokenize 6 ms, 97 written in 0.8 s (128.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1431 tokens parked in RAM in 2 ms (21 parked, 7.7 GiB)
+mg serve: a conversation of 1432 tokens back from RAM in 9 ms (1432 shared)
+q4e serve: prompt 1532 = 1432 reused + 100 read in 566 ms (176.6 tok/s), 23 generated in 362 ms (63.5 tok/s), 10 windows, drafts 13 of 20, stop
+mg_server: request: prompt 1532 tokens (1432 reused, 100 read in 0.6 s), tokenize 7 ms, 23 written in 0.4 s (63.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1532 tokens parked in RAM in 2 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 1431 tokens back from RAM in 9 ms (1431 shared)
+q4e serve: prompt 1532 = 1431 reused + 101 read in 569 ms (177.6 tok/s), 21 generated in 335 ms (62.8 tok/s), 9 windows, drafts 11 of 20, stop
+mg_server: request: prompt 1532 tokens (1431 reused, 101 read in 0.6 s), tokenize 9 ms, 21 written in 0.3 s (62.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1532 tokens parked in RAM in 2 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 1532 tokens back from RAM in 9 ms (733 shared)
+mg serve: back to position 733 (asked 733 of 1532)
+q4e serve: prompt 985 = 733 reused + 252 read in 1114 ms (226.2 tok/s), 972 generated in 11083 ms (87.7 tok/s), 244 windows, drafts 727 of 911, stop
+mg_server: request: prompt 985 tokens (733 reused, 252 read in 1.1 s), tokenize 4 ms, 972 written in 11.1 s (87.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 38830 tokens back from RAM in 53 ms (38830 shared)
+q4e serve: prompt 38877 = 38830 reused + 47 read in 434 ms (108.4 tok/s), 73 generated in 1419 ms (51.4 tok/s), 32 windows, drafts 41 of 64, stop
+mg_server: request: prompt 38877 tokens (38830 reused, 47 read in 0.4 s), tokenize 84 ms, 73 written in 1.4 s (51.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 38877 tokens parked in RAM in 39 ms (20 parked, 7.6 GiB)
+mg serve: back to position 0 (asked 43 of 38950)
+q4e serve: prompt 5833 = 0 reused + 5833 read in 28346 ms (205.8 tok/s), 97 generated in 823 ms (117.8 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5833 tokens (0 reused, 5833 read in 28.3 s), tokenize 23 ms, 97 written in 0.8 s (117.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5833 tokens parked in RAM in 6 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 1532 tokens back from RAM in 9 ms (732 shared)
+mg serve: back to position 732 (asked 732 of 1532)
+q4e serve: prompt 986 = 732 reused + 254 read in 1205 ms (210.8 tok/s), 787 generated in 9476 ms (83.1 tok/s), 206 windows, drafts 581 of 722, stop
+mg_server: request: prompt 986 tokens (732 reused, 254 read in 1.2 s), tokenize 7 ms, 787 written in 9.5 s (83.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 38877 tokens back from RAM in 54 ms (38877 shared)
+q4e serve: prompt 38907 = 38877 reused + 30 read in 373 ms (80.4 tok/s), 76 generated in 846 ms (89.9 tok/s), 12 windows, drafts 64 of 73, stop
+mg_server: request: prompt 38907 tokens (38877 reused, 30 read in 0.4 s), tokenize 112 ms, 76 written in 0.8 s (89.9 tok/s), 1 tool calls, stop
+mg serve: a conversation of 38907 tokens parked in RAM in 39 ms (20 parked, 7.6 GiB)
+mg serve: a conversation of 5833 tokens back from RAM in 21 ms (5833 shared)
+q4e serve: prompt 5933 = 5833 reused + 100 read in 607 ms (164.7 tok/s), 23 generated in 327 ms (70.3 tok/s), 8 windows, drafts 15 of 19, stop
+mg_server: request: prompt 5933 tokens (5833 reused, 100 read in 0.6 s), tokenize 16 ms, 23 written in 0.3 s (70.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5933 tokens parked in RAM in 6 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 38907 tokens back from RAM in 54 ms (38907 shared)
+q4e serve: prompt 41021 = 38907 reused + 2114 read in 11603 ms (182.2 tok/s), 93 generated in 1674 ms (55.5 tok/s), 31 windows, drafts 61 of 96, stop
+mg_server: request: prompt 41021 tokens (38907 reused, 2114 read in 11.6 s), tokenize 84 ms, 93 written in 1.7 s (55.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 41021 tokens parked in RAM in 42 ms (20 parked, 7.9 GiB)
+mg serve: back to position 0 (asked 43 of 41113)
+q4e serve: prompt 1424 = 0 reused + 1424 read in 6416 ms (222.0 tok/s), 97 generated in 786 ms (123.4 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1424 tokens (0 reused, 1424 read in 6.4 s), tokenize 4 ms, 97 written in 0.8 s (123.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1424 tokens parked in RAM in 2 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 5933 tokens back from RAM in 21 ms (5134 shared)
+mg serve: back to position 5134 (asked 5134 of 5933)
+q4e serve: prompt 5386 = 5134 reused + 252 read in 1246 ms (202.3 tok/s), 1117 generated in 15510 ms (72.0 tok/s), 313 windows, drafts 804 of 1039, stop
+mg_server: request: prompt 5386 tokens (5134 reused, 252 read in 1.2 s), tokenize 11 ms, 1117 written in 15.5 s (72.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5386 tokens parked in RAM in 6 ms (20 parked, 7.6 GiB)
+mg serve: a conversation of 41021 tokens back from RAM in 56 ms (41021 shared)
+q4e serve: prompt 41069 = 41021 reused + 48 read in 552 ms (87.0 tok/s), 66 generated in 1050 ms (62.8 tok/s), 11 windows, drafts 55 of 66, stop
+mg_server: request: prompt 41069 tokens (41021 reused, 48 read in 0.6 s), tokenize 114 ms, 66 written in 1.1 s (62.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 41069 tokens parked in RAM in 42 ms (20 parked, 7.6 GiB)
+mg serve: back to position 0 (asked 43 of 41135)
+q4e serve: prompt 5824 = 0 reused + 5824 read in 27166 ms (214.4 tok/s), 97 generated in 871 ms (111.4 tok/s), 15 windows, drafts 82 of 88, stop
+mg_server: request: prompt 5824 tokens (0 reused, 5824 read in 27.2 s), tokenize 10 ms, 97 written in 0.9 s (111.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5824 tokens parked in RAM in 6 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 41069 tokens back from RAM in 56 ms (41069 shared)
+q4e serve: prompt 43183 = 41069 reused + 2114 read in 11826 ms (178.8 tok/s), 28 generated in 333 ms (84.1 tok/s), 5 windows, drafts 23 of 27, stop
+mg_server: request: prompt 43183 tokens (41069 reused, 2114 read in 11.8 s), tokenize 120 ms, 28 written in 0.3 s (84.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 43183 tokens parked in RAM in 44 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 1424 tokens back from RAM in 9 ms (1424 shared)
+q4e serve: prompt 1524 = 1424 reused + 100 read in 588 ms (170.1 tok/s), 23 generated in 313 ms (73.4 tok/s), 8 windows, drafts 15 of 19, stop
+mg_server: request: prompt 1524 tokens (1424 reused, 100 read in 0.6 s), tokenize 6 ms, 23 written in 0.3 s (73.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1524 tokens parked in RAM in 2 ms (21 parked, 8.0 GiB)
+mg serve: a conversation of 43183 tokens back from RAM in 58 ms (43183 shared)
+q4e serve: prompt 43231 = 43183 reused + 48 read in 462 ms (103.9 tok/s), 66 generated in 751 ms (87.8 tok/s), 10 windows, drafts 56 of 66, stop
+mg_server: request: prompt 43231 tokens (43183 reused, 48 read in 0.5 s), tokenize 113 ms, 66 written in 0.8 s (87.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 43231 tokens parked in RAM in 44 ms (21 parked, 8.0 GiB)
+mg serve: a conversation of 5824 tokens back from RAM in 21 ms (5824 shared)
+q4e serve: prompt 5925 = 5824 reused + 101 read in 612 ms (165.1 tok/s), 21 generated in 266 ms (79.0 tok/s), 6 windows, drafts 14 of 19, stop
+mg_server: request: prompt 5925 tokens (5824 reused, 101 read in 0.6 s), tokenize 11 ms, 21 written in 0.3 s (79.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5925 tokens parked in RAM in 6 ms (20 parked, 7.9 GiB)
+mg serve: a conversation of 43231 tokens back from RAM in 58 ms (43231 shared)
+q4e serve: prompt 45349 = 43231 reused + 2118 read in 11902 ms (178.0 tok/s), 25 generated in 273 ms (91.4 tok/s), 4 windows, drafts 21 of 24, stop
+mg_server: request: prompt 45349 tokens (43231 reused, 2118 read in 11.9 s), tokenize 104 ms, 25 written in 0.3 s (91.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 45349 tokens parked in RAM in 46 ms (20 parked, 7.9 GiB)
+mg serve: a conversation of 1524 tokens back from RAM in 9 ms (725 shared)
+mg serve: back to position 725 (asked 725 of 1524)
+q4e serve: prompt 977 = 725 reused + 252 read in 1046 ms (240.8 tok/s), 1197 generated in 13793 ms (86.8 tok/s), 275 windows, drafts 921 of 1081, stop
+mg_server: request: prompt 977 tokens (725 reused, 252 read in 1.0 s), tokenize 6 ms, 1197 written in 13.8 s (86.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 45349 tokens back from RAM in 60 ms (45349 shared)
+q4e serve: prompt 45394 = 45349 reused + 45 read in 452 ms (99.6 tok/s), 66 generated in 663 ms (99.6 tok/s), 10 windows, drafts 56 of 63, stop
+mg_server: request: prompt 45394 tokens (45349 reused, 45 read in 0.5 s), tokenize 116 ms, 66 written in 0.7 s (99.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 45394 tokens parked in RAM in 46 ms (19 parked, 7.6 GiB)
+mg serve: a conversation of 5925 tokens back from RAM in 21 ms (5125 shared)
+mg serve: back to position 5125 (asked 5125 of 5925)
+q4e serve: prompt 5379 = 5125 reused + 254 read in 1124 ms (226.0 tok/s), 1727 generated in 22260 ms (77.6 tok/s), 417 windows, drafts 1309 of 1567, stop
+mg_server: request: prompt 5379 tokens (5125 reused, 254 read in 1.1 s), tokenize 10 ms, 1727 written in 22.3 s (77.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5379 tokens parked in RAM in 6 ms (19 parked, 7.4 GiB)
+mg serve: back to position 0 (asked 62 of 7105)
+q4e serve: prompt 5829 = 0 reused + 5829 read in 29111 ms (200.2 tok/s), 97 generated in 905 ms (107.2 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5829 tokens (0 reused, 5829 read in 29.1 s), tokenize 12 ms, 97 written in 0.9 s (107.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5829 tokens parked in RAM in 6 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 45394 tokens back from RAM in 60 ms (45394 shared)
+q4e serve: prompt 47512 = 45394 reused + 2118 read in 11707 ms (180.9 tok/s), 28 generated in 316 ms (88.6 tok/s), 5 windows, drafts 22 of 24, stop
+mg_server: request: prompt 47512 tokens (45394 reused, 2118 read in 11.7 s), tokenize 91 ms, 28 written in 0.3 s (88.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 47512 tokens parked in RAM in 48 ms (20 parked, 7.8 GiB)
+mg serve: back to position 0 (asked 43 of 47539)
+q4e serve: prompt 1427 = 0 reused + 1427 read in 5708 ms (250.0 tok/s), 97 generated in 723 ms (134.2 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1427 tokens (0 reused, 1427 read in 5.7 s), tokenize 5 ms, 97 written in 0.7 s (134.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1427 tokens parked in RAM in 2 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 5829 tokens back from RAM in 21 ms (5829 shared)
+q4e serve: prompt 5929 = 5829 reused + 100 read in 551 ms (181.5 tok/s), 20 generated in 289 ms (69.3 tok/s), 9 windows, drafts 11 of 13, stop
+mg_server: request: prompt 5929 tokens (5829 reused, 100 read in 0.6 s), tokenize 12 ms, 20 written in 0.3 s (69.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5929 tokens parked in RAM in 6 ms (20 parked, 7.9 GiB)
+mg serve: a conversation of 1427 tokens back from RAM in 9 ms (1427 shared)
+q4e serve: prompt 1528 = 1427 reused + 101 read in 529 ms (190.7 tok/s), 25 generated in 357 ms (70.0 tok/s), 10 windows, drafts 14 of 23, stop
+mg_server: request: prompt 1528 tokens (1427 reused, 101 read in 0.5 s), tokenize 7 ms, 25 written in 0.4 s (70.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1528 tokens parked in RAM in 2 ms (20 parked, 8.0 GiB)
+mg serve: a conversation of 5929 tokens back from RAM in 21 ms (5130 shared)
+mg serve: back to position 5130 (asked 5130 of 5929)
+q4e serve: prompt 5382 = 5130 reused + 252 read in 1121 ms (224.9 tok/s), 807 generated in 11343 ms (71.1 tok/s), 219 windows, drafts 588 of 704, stop
+mg_server: request: prompt 5382 tokens (5130 reused, 252 read in 1.1 s), tokenize 12 ms, 807 written in 11.3 s (71.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5382 tokens parked in RAM in 6 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 47512 tokens back from RAM in 62 ms (47512 shared)
+q4e serve: prompt 47560 = 47512 reused + 48 read in 520 ms (92.4 tok/s), 66 generated in 935 ms (70.6 tok/s), 11 windows, drafts 55 of 69, stop
+mg_server: request: prompt 47560 tokens (47512 reused, 48 read in 0.5 s), tokenize 118 ms, 66 written in 0.9 s (70.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 47560 tokens parked in RAM in 48 ms (20 parked, 7.8 GiB)
+mg serve: back to position 0 (asked 43 of 47626)
+q4e serve: prompt 3293 = 0 reused + 3293 read in 16857 ms (195.4 tok/s), 97 generated in 870 ms (111.5 tok/s), 14 windows, drafts 83 of 88, stop
+mg_server: request: prompt 3293 tokens (0 reused, 3293 read in 16.9 s), tokenize 14 ms, 97 written in 0.9 s (111.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3293 tokens parked in RAM in 3 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 1528 tokens back from RAM in 9 ms (728 shared)
+mg serve: back to position 728 (asked 728 of 1528)
+q4e serve: prompt 981 = 728 reused + 253 read in 1250 ms (202.4 tok/s), 1017 generated in 13030 ms (78.1 tok/s), 276 windows, drafts 741 of 936, stop
+mg_server: request: prompt 981 tokens (728 reused, 253 read in 1.3 s), tokenize 7 ms, 1017 written in 13.0 s (78.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 47560 tokens back from RAM in 63 ms (47560 shared)
+q4e serve: prompt 49679 = 47560 reused + 2119 read in 12568 ms (168.6 tok/s), 28 generated in 365 ms (76.6 tok/s), 5 windows, drafts 23 of 31, stop
+mg_server: request: prompt 49679 tokens (47560 reused, 2119 read in 12.6 s), tokenize 111 ms, 28 written in 0.4 s (76.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 49679 tokens parked in RAM in 50 ms (19 parked, 7.5 GiB)
+mg serve: a conversation of 3293 tokens back from RAM in 18 ms (3293 shared)
+q4e serve: prompt 3393 = 3293 reused + 100 read in 611 ms (163.8 tok/s), 23 generated in 327 ms (70.4 tok/s), 8 windows, drafts 15 of 19, stop
+mg_server: request: prompt 3393 tokens (3293 reused, 100 read in 0.6 s), tokenize 9 ms, 23 written in 0.3 s (70.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3393 tokens parked in RAM in 4 ms (19 parked, 7.7 GiB)
+mg serve: a conversation of 49679 tokens back from RAM in 64 ms (49679 shared)
+q4e serve: prompt 49729 = 49679 reused + 50 read in 475 ms (105.3 tok/s), 40 generated in 658 ms (60.8 tok/s), 14 windows, drafts 26 of 32, stop
+mg_server: request: prompt 49729 tokens (49679 reused, 50 read in 0.5 s), tokenize 132 ms, 40 written in 0.7 s (60.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 49729 tokens parked in RAM in 50 ms (19 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 43 of 49769)
+q4e serve: prompt 3292 = 0 reused + 3292 read in 14027 ms (234.7 tok/s), 97 generated in 760 ms (127.6 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3292 tokens (0 reused, 3292 read in 14.0 s), tokenize 15 ms, 97 written in 0.8 s (127.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3292 tokens parked in RAM in 3 ms (20 parked, 7.9 GiB)
+mg serve: a conversation of 49729 tokens back from RAM in 64 ms (49729 shared)
+q4e serve: prompt 49759 = 49729 reused + 30 read in 404 ms (74.2 tok/s), 66 generated in 779 ms (84.7 tok/s), 11 windows, drafts 55 of 69, stop
+mg_server: request: prompt 49759 tokens (49729 reused, 30 read in 0.4 s), tokenize 103 ms, 66 written in 0.8 s (84.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 49759 tokens parked in RAM in 50 ms (20 parked, 7.9 GiB)
+mg serve: a conversation of 3393 tokens back from RAM in 18 ms (2594 shared)
+mg serve: back to position 2594 (asked 2594 of 3393)
+q4e serve: prompt 2845 = 2594 reused + 251 read in 1134 ms (221.3 tok/s), 1297 generated in 15710 ms (82.6 tok/s), 293 windows, drafts 1004 of 1197, stop
+mg_server: request: prompt 2845 tokens (2594 reused, 251 read in 1.1 s), tokenize 7 ms, 1297 written in 15.7 s (82.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2845 tokens parked in RAM in 3 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 49759 tokens back from RAM in 64 ms (49759 shared)
+q4e serve: prompt 51872 = 49759 reused + 2113 read in 13811 ms (153.0 tok/s), 25 generated in 347 ms (72.0 tok/s), 5 windows, drafts 20 of 27, stop
+mg_server: request: prompt 51872 tokens (49759 reused, 2113 read in 13.8 s), tokenize 110 ms, 25 written in 0.3 s (72.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 51872 tokens parked in RAM in 52 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 3292 tokens back from RAM in 18 ms (3292 shared)
+q4e serve: prompt 3393 = 3292 reused + 101 read in 562 ms (179.8 tok/s), 16 generated in 232 ms (69.0 tok/s), 6 windows, drafts 10 of 17, stop
+mg_server: request: prompt 3393 tokens (3292 reused, 101 read in 0.6 s), tokenize 7 ms, 16 written in 0.2 s (69.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3393 tokens parked in RAM in 4 ms (20 parked, 8.0 GiB)
+mg serve: a conversation of 51872 tokens back from RAM in 66 ms (51872 shared)
+q4e serve: prompt 51917 = 51872 reused + 45 read in 482 ms (93.4 tok/s), 66 generated in 684 ms (96.4 tok/s), 10 windows, drafts 55 of 61, stop
+mg_server: request: prompt 51917 tokens (51872 reused, 45 read in 0.5 s), tokenize 115 ms, 66 written in 0.7 s (96.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 51917 tokens parked in RAM in 53 ms (20 parked, 8.0 GiB)
+mg serve: back to position 0 (asked 43 of 51982)
+q4e serve: prompt 1428 = 0 reused + 1428 read in 5995 ms (238.2 tok/s), 97 generated in 709 ms (136.7 tok/s), 13 windows, drafts 83 of 83, stop
+mg_server: request: prompt 1428 tokens (0 reused, 1428 read in 6.0 s), tokenize 5 ms, 97 written in 0.7 s (136.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1428 tokens parked in RAM in 2 ms (20 parked, 7.9 GiB)
+mg serve: a conversation of 51917 tokens back from RAM in 67 ms (51917 shared)
+q4e serve: prompt 54034 = 51917 reused + 2117 read in 11372 ms (186.2 tok/s), 28 generated in 371 ms (75.4 tok/s), 5 windows, drafts 23 of 35, stop
+mg_server: request: prompt 54034 tokens (51917 reused, 2117 read in 11.4 s), tokenize 140 ms, 28 written in 0.4 s (75.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 54034 tokens parked in RAM in 55 ms (20 parked, 7.9 GiB)
+mg serve: a conversation of 3393 tokens back from RAM in 18 ms (2593 shared)
+mg serve: back to position 2593 (asked 2593 of 3393)
+q4e serve: prompt 2846 = 2593 reused + 253 read in 1146 ms (220.8 tok/s), 847 generated in 12565 ms (67.4 tok/s), 228 windows, drafts 618 of 768, stop
+mg_server: request: prompt 2846 tokens (2593 reused, 253 read in 1.1 s), tokenize 7 ms, 847 written in 12.6 s (67.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2846 tokens parked in RAM in 3 ms (20 parked, 7.7 GiB)
+mg serve: a conversation of 54034 tokens back from RAM in 69 ms (54034 shared)
+q4e serve: prompt 54082 = 54034 reused + 48 read in 541 ms (88.7 tok/s), 66 generated in 915 ms (72.1 tok/s), 10 windows, drafts 56 of 62, stop
+mg_server: request: prompt 54082 tokens (54034 reused, 48 read in 0.5 s), tokenize 118 ms, 66 written in 0.9 s (72.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 54082 tokens parked in RAM in 55 ms (20 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 43 of 54148)
+q4e serve: prompt 1432 = 0 reused + 1432 read in 6159 ms (232.5 tok/s), 97 generated in 692 ms (140.2 tok/s), 14 windows, drafts 83 of 88, stop
+mg_server: request: prompt 1432 tokens (0 reused, 1432 read in 6.2 s), tokenize 5 ms, 97 written in 0.7 s (140.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1432 tokens parked in RAM in 2 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 54082 tokens back from RAM in 69 ms (54082 shared)
+q4e serve: prompt 56196 = 54082 reused + 2114 read in 11944 ms (177.0 tok/s), 28 generated in 263 ms (106.3 tok/s), 4 windows, drafts 23 of 24, stop
+mg_server: request: prompt 56196 tokens (54082 reused, 2114 read in 11.9 s), tokenize 114 ms, 28 written in 0.3 s (106.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 56196 tokens parked in RAM in 57 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 1428 tokens back from RAM in 9 ms (1428 shared)
+q4e serve: prompt 1529 = 1428 reused + 101 read in 518 ms (194.8 tok/s), 22 generated in 281 ms (78.4 tok/s), 8 windows, drafts 14 of 18, stop
+mg_server: request: prompt 1529 tokens (1428 reused, 101 read in 0.5 s), tokenize 5 ms, 22 written in 0.3 s (78.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1529 tokens parked in RAM in 2 ms (20 parked, 6.6 GiB)
+mg serve: a conversation of 56196 tokens back from RAM in 71 ms (56196 shared)
+q4e serve: prompt 56244 = 56196 reused + 48 read in 492 ms (97.5 tok/s), 66 generated in 769 ms (85.8 tok/s), 11 windows, drafts 55 of 73, stop
+mg_server: request: prompt 56244 tokens (56196 reused, 48 read in 0.5 s), tokenize 144 ms, 66 written in 0.8 s (85.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 56244 tokens parked in RAM in 57 ms (20 parked, 6.6 GiB)
+mg serve: a conversation of 1432 tokens back from RAM in 9 ms (1432 shared)
+q4e serve: prompt 1533 = 1432 reused + 101 read in 517 ms (195.2 tok/s), 25 generated in 322 ms (77.8 tok/s), 8 windows, drafts 17 of 26, stop
+mg_server: request: prompt 1533 tokens (1432 reused, 101 read in 0.5 s), tokenize 6 ms, 25 written in 0.3 s (77.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1533 tokens parked in RAM in 2 ms (20 parked, 6.7 GiB)
+mg serve: a conversation of 56244 tokens back from RAM in 71 ms (56244 shared)
+q4e serve: prompt 58362 = 56244 reused + 2118 read in 11238 ms (188.5 tok/s), 25 generated in 214 ms (117.0 tok/s), 3 windows, drafts 21 of 21, stop
+mg_server: request: prompt 58362 tokens (56244 reused, 2118 read in 11.2 s), tokenize 121 ms, 25 written in 0.2 s (117.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 58362 tokens parked in RAM in 59 ms (20 parked, 6.7 GiB)
+mg serve: a conversation of 1529 tokens back from RAM in 9 ms (729 shared)
+mg serve: back to position 729 (asked 729 of 1529)
+q4e serve: prompt 983 = 729 reused + 254 read in 1088 ms (233.5 tok/s), 1342 generated in 17488 ms (76.7 tok/s), 317 windows, drafts 1025 of 1213, stop
+mg_server: request: prompt 983 tokens (729 reused, 254 read in 1.1 s), tokenize 4 ms, 1342 written in 17.5 s (76.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 58362 tokens back from RAM in 73 ms (58362 shared)
+q4e serve: prompt 58407 = 58362 reused + 45 read in 540 ms (83.4 tok/s), 66 generated in 882 ms (74.9 tok/s), 10 windows, drafts 56 of 61, stop
+mg_server: request: prompt 58407 tokens (58362 reused, 45 read in 0.5 s), tokenize 136 ms, 66 written in 0.9 s (74.9 tok/s), 1 tool calls, stop
+mg serve: a conversation of 58407 tokens parked in RAM in 59 ms (19 parked, 6.4 GiB)
+mg serve: a conversation of 1533 tokens back from RAM in 9 ms (733 shared)
+mg serve: back to position 733 (asked 733 of 1533)
+q4e serve: prompt 986 = 733 reused + 253 read in 1425 ms (177.5 tok/s), 809 generated in 11028 ms (73.4 tok/s), 209 windows, drafts 599 of 681, stop
+mg_server: request: prompt 986 tokens (733 reused, 253 read in 1.4 s), tokenize 4 ms, 809 written in 11.0 s (73.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 58407 tokens back from RAM in 73 ms (58407 shared)
+q4e serve: prompt 60524 = 58407 reused + 2117 read in 13553 ms (156.2 tok/s), 28 generated in 358 ms (78.1 tok/s), 5 windows, drafts 23 of 31, stop
+mg_server: request: prompt 60524 tokens (58407 reused, 2117 read in 13.6 s), tokenize 126 ms, 28 written in 0.4 s (78.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 60524 tokens parked in RAM in 61 ms (18 parked, 6.1 GiB)
+mg serve: back to position 0 (asked 43 of 60552)
+q4e serve: prompt 3290 = 0 reused + 3290 read in 14012 ms (234.8 tok/s), 97 generated in 775 ms (125.2 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3290 tokens (0 reused, 3290 read in 14.0 s), tokenize 8 ms, 97 written in 0.8 s (125.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3290 tokens parked in RAM in 3 ms (19 parked, 6.4 GiB)
+mg serve: back to position 0 (asked 62 of 3387)
+q4e serve: prompt 5832 = 0 reused + 5832 read in 24877 ms (234.4 tok/s), 97 generated in 782 ms (124.1 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5832 tokens (0 reused, 5832 read in 24.9 s), tokenize 11 ms, 97 written in 0.8 s (124.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5832 tokens parked in RAM in 6 ms (20 parked, 6.7 GiB)
+mg serve: a conversation of 3290 tokens back from RAM in 18 ms (3290 shared)
+q4e serve: prompt 3390 = 3290 reused + 100 read in 655 ms (152.6 tok/s), 23 generated in 376 ms (61.1 tok/s), 8 windows, drafts 14 of 17, stop
+mg_server: request: prompt 3390 tokens (3290 reused, 100 read in 0.7 s), tokenize 10 ms, 23 written in 0.4 s (61.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3390 tokens parked in RAM in 4 ms (20 parked, 6.9 GiB)
+mg serve: a conversation of 60524 tokens back from RAM in 75 ms (60524 shared)
+q4e serve: prompt 60574 = 60524 reused + 50 read in 557 ms (89.8 tok/s), 39 generated in 697 ms (56.0 tok/s), 12 windows, drafts 27 of 30, stop
+mg_server: request: prompt 60574 tokens (60524 reused, 50 read in 0.6 s), tokenize 126 ms, 39 written in 0.7 s (56.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 60574 tokens parked in RAM in 61 ms (20 parked, 6.9 GiB)
+mg serve: a conversation of 5832 tokens back from RAM in 21 ms (5832 shared)
+q4e serve: prompt 5933 = 5832 reused + 101 read in 705 ms (143.2 tok/s), 16 generated in 217 ms (73.8 tok/s), 5 windows, drafts 11 of 12, stop
+mg_server: request: prompt 5933 tokens (5832 reused, 101 read in 0.7 s), tokenize 10 ms, 16 written in 0.2 s (73.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5933 tokens parked in RAM in 6 ms (20 parked, 7.1 GiB)
+mg serve: a conversation of 60574 tokens back from RAM in 75 ms (60574 shared)
+q4e serve: prompt 60604 = 60574 reused + 30 read in 464 ms (64.6 tok/s), 66 generated in 896 ms (73.7 tok/s), 10 windows, drafts 56 of 62, stop
+mg_server: request: prompt 60604 tokens (60574 reused, 30 read in 0.5 s), tokenize 154 ms, 66 written in 0.9 s (73.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 60604 tokens parked in RAM in 61 ms (20 parked, 7.1 GiB)
+mg serve: a conversation of 3390 tokens back from RAM in 18 ms (2591 shared)
+mg serve: back to position 2591 (asked 2591 of 3390)
+q4e serve: prompt 2843 = 2591 reused + 252 read in 1423 ms (177.0 tok/s), 807 generated in 10801 ms (74.7 tok/s), 208 windows, drafts 598 of 668, stop
+mg_server: request: prompt 2843 tokens (2591 reused, 252 read in 1.4 s), tokenize 12 ms, 807 written in 10.8 s (74.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2843 tokens parked in RAM in 3 ms (20 parked, 6.9 GiB)
+mg serve: a conversation of 5933 tokens back from RAM in 21 ms (5133 shared)
+mg serve: back to position 5133 (asked 5133 of 5933)
+q4e serve: prompt 5387 = 5133 reused + 254 read in 1444 ms (175.9 tok/s), 1226 generated in 16264 ms (75.4 tok/s), 301 windows, drafts 924 of 1041, stop
+mg_server: request: prompt 5387 tokens (5133 reused, 254 read in 1.4 s), tokenize 10 ms, 1226 written in 16.3 s (75.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5387 tokens parked in RAM in 6 ms (20 parked, 6.7 GiB)
+mg serve: a conversation of 60604 tokens back from RAM in 75 ms (60604 shared)
+q4e serve: prompt 62719 = 60604 reused + 2115 read in 13285 ms (159.2 tok/s), 28 generated in 292 ms (95.8 tok/s), 4 windows, drafts 24 of 24, stop
+mg_server: request: prompt 62719 tokens (60604 reused, 2115 read in 13.3 s), tokenize 119 ms, 28 written in 0.3 s (95.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 62719 tokens parked in RAM in 63 ms (20 parked, 6.7 GiB)
+mg serve: back to position 0 (asked 43 of 62747)
+q4e serve: prompt 5822 = 0 reused + 5822 read in 26860 ms (216.8 tok/s), 97 generated in 837 ms (115.8 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5822 tokens (0 reused, 5822 read in 26.9 s), tokenize 14 ms, 97 written in 0.8 s (115.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5822 tokens parked in RAM in 6 ms (21 parked, 7.0 GiB)
+mg serve: a conversation of 62719 tokens back from RAM in 77 ms (62719 shared)
+q4e serve: prompt 62767 = 62719 reused + 48 read in 522 ms (92.0 tok/s), 66 generated in 765 ms (86.3 tok/s), 10 windows, drafts 56 of 70, stop
+mg_server: request: prompt 62767 tokens (62719 reused, 48 read in 0.5 s), tokenize 160 ms, 66 written in 0.8 s (86.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 62767 tokens parked in RAM in 63 ms (21 parked, 7.0 GiB)
+mg serve: back to position 0 (asked 43 of 62833)
+q4e serve: prompt 1432 = 0 reused + 1432 read in 5948 ms (240.8 tok/s), 97 generated in 738 ms (131.5 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 1432 tokens (0 reused, 1432 read in 5.9 s), tokenize 4 ms, 97 written in 0.7 s (131.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1432 tokens parked in RAM in 2 ms (22 parked, 7.2 GiB)
+mg serve: a conversation of 62767 tokens back from RAM in 77 ms (62767 shared)
+q4e serve: prompt 64888 = 62767 reused + 2121 read in 11742 ms (180.6 tok/s), 28 generated in 301 ms (93.0 tok/s), 4 windows, drafts 24 of 28, stop
+mg_server: request: prompt 64888 tokens (62767 reused, 2121 read in 11.7 s), tokenize 147 ms, 28 written in 0.3 s (93.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 64888 tokens parked in RAM in 66 ms (22 parked, 7.2 GiB)
+mg serve: a conversation of 5822 tokens back from RAM in 21 ms (5822 shared)
+q4e serve: prompt 5922 = 5822 reused + 100 read in 565 ms (176.9 tok/s), 20 generated in 231 ms (86.6 tok/s), 7 windows, drafts 12 of 12, stop
+mg_server: request: prompt 5922 tokens (5822 reused, 100 read in 0.6 s), tokenize 12 ms, 20 written in 0.2 s (86.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5922 tokens parked in RAM in 6 ms (22 parked, 7.4 GiB)
+mg serve: a conversation of 64888 tokens back from RAM in 80 ms (64888 shared)
+q4e serve: prompt 64936 = 64888 reused + 48 read in 527 ms (91.0 tok/s), 66 generated in 714 ms (92.4 tok/s), 10 windows, drafts 56 of 70, stop
+mg_server: request: prompt 64936 tokens (64888 reused, 48 read in 0.5 s), tokenize 147 ms, 66 written in 0.7 s (92.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 64936 tokens parked in RAM in 66 ms (22 parked, 7.4 GiB)
+mg serve: a conversation of 1432 tokens back from RAM in 9 ms (1432 shared)
+q4e serve: prompt 1533 = 1432 reused + 101 read in 492 ms (205.4 tok/s), 22 generated in 311 ms (70.8 tok/s), 9 windows, drafts 13 of 21, stop
+mg_server: request: prompt 1533 tokens (1432 reused, 101 read in 0.5 s), tokenize 6 ms, 22 written in 0.3 s (70.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1533 tokens parked in RAM in 2 ms (22 parked, 7.5 GiB)
+mg serve: a conversation of 64936 tokens back from RAM in 80 ms (64936 shared)
+q4e serve: prompt 67051 = 64936 reused + 2115 read in 10882 ms (194.4 tok/s), 28 generated in 694 ms (40.3 tok/s), 4 windows, drafts 24 of 28, stop
+mg_server: request: prompt 67051 tokens (64936 reused, 2115 read in 10.9 s), tokenize 132 ms, 28 written in 0.7 s (40.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 67051 tokens parked in RAM in 68 ms (22 parked, 7.6 GiB)
+mg serve: a conversation of 5922 tokens back from RAM in 21 ms (5123 shared)
+mg serve: back to position 5123 (asked 5123 of 5922)
+q4e serve: prompt 5375 = 5123 reused + 252 read in 1622 ms (155.4 tok/s), 1025 generated in 12741 ms (80.4 tok/s), 257 windows, drafts 767 of 876, stop
+mg_server: request: prompt 5375 tokens (5123 reused, 252 read in 1.6 s), tokenize 9 ms, 1025 written in 12.7 s (80.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5375 tokens parked in RAM in 6 ms (22 parked, 7.4 GiB)
+mg serve: a conversation of 67051 tokens back from RAM in 82 ms (67051 shared)
+q4e serve: prompt 67099 = 67051 reused + 48 read in 557 ms (86.2 tok/s), 66 generated in 862 ms (76.6 tok/s), 10 windows, drafts 56 of 64, stop
+mg_server: request: prompt 67099 tokens (67051 reused, 48 read in 0.6 s), tokenize 148 ms, 66 written in 0.9 s (76.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 67099 tokens parked in RAM in 68 ms (22 parked, 7.4 GiB)
+mg serve: a conversation of 1533 tokens back from RAM in 9 ms (733 shared)
+mg serve: back to position 733 (asked 733 of 1533)
+q4e serve: prompt 986 = 733 reused + 253 read in 1275 ms (198.4 tok/s), 848 generated in 10415 ms (81.4 tok/s), 220 windows, drafts 627 of 705, stop
+mg_server: request: prompt 986 tokens (733 reused, 253 read in 1.3 s), tokenize 4 ms, 848 written in 10.4 s (81.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 67099 tokens back from RAM in 82 ms (67099 shared)
+q4e serve: prompt 69213 = 67099 reused + 2114 read in 15044 ms (140.5 tok/s), 25 generated in 255 ms (97.9 tok/s), 3 windows, drafts 21 of 21, stop
+mg_server: request: prompt 69213 tokens (67099 reused, 2114 read in 15.0 s), tokenize 140 ms, 25 written in 0.3 s (97.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 69213 tokens parked in RAM in 70 ms (21 parked, 7.1 GiB)
+mg serve: back to position 0 (asked 43 of 69237)
+q4e serve: prompt 3291 = 0 reused + 3291 read in 14801 ms (222.4 tok/s), 97 generated in 779 ms (124.5 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3291 tokens (0 reused, 3291 read in 14.8 s), tokenize 8 ms, 97 written in 0.8 s (124.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3291 tokens parked in RAM in 3 ms (22 parked, 7.3 GiB)
+mg serve: a conversation of 69213 tokens back from RAM in 84 ms (69213 shared)
+q4e serve: prompt 69258 = 69213 reused + 45 read in 544 ms (82.7 tok/s), 66 generated in 763 ms (86.5 tok/s), 10 windows, drafts 56 of 64, stop
+mg_server: request: prompt 69258 tokens (69213 reused, 45 read in 0.5 s), tokenize 138 ms, 66 written in 0.8 s (86.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 69258 tokens parked in RAM in 70 ms (22 parked, 7.3 GiB)
+mg serve: back to position 0 (asked 43 of 69324)
+q4e serve: prompt 3295 = 0 reused + 3295 read in 13902 ms (237.0 tok/s), 97 generated in 780 ms (124.4 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3295 tokens (0 reused, 3295 read in 13.9 s), tokenize 7 ms, 97 written in 0.8 s (124.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3295 tokens parked in RAM in 3 ms (23 parked, 7.6 GiB)
+mg serve: a conversation of 69258 tokens back from RAM in 84 ms (69258 shared)
+q4e serve: prompt 71377 = 69258 reused + 2119 read in 12214 ms (173.5 tok/s), 25 generated in 397 ms (62.9 tok/s), 5 windows, drafts 20 of 35, stop
+mg_server: request: prompt 71377 tokens (69258 reused, 2119 read in 12.2 s), tokenize 146 ms, 25 written in 0.4 s (62.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 71377 tokens parked in RAM in 72 ms (23 parked, 7.6 GiB)
+mg serve: a conversation of 3291 tokens back from RAM in 18 ms (3291 shared)
+q4e serve: prompt 3392 = 3291 reused + 101 read in 554 ms (182.4 tok/s), 21 generated in 244 ms (86.0 tok/s), 7 windows, drafts 13 of 15, stop
+mg_server: request: prompt 3392 tokens (3291 reused, 101 read in 0.6 s), tokenize 9 ms, 21 written in 0.2 s (86.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3392 tokens parked in RAM in 4 ms (23 parked, 7.8 GiB)
+mg serve: a conversation of 71377 tokens back from RAM in 86 ms (71377 shared)
+q4e serve: prompt 71424 = 71377 reused + 47 read in 548 ms (85.7 tok/s), 10 generated in 225 ms (44.5 tok/s), 5 windows, drafts 5 of 9, stop
+mg_server: request: prompt 71424 tokens (71377 reused, 47 read in 0.5 s), tokenize 150 ms, 10 written in 0.2 s (44.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 71424 tokens parked in RAM in 72 ms (23 parked, 7.8 GiB)
+mg serve: a conversation of 3392 tokens back from RAM in 18 ms (2592 shared)
+mg serve: back to position 2592 (asked 2592 of 3392)
+q4e serve: prompt 2846 = 2592 reused + 254 read in 1135 ms (223.8 tok/s), 1174 generated in 15857 ms (74.0 tok/s), 285 windows, drafts 889 of 1000, stop
+mg_server: request: prompt 2846 tokens (2592 reused, 254 read in 1.1 s), tokenize 7 ms, 1174 written in 15.9 s (74.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2846 tokens parked in RAM in 3 ms (23 parked, 7.6 GiB)
+mg serve: a conversation of 71424 tokens back from RAM in 86 ms (71424 shared)
+q4e serve: prompt 71454 = 71424 reused + 30 read in 520 ms (57.7 tok/s), 66 generated in 1060 ms (62.3 tok/s), 11 windows, drafts 55 of 63, stop
+mg_server: request: prompt 71454 tokens (71424 reused, 30 read in 0.5 s), tokenize 140 ms, 66 written in 1.1 s (62.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 71454 tokens parked in RAM in 72 ms (23 parked, 7.6 GiB)
+mg serve: back to position 0 (asked 43 of 71520)
+q4e serve: prompt 3293 = 0 reused + 3293 read in 14455 ms (227.8 tok/s), 97 generated in 922 ms (105.2 tok/s), 17 windows, drafts 80 of 80, stop
+mg_server: request: prompt 3293 tokens (0 reused, 3293 read in 14.5 s), tokenize 8 ms, 97 written in 0.9 s (105.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3293 tokens parked in RAM in 3 ms (24 parked, 7.9 GiB)
+mg serve: a conversation of 3295 tokens back from RAM in 18 ms (3295 shared)
+q4e serve: prompt 3395 = 3295 reused + 100 read in 614 ms (163.0 tok/s), 20 generated in 337 ms (59.4 tok/s), 8 windows, drafts 12 of 21, stop
+mg_server: request: prompt 3395 tokens (3295 reused, 100 read in 0.6 s), tokenize 7 ms, 20 written in 0.3 s (59.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3395 tokens parked in RAM in 4 ms (23 parked, 7.8 GiB)
+mg serve: a conversation of 3293 tokens back from RAM in 18 ms (3293 shared)
+q4e serve: prompt 3394 = 3293 reused + 101 read in 623 ms (162.1 tok/s), 25 generated in 364 ms (68.8 tok/s), 9 windows, drafts 16 of 22, stop
+mg_server: request: prompt 3394 tokens (3293 reused, 101 read in 0.6 s), tokenize 11 ms, 25 written in 0.4 s (68.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3394 tokens parked in RAM in 4 ms (23 parked, 8.0 GiB)
+mg serve: a conversation of 71454 tokens back from RAM in 86 ms (71454 shared)
+q4e serve: prompt 73570 = 71454 reused + 2116 read in 13360 ms (158.4 tok/s), 28 generated in 440 ms (63.6 tok/s), 6 windows, drafts 22 of 28, stop
+mg_server: request: prompt 73570 tokens (71454 reused, 2116 read in 13.4 s), tokenize 154 ms, 28 written in 0.4 s (63.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 73570 tokens parked in RAM in 74 ms (23 parked, 8.0 GiB)
+mg serve: a conversation of 3395 tokens back from RAM in 18 ms (2596 shared)
+mg serve: back to position 2596 (asked 2596 of 3395)
+q4e serve: prompt 2848 = 2596 reused + 252 read in 1131 ms (222.9 tok/s), 1139 generated in 13351 ms (85.3 tok/s), 277 windows, drafts 861 of 987, stop
+mg_server: request: prompt 2848 tokens (2596 reused, 252 read in 1.1 s), tokenize 6 ms, 1139 written in 13.4 s (85.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2848 tokens parked in RAM in 3 ms (23 parked, 7.8 GiB)
+mg serve: back to position 0 (asked 43 of 3986)
+q4e serve: prompt 6341 = 0 reused + 6341 read in 29730 ms (213.3 tok/s), 80 generated in 650 ms (123.0 tok/s), 11 windows, drafts 69 of 71, stop
+mg_server: request: prompt 6341 tokens (0 reused, 6341 read in 29.7 s), tokenize 24 ms, 80 written in 0.7 s (123.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 6341 tokens parked in RAM in 7 ms (23 parked, 7.9 GiB)
+mg serve: a conversation of 3394 tokens back from RAM in 19 ms (2594 shared)
+mg serve: back to position 2594 (asked 2594 of 3394)
+q4e serve: prompt 2848 = 2594 reused + 254 read in 1227 ms (206.9 tok/s), 789 generated in 9230 ms (85.5 tok/s), 206 windows, drafts 582 of 679, stop
+mg_server: request: prompt 2848 tokens (2594 reused, 254 read in 1.2 s), tokenize 11 ms, 789 written in 9.2 s (85.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2848 tokens parked in RAM in 3 ms (23 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 62 of 3636)
+q4e serve: prompt 3287 = 0 reused + 3287 read in 14880 ms (220.9 tok/s), 97 generated in 812 ms (119.5 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3287 tokens (0 reused, 3287 read in 14.9 s), tokenize 13 ms, 97 written in 0.8 s (119.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3287 tokens parked in RAM in 3 ms (24 parked, 7.9 GiB)
+mg serve: back to position 0 (asked 62 of 3384)
+q4e serve: prompt 5833 = 0 reused + 5833 read in 26212 ms (222.5 tok/s), 97 generated in 827 ms (117.4 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5833 tokens (0 reused, 5833 read in 26.2 s), tokenize 21 ms, 97 written in 0.8 s (117.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5833 tokens parked in RAM in 6 ms (24 parked, 8.0 GiB)
+mg serve: a conversation of 6341 tokens back from RAM in 21 ms (6341 shared)
+q4e serve: prompt 8480 = 6341 reused + 2139 read in 9984 ms (214.2 tok/s), 113 generated in 1713 ms (66.0 tok/s), 42 windows, drafts 71 of 98, stop
+mg_server: request: prompt 8480 tokens (6341 reused, 2139 read in 10.0 s), tokenize 30 ms, 113 written in 1.7 s (66.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 8480 tokens parked in RAM in 9 ms (23 parked, 7.9 GiB)
+mg serve: a conversation of 3287 tokens back from RAM in 18 ms (3287 shared)
+q4e serve: prompt 3387 = 3287 reused + 100 read in 585 ms (171.1 tok/s), 20 generated in 236 ms (84.6 tok/s), 6 windows, drafts 14 of 16, stop
+mg_server: request: prompt 3387 tokens (3287 reused, 100 read in 0.6 s), tokenize 16 ms, 20 written in 0.2 s (84.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3387 tokens parked in RAM in 4 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 8480 tokens back from RAM in 23 ms (8480 shared)
+q4e serve: prompt 8534 = 8480 reused + 54 read in 354 ms (152.4 tok/s), 76 generated in 617 ms (123.2 tok/s), 10 windows, drafts 65 of 66, stop
+mg_server: request: prompt 8534 tokens (8480 reused, 54 read in 0.4 s), tokenize 33 ms, 76 written in 0.6 s (123.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 8534 tokens parked in RAM in 9 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 3387 tokens back from RAM in 19 ms (2588 shared)
+mg serve: back to position 2588 (asked 2588 of 3387)
+q4e serve: prompt 2840 = 2588 reused + 252 read in 1225 ms (205.8 tok/s), 800 generated in 9472 ms (84.5 tok/s), 208 windows, drafts 592 of 703, stop
+mg_server: request: prompt 2840 tokens (2588 reused, 252 read in 1.2 s), tokenize 7 ms, 800 written in 9.5 s (84.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2840 tokens parked in RAM in 3 ms (21 parked, 7.6 GiB)
+mg serve: a conversation of 8534 tokens back from RAM in 24 ms (8534 shared)
+q4e serve: prompt 10650 = 8534 reused + 2116 read in 11047 ms (191.6 tok/s), 46 generated in 512 ms (89.9 tok/s), 8 windows, drafts 37 of 38, stop
+mg_server: request: prompt 10650 tokens (8534 reused, 2116 read in 11.0 s), tokenize 24 ms, 46 written in 0.5 s (89.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 10650 tokens parked in RAM in 11 ms (21 parked, 7.6 GiB)
+mg serve: a conversation of 5833 tokens back from RAM in 21 ms (5833 shared)
+q4e serve: prompt 5934 = 5833 reused + 101 read in 729 ms (138.5 tok/s), 15 generated in 168 ms (89.2 tok/s), 3 windows, drafts 12 of 13, stop
+mg_server: request: prompt 5934 tokens (5833 reused, 101 read in 0.7 s), tokenize 16 ms, 15 written in 0.2 s (89.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5934 tokens parked in RAM in 6 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 10650 tokens back from RAM in 26 ms (10650 shared)
+q4e serve: prompt 10698 = 10650 reused + 48 read in 426 ms (112.8 tok/s), 76 generated in 776 ms (98.0 tok/s), 10 windows, drafts 66 of 70, stop
+mg_server: request: prompt 10698 tokens (10650 reused, 48 read in 0.4 s), tokenize 41 ms, 76 written in 0.8 s (98.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 10698 tokens parked in RAM in 11 ms (21 parked, 7.8 GiB)
+mg serve: back to position 0 (asked 43 of 10774)
+q4e serve: prompt 1433 = 0 reused + 1433 read in 6752 ms (212.2 tok/s), 97 generated in 640 ms (151.5 tok/s), 13 windows, drafts 83 of 83, stop
+mg_server: request: prompt 1433 tokens (0 reused, 1433 read in 6.8 s), tokenize 8 ms, 97 written in 0.6 s (151.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 1433 tokens parked in RAM in 2 ms (22 parked, 8.0 GiB)
+mg serve: a conversation of 5934 tokens back from RAM in 21 ms (5134 shared)
+mg serve: back to position 5134 (asked 5134 of 5934)
+q4e serve: prompt 5388 = 5134 reused + 254 read in 1260 ms (201.6 tok/s), 1073 generated in 12330 ms (87.0 tok/s), 254 windows, drafts 818 of 911, stop
+mg_server: request: prompt 5388 tokens (5134 reused, 254 read in 1.3 s), tokenize 14 ms, 1073 written in 12.3 s (87.0 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5388 tokens parked in RAM in 6 ms (22 parked, 7.8 GiB)
+mg serve: a conversation of 10698 tokens back from RAM in 26 ms (10698 shared)
+q4e serve: prompt 12809 = 10698 reused + 2111 read in 10463 ms (201.7 tok/s), 39 generated in 393 ms (99.2 tok/s), 6 windows, drafts 33 of 38, stop
+mg_server: request: prompt 12809 tokens (10698 reused, 2111 read in 10.5 s), tokenize 49 ms, 39 written in 0.4 s (99.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 12809 tokens parked in RAM in 13 ms (22 parked, 7.8 GiB)
+mg serve: back to position 0 (asked 43 of 12848)
+q4e serve: prompt 5826 = 0 reused + 5826 read in 27186 ms (214.3 tok/s), 97 generated in 853 ms (113.7 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5826 tokens (0 reused, 5826 read in 27.2 s), tokenize 15 ms, 97 written in 0.9 s (113.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5826 tokens parked in RAM in 6 ms (22 parked, 7.8 GiB)
+mg serve: a conversation of 12809 tokens back from RAM in 28 ms (12809 shared)
+q4e serve: prompt 12854 = 12809 reused + 45 read in 364 ms (123.6 tok/s), 76 generated in 670 ms (113.4 tok/s), 10 windows, drafts 66 of 70, stop
+mg_server: request: prompt 12854 tokens (12809 reused, 45 read in 0.4 s), tokenize 51 ms, 76 written in 0.7 s (113.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 12854 tokens parked in RAM in 13 ms (22 parked, 7.8 GiB)
+mg serve: a conversation of 1433 tokens back from RAM in 9 ms (1433 shared)
+q4e serve: prompt 1534 = 1433 reused + 101 read in 601 ms (168.0 tok/s), 21 generated in 283 ms (74.1 tok/s), 8 windows, drafts 13 of 14, stop
+mg_server: request: prompt 1534 tokens (1433 reused, 101 read in 0.6 s), tokenize 7 ms, 21 written in 0.3 s (74.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 1534 tokens parked in RAM in 2 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 5826 tokens back from RAM in 21 ms (5826 shared)
+q4e serve: prompt 5926 = 5826 reused + 100 read in 618 ms (161.9 tok/s), 16 generated in 214 ms (74.9 tok/s), 5 windows, drafts 11 of 15, stop
+mg_server: request: prompt 5926 tokens (5826 reused, 100 read in 0.6 s), tokenize 23 ms, 16 written in 0.2 s (74.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5926 tokens parked in RAM in 6 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 1534 tokens back from RAM in 9 ms (734 shared)
+mg serve: back to position 734 (asked 734 of 1534)
+q4e serve: prompt 988 = 734 reused + 254 read in 1225 ms (207.4 tok/s), 986 generated in 11729 ms (84.1 tok/s), 225 windows, drafts 761 of 1027, stop
+mg_server: request: prompt 988 tokens (734 reused, 254 read in 1.2 s), tokenize 3 ms, 986 written in 11.7 s (84.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5926 tokens back from RAM in 21 ms (5127 shared)
+mg serve: back to position 5127 (asked 5127 of 5926)
+q4e serve: prompt 5379 = 5127 reused + 252 read in 1296 ms (194.5 tok/s), 923 generated in 11475 ms (80.4 tok/s), 206 windows, drafts 717 of 887, stop
+mg_server: request: prompt 5379 tokens (5127 reused, 252 read in 1.3 s), tokenize 20 ms, 923 written in 11.5 s (80.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5379 tokens parked in RAM in 6 ms (20 parked, 7.4 GiB)
+mg serve: back to position 0 (asked 62 of 6302)
+q4e serve: prompt 5817 = 0 reused + 5817 read in 26766 ms (217.3 tok/s), 97 generated in 858 ms (113.0 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5817 tokens (0 reused, 5817 read in 26.8 s), tokenize 9 ms, 97 written in 0.9 s (113.0 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5817 tokens parked in RAM in 6 ms (21 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 62 of 5914)
+q4e serve: prompt 5833 = 0 reused + 5833 read in 26840 ms (217.3 tok/s), 97 generated in 847 ms (114.5 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5833 tokens (0 reused, 5833 read in 26.8 s), tokenize 15 ms, 97 written in 0.8 s (114.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5833 tokens parked in RAM in 6 ms (22 parked, 8.0 GiB)
+mg serve: a conversation of 12854 tokens back from RAM in 28 ms (12854 shared)
+q4e serve: prompt 14971 = 12854 reused + 2117 read in 9498 ms (222.9 tok/s), 46 generated in 389 ms (118.4 tok/s), 7 windows, drafts 38 of 41, stop
+mg_server: request: prompt 14971 tokens (12854 reused, 2117 read in 9.5 s), tokenize 59 ms, 46 written in 0.4 s (118.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 14971 tokens parked in RAM in 15 ms (22 parked, 8.0 GiB)
+mg serve: a conversation of 5833 tokens back from RAM in 21 ms (5833 shared)
+q4e serve: prompt 5934 = 5833 reused + 101 read in 567 ms (178.3 tok/s), 25 generated in 360 ms (69.4 tok/s), 10 windows, drafts 15 of 22, stop
+mg_server: request: prompt 5934 tokens (5833 reused, 101 read in 0.6 s), tokenize 18 ms, 25 written in 0.4 s (69.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5934 tokens parked in RAM in 6 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 14971 tokens back from RAM in 30 ms (14971 shared)
+q4e serve: prompt 15019 = 14971 reused + 48 read in 344 ms (139.7 tok/s), 76 generated in 639 ms (118.9 tok/s), 11 windows, drafts 65 of 71, stop
+mg_server: request: prompt 15019 tokens (14971 reused, 48 read in 0.3 s), tokenize 39 ms, 76 written in 0.6 s (118.9 tok/s), 1 tool calls, stop
+mg serve: a conversation of 15019 tokens parked in RAM in 15 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 5817 tokens back from RAM in 21 ms (5817 shared)
+q4e serve: prompt 5918 = 5817 reused + 101 read in 548 ms (184.3 tok/s), 21 generated in 270 ms (77.6 tok/s), 8 windows, drafts 13 of 14, stop
+mg_server: request: prompt 5918 tokens (5817 reused, 101 read in 0.5 s), tokenize 11 ms, 21 written in 0.3 s (77.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5918 tokens parked in RAM in 6 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 5934 tokens back from RAM in 21 ms (5134 shared)
+mg serve: back to position 5134 (asked 5134 of 5934)
+q4e serve: prompt 5387 = 5134 reused + 253 read in 1128 ms (224.3 tok/s), 823 generated in 9301 ms (88.5 tok/s), 207 windows, drafts 616 of 703, stop
+mg_server: request: prompt 5387 tokens (5134 reused, 253 read in 1.1 s), tokenize 9 ms, 823 written in 9.3 s (88.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5387 tokens parked in RAM in 6 ms (20 parked, 7.6 GiB)
+mg serve: a conversation of 5918 tokens back from RAM in 22 ms (5118 shared)
+mg serve: back to position 5118 (asked 5118 of 5918)
+q4e serve: prompt 5371 = 5118 reused + 253 read in 1632 ms (155.0 tok/s), 886 generated in 13243 ms (66.9 tok/s), 216 windows, drafts 670 of 779, stop
+mg_server: request: prompt 5371 tokens (5118 reused, 253 read in 1.6 s), tokenize 13 ms, 886 written in 13.2 s (66.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5371 tokens parked in RAM in 6 ms (20 parked, 7.4 GiB)
+mg serve: back to position 0 (asked 62 of 6257)
+q4e serve: prompt 3290 = 0 reused + 3290 read in 15018 ms (219.1 tok/s), 97 generated in 863 ms (112.5 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3290 tokens (0 reused, 3290 read in 15.0 s), tokenize 8 ms, 97 written in 0.9 s (112.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3290 tokens parked in RAM in 3 ms (21 parked, 7.6 GiB)
+mg serve: back to position 0 (asked 62 of 3387)
+q4e serve: prompt 5837 = 0 reused + 5837 read in 27892 ms (209.3 tok/s), 97 generated in 765 ms (126.8 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5837 tokens (0 reused, 5837 read in 27.9 s), tokenize 21 ms, 97 written in 0.8 s (126.8 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5837 tokens parked in RAM in 6 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 15019 tokens back from RAM in 30 ms (15019 shared)
+q4e serve: prompt 17141 = 15019 reused + 2122 read in 9002 ms (235.7 tok/s), 25 generated in 234 ms (106.7 tok/s), 4 windows, drafts 21 of 28, stop
+mg_server: request: prompt 17141 tokens (15019 reused, 2122 read in 9.0 s), tokenize 46 ms, 25 written in 0.2 s (106.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 17141 tokens parked in RAM in 17 ms (22 parked, 8.0 GiB)
+mg serve: a conversation of 3290 tokens back from RAM in 18 ms (3290 shared)
+q4e serve: prompt 3391 = 3290 reused + 101 read in 526 ms (191.9 tok/s), 25 generated in 365 ms (68.5 tok/s), 10 windows, drafts 14 of 26, stop
+mg_server: request: prompt 3391 tokens (3290 reused, 101 read in 0.5 s), tokenize 16 ms, 25 written in 0.4 s (68.5 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3391 tokens parked in RAM in 4 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 17141 tokens back from RAM in 32 ms (17141 shared)
+q4e serve: prompt 17188 = 17141 reused + 47 read in 340 ms (138.2 tok/s), 200 generated in 3183 ms (62.8 tok/s), 90 windows, drafts 109 of 153, length
+mg_server: request: prompt 17188 tokens (17141 reused, 47 read in 0.3 s), tokenize 66 ms, 200 written in 3.2 s (62.8 tok/s), 0 tool calls, length
+mg serve: a conversation of 17188 tokens parked in RAM in 18 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 5837 tokens back from RAM in 21 ms (5837 shared)
+q4e serve: prompt 5937 = 5837 reused + 100 read in 678 ms (147.6 tok/s), 20 generated in 324 ms (61.8 tok/s), 6 windows, drafts 13 of 26, stop
+mg_server: request: prompt 5937 tokens (5837 reused, 100 read in 0.7 s), tokenize 17 ms, 20 written in 0.3 s (61.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5937 tokens parked in RAM in 6 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 17188 tokens back from RAM in 32 ms (17188 shared)
+q4e serve: prompt 17212 = 17188 reused + 24 read in 295 ms (81.4 tok/s), 79 generated in 843 ms (93.7 tok/s), 11 windows, drafts 68 of 77, stop
+mg_server: request: prompt 17212 tokens (17188 reused, 24 read in 0.3 s), tokenize 42 ms, 79 written in 0.8 s (93.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 17212 tokens parked in RAM in 18 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 3391 tokens back from RAM in 19 ms (2591 shared)
+mg serve: back to position 2591 (asked 2591 of 3391)
+q4e serve: prompt 2845 = 2591 reused + 254 read in 1384 ms (183.5 tok/s), 866 generated in 11193 ms (77.4 tok/s), 211 windows, drafts 655 of 792, stop
+mg_server: request: prompt 2845 tokens (2591 reused, 254 read in 1.4 s), tokenize 7 ms, 866 written in 11.2 s (77.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2845 tokens parked in RAM in 3 ms (20 parked, 7.6 GiB)
+mg serve: a conversation of 5937 tokens back from RAM in 21 ms (5138 shared)
+mg serve: back to position 5138 (asked 5138 of 5937)
+q4e serve: prompt 5390 = 5138 reused + 252 read in 1419 ms (177.6 tok/s), 1137 generated in 14362 ms (79.2 tok/s), 271 windows, drafts 865 of 977, stop
+mg_server: request: prompt 5390 tokens (5138 reused, 252 read in 1.4 s), tokenize 22 ms, 1137 written in 14.4 s (79.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5390 tokens parked in RAM in 6 ms (20 parked, 7.4 GiB)
+mg serve: back to position 0 (asked 62 of 6526)
+q4e serve: prompt 3290 = 0 reused + 3290 read in 16619 ms (198.0 tok/s), 97 generated in 897 ms (108.2 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3290 tokens (0 reused, 3290 read in 16.6 s), tokenize 6 ms, 97 written in 0.9 s (108.2 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3290 tokens parked in RAM in 3 ms (21 parked, 7.7 GiB)
+mg serve: a conversation of 17212 tokens back from RAM in 32 ms (17212 shared)
+q4e serve: prompt 19326 = 17212 reused + 2114 read in 11699 ms (180.7 tok/s), 168 generated in 3148 ms (53.4 tok/s), 78 windows, drafts 90 of 126, stop
+mg_server: request: prompt 19326 tokens (17212 reused, 2114 read in 11.7 s), tokenize 66 ms, 168 written in 3.1 s (53.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 19326 tokens parked in RAM in 20 ms (21 parked, 7.7 GiB)
+mg serve: a conversation of 3290 tokens back from RAM in 18 ms (3290 shared)
+q4e serve: prompt 3390 = 3290 reused + 100 read in 593 ms (168.7 tok/s), 16 generated in 157 ms (102.2 tok/s), 4 windows, drafts 12 of 12, stop
+mg_server: request: prompt 3390 tokens (3290 reused, 100 read in 0.6 s), tokenize 7 ms, 16 written in 0.2 s (102.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3390 tokens parked in RAM in 4 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 19326 tokens back from RAM in 34 ms (19326 shared)
+q4e serve: prompt 19371 = 19326 reused + 45 read in 369 ms (121.9 tok/s), 76 generated in 740 ms (102.7 tok/s), 11 windows, drafts 65 of 77, stop
+mg_server: request: prompt 19371 tokens (19326 reused, 45 read in 0.4 s), tokenize 41 ms, 76 written in 0.7 s (102.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 19371 tokens parked in RAM in 20 ms (21 parked, 7.9 GiB)
+mg serve: back to position 0 (asked 43 of 19447)
+q4e serve: prompt 5823 = 0 reused + 5823 read in 25907 ms (224.8 tok/s), 97 generated in 827 ms (117.3 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5823 tokens (0 reused, 5823 read in 25.9 s), tokenize 10 ms, 97 written in 0.8 s (117.3 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5823 tokens parked in RAM in 6 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 3390 tokens back from RAM in 18 ms (2591 shared)
+mg serve: back to position 2591 (asked 2591 of 3390)
+q4e serve: prompt 2843 = 2591 reused + 252 read in 1235 ms (204.1 tok/s), 854 generated in 9673 ms (88.3 tok/s), 205 windows, drafts 649 of 779, stop
+mg_server: request: prompt 2843 tokens (2591 reused, 252 read in 1.2 s), tokenize 11 ms, 854 written in 9.7 s (88.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2843 tokens parked in RAM in 3 ms (21 parked, 7.7 GiB)
+mg serve: a conversation of 5823 tokens back from RAM in 21 ms (5823 shared)
+q4e serve: prompt 5924 = 5823 reused + 101 read in 612 ms (165.0 tok/s), 22 generated in 321 ms (68.6 tok/s), 9 windows, drafts 13 of 15, stop
+mg_server: request: prompt 5924 tokens (5823 reused, 101 read in 0.6 s), tokenize 23 ms, 22 written in 0.3 s (68.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5924 tokens parked in RAM in 6 ms (21 parked, 7.9 GiB)
+mg serve: back to position 0 (asked 62 of 5946)
+q4e serve: prompt 3290 = 0 reused + 3290 read in 14856 ms (221.5 tok/s), 97 generated in 805 ms (120.5 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3290 tokens (0 reused, 3290 read in 14.9 s), tokenize 9 ms, 97 written in 0.8 s (120.5 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3290 tokens parked in RAM in 3 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 5924 tokens back from RAM in 21 ms (5124 shared)
+mg serve: back to position 5124 (asked 5124 of 5924)
+q4e serve: prompt 5377 = 5124 reused + 253 read in 1227 ms (206.3 tok/s), 885 generated in 10830 ms (81.7 tok/s), 219 windows, drafts 665 of 811, stop
+mg_server: request: prompt 5377 tokens (5124 reused, 253 read in 1.2 s), tokenize 11 ms, 885 written in 10.8 s (81.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5377 tokens parked in RAM in 6 ms (21 parked, 7.6 GiB)
+mg serve: a conversation of 19371 tokens back from RAM in 35 ms (19371 shared)
+q4e serve: prompt 21493 = 19371 reused + 2122 read in 11299 ms (187.8 tok/s), 24 generated in 244 ms (98.4 tok/s), 4 windows, drafts 20 of 28, stop
+mg_server: request: prompt 21493 tokens (19371 reused, 2122 read in 11.3 s), tokenize 49 ms, 24 written in 0.2 s (98.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 21493 tokens parked in RAM in 22 ms (21 parked, 7.7 GiB)
+mg serve: a conversation of 3290 tokens back from RAM in 18 ms (3290 shared)
+q4e serve: prompt 3391 = 3290 reused + 101 read in 612 ms (165.1 tok/s), 22 generated in 388 ms (56.6 tok/s), 8 windows, drafts 14 of 22, stop
+mg_server: request: prompt 3391 tokens (3290 reused, 101 read in 0.6 s), tokenize 11 ms, 22 written in 0.4 s (56.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3391 tokens parked in RAM in 4 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 21493 tokens back from RAM in 36 ms (21493 shared)
+q4e serve: prompt 21537 = 21493 reused + 44 read in 439 ms (100.2 tok/s), 76 generated in 883 ms (86.1 tok/s), 11 windows, drafts 65 of 69, stop
+mg_server: request: prompt 21537 tokens (21493 reused, 44 read in 0.4 s), tokenize 46 ms, 76 written in 0.9 s (86.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 21537 tokens parked in RAM in 22 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 3391 tokens back from RAM in 18 ms (2591 shared)
+mg serve: back to position 2591 (asked 2591 of 3391)
+q4e serve: prompt 2845 = 2591 reused + 254 read in 1544 ms (164.5 tok/s), 1136 generated in 16602 ms (68.4 tok/s), 301 windows, drafts 835 of 994, stop
+mg_server: request: prompt 2845 tokens (2591 reused, 254 read in 1.5 s), tokenize 7 ms, 1136 written in 16.6 s (68.4 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2845 tokens parked in RAM in 3 ms (21 parked, 7.7 GiB)
+mg serve: back to position 0 (asked 62 of 3981)
+q4e serve: prompt 3290 = 0 reused + 3290 read in 16163 ms (203.6 tok/s), 97 generated in 869 ms (111.6 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3290 tokens (0 reused, 3290 read in 16.2 s), tokenize 7 ms, 97 written in 0.9 s (111.6 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3290 tokens parked in RAM in 3 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 21537 tokens back from RAM in 36 ms (21537 shared)
+q4e serve: prompt 23658 = 21537 reused + 2121 read in 10716 ms (197.9 tok/s), 25 generated in 262 ms (95.3 tok/s), 4 windows, drafts 21 of 28, stop
+mg_server: request: prompt 23658 tokens (21537 reused, 2121 read in 10.7 s), tokenize 82 ms, 25 written in 0.3 s (95.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 23658 tokens parked in RAM in 24 ms (22 parked, 7.9 GiB)
+mg serve: back to position 0 (asked 43 of 23683)
+q4e serve: prompt 5822 = 0 reused + 5822 read in 25584 ms (227.6 tok/s), 97 generated in 797 ms (121.7 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 5822 tokens (0 reused, 5822 read in 25.6 s), tokenize 13 ms, 97 written in 0.8 s (121.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5822 tokens parked in RAM in 6 ms (22 parked, 7.9 GiB)
+mg serve: a conversation of 3290 tokens back from RAM in 18 ms (3290 shared)
+q4e serve: prompt 3391 = 3290 reused + 101 read in 583 ms (173.3 tok/s), 21 generated in 281 ms (74.7 tok/s), 8 windows, drafts 13 of 14, stop
+mg_server: request: prompt 3391 tokens (3290 reused, 101 read in 0.6 s), tokenize 16 ms, 21 written in 0.3 s (74.7 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3391 tokens parked in RAM in 3 ms (21 parked, 7.9 GiB)
+mg serve: a conversation of 5822 tokens back from RAM in 21 ms (5822 shared)
+q4e serve: prompt 5923 = 5822 reused + 101 read in 587 ms (172.0 tok/s), 22 generated in 278 ms (79.1 tok/s), 8 windows, drafts 13 of 14, stop
+mg_server: request: prompt 5923 tokens (5822 reused, 101 read in 0.6 s), tokenize 24 ms, 22 written in 0.3 s (79.1 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5923 tokens parked in RAM in 6 ms (20 parked, 7.8 GiB)
+mg serve: a conversation of 3391 tokens back from RAM in 18 ms (2591 shared)
+mg serve: back to position 2591 (asked 2591 of 3391)
+q4e serve: prompt 2845 = 2591 reused + 254 read in 1209 ms (210.1 tok/s), 1243 generated in 13320 ms (93.3 tok/s), 293 windows, drafts 950 of 1057, stop
+mg_server: request: prompt 2845 tokens (2591 reused, 254 read in 1.2 s), tokenize 11 ms, 1243 written in 13.3 s (93.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2845 tokens parked in RAM in 3 ms (20 parked, 7.6 GiB)
+mg serve: a conversation of 23658 tokens back from RAM in 39 ms (23658 shared)
+q4e serve: prompt 23703 = 23658 reused + 45 read in 389 ms (115.7 tok/s), 76 generated in 721 ms (105.4 tok/s), 11 windows, drafts 65 of 71, stop
+mg_server: request: prompt 23703 tokens (23658 reused, 45 read in 0.4 s), tokenize 55 ms, 76 written in 0.7 s (105.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 23703 tokens parked in RAM in 24 ms (20 parked, 7.6 GiB)
+mg serve: a conversation of 5923 tokens back from RAM in 21 ms (5123 shared)
+mg serve: back to position 5123 (asked 5123 of 5923)
+q4e serve: prompt 5377 = 5123 reused + 254 read in 1228 ms (206.8 tok/s), 838 generated in 12912 ms (64.9 tok/s), 223 windows, drafts 615 of 699, stop
+mg_server: request: prompt 5377 tokens (5123 reused, 254 read in 1.2 s), tokenize 12 ms, 838 written in 12.9 s (64.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5377 tokens parked in RAM in 6 ms (20 parked, 7.4 GiB)
+mg serve: back to position 0 (asked 62 of 6215)
+q4e serve: prompt 5829 = 0 reused + 5829 read in 27454 ms (212.3 tok/s), 97 generated in 784 ms (123.7 tok/s), 14 windows, drafts 83 of 88, stop
+mg_server: request: prompt 5829 tokens (0 reused, 5829 read in 27.5 s), tokenize 11 ms, 97 written in 0.8 s (123.7 tok/s), 1 tool calls, stop
+mg serve: a conversation of 5829 tokens parked in RAM in 6 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 23703 tokens back from RAM in 38 ms (23703 shared)
+q4e serve: prompt 25822 = 23703 reused + 2119 read in 10242 ms (206.9 tok/s), 28 generated in 340 ms (82.3 tok/s), 6 windows, drafts 22 of 31, stop
+mg_server: request: prompt 25822 tokens (23703 reused, 2119 read in 10.2 s), tokenize 87 ms, 28 written in 0.3 s (82.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 25822 tokens parked in RAM in 26 ms (21 parked, 7.8 GiB)
+mg serve: back to position 0 (asked 43 of 25850)
+q4e serve: prompt 3283 = 0 reused + 3283 read in 14028 ms (234.0 tok/s), 97 generated in 780 ms (124.4 tok/s), 13 windows, drafts 84 of 91, stop
+mg_server: request: prompt 3283 tokens (0 reused, 3283 read in 14.0 s), tokenize 7 ms, 97 written in 0.8 s (124.4 tok/s), 1 tool calls, stop
+mg serve: a conversation of 3283 tokens parked in RAM in 3 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 25822 tokens back from RAM in 40 ms (25822 shared)
+q4e serve: prompt 25870 = 25822 reused + 48 read in 384 ms (124.8 tok/s), 76 generated in 723 ms (105.1 tok/s), 11 windows, drafts 65 of 77, stop
+mg_server: request: prompt 25870 tokens (25822 reused, 48 read in 0.4 s), tokenize 48 ms, 76 written in 0.7 s (105.1 tok/s), 1 tool calls, stop
+mg serve: a conversation of 25870 tokens parked in RAM in 26 ms (21 parked, 7.8 GiB)
+mg serve: a conversation of 5829 tokens back from RAM in 21 ms (5829 shared)
+q4e serve: prompt 5929 = 5829 reused + 100 read in 579 ms (172.6 tok/s), 21 generated in 315 ms (66.6 tok/s), 9 windows, drafts 12 of 17, stop
+mg_server: request: prompt 5929 tokens (5829 reused, 100 read in 0.6 s), tokenize 11 ms, 21 written in 0.3 s (66.6 tok/s), 0 tool calls, stop
+mg serve: a conversation of 5929 tokens parked in RAM in 6 ms (21 parked, 8.0 GiB)
+mg serve: a conversation of 25870 tokens back from RAM in 41 ms (25870 shared)
+q4e serve: prompt 27986 = 25870 reused + 2116 read in 10373 ms (204.0 tok/s), 28 generated in 324 ms (86.3 tok/s), 5 windows, drafts 23 of 35, stop
+mg_server: request: prompt 27986 tokens (25870 reused, 2116 read in 10.4 s), tokenize 82 ms, 28 written in 0.3 s (86.3 tok/s), 0 tool calls, stop
+mg serve: a conversation of 27986 tokens parked in RAM in 28 ms (21 parked, 8.0 GiB)
+mg serve: a conversation of 3283 tokens back from RAM in 18 ms (3283 shared)
+q4e serve: prompt 3384 = 3283 reused + 101 read in 558 ms (181.0 tok/s), 25 generated in 380 ms (65.8 tok/s), 10 windows, drafts 15 of 26, stop
+mg_server: request: prompt 3384 tokens (3283 reused, 101 read in 0.6 s), tokenize 14 ms, 25 written in 0.4 s (65.8 tok/s), 0 tool calls, stop
+mg serve: a conversation of 3384 tokens parked in RAM in 4 ms (20 parked, 7.9 GiB)
+mg serve: a conversation of 27986 tokens back from RAM in 43 ms (27986 shared)
+q4e serve: prompt 28036 = 27986 reused + 50 read in 395 ms (126.7 tok/s), 116 generated in 1959 ms (59.2 tok/s), 49 windows, drafts 67 of 103, stop
+mg_server: request: prompt 28036 tokens (27986 reused, 50 read in 0.4 s), tokenize 71 ms, 116 written in 2.0 s (59.2 tok/s), 0 tool calls, stop
+mg serve: a conversation of 28036 tokens parked in RAM in 28 ms (20 parked, 7.9 GiB)
+mg serve: a conversation of 3384 tokens back from RAM in 18 ms (2584 shared)
+mg serve: back to position 2584 (asked 2584 of 3384)
+q4e serve: prompt 2838 = 2584 reused + 254 read in 1161 ms (218.7 tok/s), 802 generated in 10562 ms (75.9 tok/s), 217 windows, drafts 584 of 669, stop
+mg_server: request: prompt 2838 tokens (2584 reused, 254 read in 1.2 s), tokenize 6 ms, 802 written in 10.6 s (75.9 tok/s), 0 tool calls, stop
+mg serve: a conversation of 2838 tokens parked in RAM in 3 ms (20 parked, 7.7 GiB)
+mg serve: a conversation of 5929 tokens back from RAM in 21 ms (5130 shared)
+mg serve: back to position 5130 (asked 5130 of 5929)
+q4e serve: prompt 5382 = 5130 reused + 252 read in 1632 ms (154.4 tok/s), 921 generated in 13212 ms (69.7 tok/s), 225 windows, drafts 695 of 783, stop
+mg_server: request: prompt 5382 tokens (5130 reused, 252 read in 1.6 s), tokenize 10 ms, 921 written in 13.2 s (69.7 tok/s), 0 tool calls, stop

@@ -1,0 +1,26 @@
+  conv 0: prompt     37 tok @   296.5 | reply  400 tok @  135.3 tok/s |    3.1 s 
+n=1 prompt~0: 400 reply tokens in 3.1 s = 128.7 tok/s in all, 128.7 a conversation; sum of own rates 135.3
+  conv 0: prompt     37 tok @   112.4 | reply  400 tok @   94.1 tok/s |    4.3 s 
+  conv 1: prompt     37 tok @   317.9 | reply  400 tok @   99.1 tok/s |    4.2 s 
+n=2 prompt~0: 800 reply tokens in 4.3 s = 186.5 tok/s in all, 93.3 a conversation; sum of own rates 193.2
+  conv 0: prompt     37 tok @   317.6 | reply  400 tok @   76.2 tok/s |    5.6 s 
+  conv 1: prompt     37 tok @   112.4 | reply  400 tok @   74.6 tok/s |    5.4 s 
+  conv 2: prompt     37 tok @   317.6 | reply  400 tok @   74.6 tok/s |    5.5 s 
+n=3 prompt~0: 1200 reply tokens in 5.6 s = 215.8 tok/s in all, 71.9 a conversation; sum of own rates 225.4
+  conv 0: prompt     37 tok @   111.1 | reply  400 tok @   58.6 tok/s |    6.9 s 
+  conv 1: prompt     37 tok @   317.6 | reply  400 tok @   62.3 tok/s |    6.9 s 
+  conv 2: prompt     37 tok @   317.6 | reply  400 tok @   60.6 tok/s |    6.8 s 
+  conv 3: prompt     37 tok @   301.1 | reply  400 tok @   63.2 tok/s |    6.6 s 
+n=4 prompt~0: 1600 reply tokens in 6.9 s = 233.0 tok/s in all, 58.2 a conversation; sum of own rates 244.7
+--- 10K prompts
+  conv 0: prompt  10367 tok @  1524.7 | reply  300 tok @   88.1 tok/s |   22.9 s 
+  conv 1: prompt  10360 tok @  1525.7 | reply  300 tok @   31.2 tok/s |   22.3 s 
+  conv 2: prompt  10346 tok @  1815.6 | reply  300 tok @   20.4 tok/s |   20.6 s 
+n=3 prompt~10000: 900 reply tokens in 22.9 s = 39.3 tok/s in all, 13.1 a conversation; sum of own rates 139.7
+--- one 42K read beside two writers
+  conv 0: prompt     37 tok @   254.6 | reply  518 tok @   16.4 tok/s |   31.9 s 
+  conv 1: prompt     37 tok @   254.6 | reply  491 tok @   15.9 tok/s |   31.4 s 
+  conv 2: prompt     37 tok @   320.6 | reply  511 tok @   16.2 tok/s |   31.7 s 
+n=3 prompt~0: 1520 reply tokens in 31.9 s = 47.6 tok/s in all, 15.9 a conversation; sum of own rates 48.5
+  conv 0: prompt  44726 tok @  1483.9 | reply  300 tok @  105.7 tok/s |   33.1 s 
+n=1 prompt~42000: 300 reply tokens in 33.1 s = 9.1 tok/s in all, 9.1 a conversation; sum of own rates 105.7

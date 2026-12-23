@@ -1,0 +1,110 @@
+mg_server: starting /opt/scream/engine-mg/mg --serve --native /models/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf --max-context 262144 --mtp /models/dflash-Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf --spec 7
+mg_server: muse-glimmer-1.5 on 127.0.0.1:8080, ctx 262144
+mg: exchange card to card (P2P)
+mg: card 0: 9.01 GiB
+mg: card 1: 9.01 GiB
+mg: loaded in 11.3 s (context 262144, chunk 1024, window 2048, rope base 500000, logit scale 0.1961, softcap 20.0)
+mg: drafter: card 0: 1.00 GiB
+mg: drafter: card 1: 1.00 GiB
+mg_server: the engine is ready (READY 262144 stop)
+q4e serve: prompt 153 = 0 reused + 153 read in 570 ms (268.3 tok/s), 4 generated in 33 ms (121.8 tok/s), 1 windows, drafts 2 of 2, length
+mg_server: request: prompt 153 tokens (0 reused, 153 read in 0.6 s), tokenize 2 ms, 4 written in 0.0 s (122.0 tok/s), 0 tool calls, length
+mg serve: back to position 149 (asked 149 of 156)
+q4e serve: prompt 170 = 149 reused + 21 read in 156 ms (134.9 tok/s), 500 generated in 5352 ms (93.4 tok/s), 166 windows, drafts 333 of 479, length
+mg_server: request: prompt 170 tokens (149 reused, 21 read in 0.2 s), tokenize 2 ms, 500 written in 5.4 s (93.4 tok/s), 0 tool calls, length
+mg serve: back to position 169 (asked 169 of 669)
+q4e serve: prompt 170 = 169 reused + 1 read in 21 ms (47.7 tok/s), 500 generated in 5269 ms (94.9 tok/s), 164 windows, drafts 335 of 475, length
+mg_server: request: prompt 170 tokens (169 reused, 1 read in 0.0 s), tokenize 2 ms, 500 written in 5.3 s (94.9 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 669)
+q4e serve: prompt 181 = 151 reused + 30 read in 165 ms (181.6 tok/s), 500 generated in 5305 ms (94.3 tok/s), 157 windows, drafts 342 of 540, length
+mg_server: request: prompt 181 tokens (151 reused, 30 read in 0.2 s), tokenize 2 ms, 500 written in 5.3 s (94.3 tok/s), 0 tool calls, length
+mg serve: back to position 180 (asked 180 of 680)
+q4e serve: prompt 181 = 180 reused + 1 read in 21 ms (48.4 tok/s), 500 generated in 5302 ms (94.3 tok/s), 156 windows, drafts 343 of 543, length
+mg_server: request: prompt 181 tokens (180 reused, 1 read in 0.0 s), tokenize 1 ms, 500 written in 5.3 s (94.3 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 680)
+q4e serve: prompt 170 = 151 reused + 19 read in 159 ms (119.7 tok/s), 500 generated in 5095 ms (98.1 tok/s), 153 windows, drafts 346 of 478, length
+mg_server: request: prompt 170 tokens (151 reused, 19 read in 0.2 s), tokenize 2 ms, 500 written in 5.1 s (98.1 tok/s), 0 tool calls, length
+mg serve: back to position 169 (asked 169 of 669)
+q4e serve: prompt 170 = 169 reused + 1 read in 21 ms (48.6 tok/s), 500 generated in 5651 ms (88.5 tok/s), 169 windows, drafts 330 of 532, length
+mg_server: request: prompt 170 tokens (169 reused, 1 read in 0.0 s), tokenize 1 ms, 500 written in 5.7 s (88.5 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 669)
+q4e serve: prompt 181 = 151 reused + 30 read in 165 ms (181.5 tok/s), 500 generated in 5554 ms (90.0 tok/s), 160 windows, drafts 339 of 565, length
+mg_server: request: prompt 181 tokens (151 reused, 30 read in 0.2 s), tokenize 2 ms, 500 written in 5.6 s (90.0 tok/s), 0 tool calls, length
+mg serve: back to position 180 (asked 180 of 680)
+q4e serve: prompt 181 = 180 reused + 1 read in 21 ms (47.8 tok/s), 500 generated in 5971 ms (83.7 tok/s), 169 windows, drafts 330 of 632, length
+mg_server: request: prompt 181 tokens (180 reused, 1 read in 0.0 s), tokenize 1 ms, 500 written in 6.0 s (83.7 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 680)
+q4e serve: prompt 170 = 151 reused + 19 read in 163 ms (116.8 tok/s), 500 generated in 5404 ms (92.5 tok/s), 158 windows, drafts 341 of 522, length
+mg_server: request: prompt 170 tokens (151 reused, 19 read in 0.2 s), tokenize 2 ms, 500 written in 5.4 s (92.5 tok/s), 0 tool calls, length
+mg serve: back to position 169 (asked 169 of 669)
+q4e serve: prompt 170 = 169 reused + 1 read in 21 ms (47.9 tok/s), 500 generated in 5941 ms (84.2 tok/s), 175 windows, drafts 324 of 559, length
+mg_server: request: prompt 170 tokens (169 reused, 1 read in 0.0 s), tokenize 2 ms, 500 written in 5.9 s (84.2 tok/s), 0 tool calls, length
+mg serve: back to position 151 (asked 151 of 669)
+q4e serve: prompt 181 = 151 reused + 30 read in 169 ms (177.0 tok/s), 500 generated in 5633 ms (88.8 tok/s), 156 windows, drafts 343 of 609, length
+mg_server: request: prompt 181 tokens (151 reused, 30 read in 0.2 s), tokenize 1 ms, 500 written in 5.6 s (88.8 tok/s), 0 tool calls, length
+mg serve: back to position 180 (asked 180 of 680)
+q4e serve: prompt 181 = 180 reused + 1 read in 21 ms (47.5 tok/s), 500 generated in 6403 ms (78.1 tok/s), 185 windows, drafts 314 of 623, length
+mg_server: request: prompt 181 tokens (180 reused, 1 read in 0.0 s), tokenize 2 ms, 500 written in 6.4 s (78.1 tok/s), 0 tool calls, length
+mg serve: back to position 41 (asked 41 of 680)
+q4e serve: prompt 282 = 41 reused + 241 read in 699 ms (344.8 tok/s), 2033 generated in 19967 ms (101.8 tok/s), 568 windows, drafts 1465 of 2070, stop
+mg_server: request: prompt 282 tokens (41 reused, 241 read in 0.7 s), tokenize 3 ms, 2033 written in 20.0 s (101.8 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 2315)
+q4e serve: prompt 313 = 175 reused + 138 read in 498 ms (277.0 tok/s), 9755 generated in 120890 ms (80.7 tok/s), 2912 windows, drafts 6842 of 9702, stop
+mg_server: request: prompt 313 tokens (175 reused, 138 read in 0.5 s), tokenize 3 ms, 9755 written in 120.9 s (80.7 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 10067)
+q4e serve: prompt 278 = 175 reused + 103 read in 368 ms (279.8 tok/s), 7265 generated in 95162 ms (76.3 tok/s), 2091 windows, drafts 5173 of 7319, stop
+mg_server: request: prompt 278 tokens (175 reused, 103 read in 0.4 s), tokenize 3 ms, 7265 written in 95.2 s (76.3 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 7542)
+q4e serve: prompt 306 = 175 reused + 131 read in 502 ms (260.9 tok/s), 11285 generated in 145495 ms (77.6 tok/s), 3036 windows, drafts 8248 of 10465, stop
+mg_server: request: prompt 306 tokens (175 reused, 131 read in 0.5 s), tokenize 11 ms, 11285 written in 145.5 s (77.6 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 11590)
+q4e serve: prompt 258 = 175 reused + 83 read in 355 ms (233.7 tok/s), 1990 generated in 18318 ms (108.6 tok/s), 480 windows, drafts 1509 of 1860, stop
+mg_server: request: prompt 258 tokens (175 reused, 83 read in 0.4 s), tokenize 3 ms, 1990 written in 18.3 s (108.6 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 2247)
+q4e serve: prompt 277 = 175 reused + 102 read in 368 ms (277.2 tok/s), 6015 generated in 82498 ms (72.9 tok/s), 1804 windows, drafts 4210 of 5927, stop
+mg_server: request: prompt 277 tokens (175 reused, 102 read in 0.4 s), tokenize 3 ms, 6015 written in 82.5 s (72.9 tok/s), 0 tool calls, stop
+mg serve: back to position 172 (asked 172 of 6291)
+q4e serve: prompt 261 = 172 reused + 89 read in 357 ms (249.0 tok/s), 9899 generated in 150287 ms (65.9 tok/s), 3181 windows, drafts 6718 of 9940, stop
+mg_server: request: prompt 261 tokens (172 reused, 89 read in 0.4 s), tokenize 2 ms, 9899 written in 150.3 s (65.9 tok/s), 0 tool calls, stop
+mg serve: back to position 172 (asked 172 of 10160)
+q4e serve: prompt 291 = 172 reused + 119 read in 382 ms (311.5 tok/s), 13196 generated in 211864 ms (62.3 tok/s), 4330 windows, drafts 8865 of 12765, stop
+mg_server: request: prompt 291 tokens (172 reused, 119 read in 0.4 s), tokenize 2 ms, 13196 written in 211.9 s (62.3 tok/s), 0 tool calls, stop
+mg serve: back to position 172 (asked 172 of 13486)
+q4e serve: prompt 267 = 172 reused + 95 read in 361 ms (262.8 tok/s), 3637 generated in 40279 ms (90.3 tok/s), 954 windows, drafts 2682 of 3599, stop
+mg_server: request: prompt 267 tokens (172 reused, 95 read in 0.4 s), tokenize 3 ms, 3637 written in 40.3 s (90.3 tok/s), 0 tool calls, stop
+mg serve: back to position 172 (asked 172 of 3903)
+q4e serve: prompt 305 = 172 reused + 133 read in 505 ms (263.4 tok/s), 9398 generated in 134361 ms (69.9 tok/s), 2843 windows, drafts 6554 of 9315, stop
+mg_server: request: prompt 305 tokens (172 reused, 133 read in 0.5 s), tokenize 3 ms, 9398 written in 134.4 s (69.9 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 9702)
+q4e serve: prompt 322 = 175 reused + 147 read in 517 ms (284.4 tok/s), 1384 generated in 12000 ms (115.3 tok/s), 321 windows, drafts 1063 of 1321, stop
+mg_server: request: prompt 322 tokens (175 reused, 147 read in 0.5 s), tokenize 2 ms, 1384 written in 12.0 s (115.3 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 1706)
+q4e serve: prompt 291 = 175 reused + 116 read in 378 ms (306.7 tok/s), 15840 generated in 240738 ms (65.8 tok/s), 4790 windows, drafts 11050 of 14770, stop
+mg_server: request: prompt 291 tokens (175 reused, 116 read in 0.4 s), tokenize 3 ms, 15840 written in 240.7 s (65.8 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 16131)
+q4e serve: prompt 257 = 175 reused + 82 read in 353 ms (232.2 tok/s), 2375 generated in 24908 ms (95.3 tok/s), 672 windows, drafts 1703 of 2375, stop
+mg_server: request: prompt 257 tokens (175 reused, 82 read in 0.4 s), tokenize 3 ms, 2375 written in 24.9 s (95.4 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 2632)
+q4e serve: prompt 315 = 175 reused + 140 read in 513 ms (273.0 tok/s), 1543 generated in 14553 ms (106.0 tok/s), 390 windows, drafts 1153 of 1596, stop
+mg_server: request: prompt 315 tokens (175 reused, 140 read in 0.5 s), tokenize 3 ms, 1543 written in 14.6 s (106.0 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 1858)
+q4e serve: prompt 294 = 175 reused + 119 read in 380 ms (313.2 tok/s), 2160 generated in 20331 ms (106.2 tok/s), 510 windows, drafts 1650 of 2256, stop
+mg_server: request: prompt 294 tokens (175 reused, 119 read in 0.4 s), tokenize 3 ms, 2160 written in 20.3 s (106.2 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 2454)
+q4e serve: prompt 277 = 175 reused + 102 read in 368 ms (277.0 tok/s), 8984 generated in 114425 ms (78.5 tok/s), 2470 windows, drafts 6513 of 8634, stop
+mg_server: request: prompt 277 tokens (175 reused, 102 read in 0.4 s), tokenize 3 ms, 8984 written in 114.4 s (78.5 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 9260)
+q4e serve: prompt 284 = 175 reused + 109 read in 374 ms (291.8 tok/s), 2582 generated in 28425 ms (90.8 tok/s), 744 windows, drafts 1837 of 2404, stop
+mg_server: request: prompt 284 tokens (175 reused, 109 read in 0.4 s), tokenize 2 ms, 2582 written in 28.4 s (90.8 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 2865)
+q4e serve: prompt 283 = 175 reused + 108 read in 371 ms (291.2 tok/s), 22000 generated in 187129 ms (117.6 tok/s), 2816 windows, drafts 19183 of 19297, length
+mg_server: request: prompt 283 tokens (175 reused, 108 read in 0.4 s), tokenize 3 ms, 22000 written in 187.1 s (117.6 tok/s), 0 tool calls, length
+mg serve: back to position 175 (asked 175 of 22282)
+q4e serve: prompt 261 = 175 reused + 86 read in 356 ms (241.4 tok/s), 2229 generated in 24900 ms (89.5 tok/s), 697 windows, drafts 1531 of 2095, stop
+mg_server: request: prompt 261 tokens (175 reused, 86 read in 0.4 s), tokenize 3 ms, 2229 written in 24.9 s (89.5 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 2489)
+q4e serve: prompt 311 = 175 reused + 136 read in 507 ms (268.2 tok/s), 2186 generated in 21907 ms (99.8 tok/s), 586 windows, drafts 1599 of 2206, stop
+mg_server: request: prompt 311 tokens (175 reused, 136 read in 0.5 s), tokenize 3 ms, 2186 written in 21.9 s (99.8 tok/s), 0 tool calls, stop
+mg serve: back to position 175 (asked 175 of 2496)
+q4e serve: prompt 290 = 175 reused + 115 read in 379 ms (303.7 tok/s), 10998 generated in 178173 ms (61.7 tok/s), 3659 windows, drafts 7339 of 11186, stop
+mg_server: request: prompt 290 tokens (175 reused, 115 read in 0.4 s), tokenize 3 ms, 10998 written in 178.2 s (61.7 tok/s), 0 tool calls, stop

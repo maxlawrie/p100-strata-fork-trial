@@ -1,0 +1,6 @@
+19:43:38 after 70 s
+health: {"status": "ok", "max_context": 786432, "model": "qwen4-35b-a3b-ud-q4_k_xl", "images": false, "api_key": false, "image_generation": false, "loaded": true, "service": "strata"}
+qwen4-trial Up About a minute
+19:43:35 used 41518 avail 20640 38.87GiB / 58GiB gpu 9369, 47 15805, 44 15805, 56 
+19:43:35 used 41518 avail 20640 38.87GiB / 58GiB gpu 9369, 47 15805, 44 15805, 56 
+ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 786432 tokens)

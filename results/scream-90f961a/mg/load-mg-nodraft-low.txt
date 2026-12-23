@@ -1,0 +1,6 @@
+ready=1 after 36 s
+{"status": "ok"}
+0, 9369 MiB
+1, 9643 MiB
+2, 9643 MiB
+Mem:              60           5          35           0          21          55

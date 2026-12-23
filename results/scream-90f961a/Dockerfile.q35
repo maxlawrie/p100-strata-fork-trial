@@ -1,0 +1,17 @@
+# Megla123/Scream-P100 at main (90f961a, 22 Dec): strata-split-2 for Qwen4 (build-q35/) and q4e (engine-q4e/build/),
+# built with the repo's own scripts on CUDA 12.9 for sm_60. Build context: a clone of Scream-P100.
+FROM nvidia/cuda:12.9.1-devel-ubuntu24.04 AS build
+RUN apt-get update && apt-get install -y --no-install-recommends git cmake build-essential ca-certificates python3 binutils \
+    && rm -rf /var/lib/apt/lists/*
+COPY . /opt/scream
+WORKDIR /opt/scream
+ARG JOBS=4
+RUN MODEL=q35 JOBS=$JOBS bash build.sh
+RUN bash engine-q4e/build.sh
+
+FROM nvidia/cuda:12.9.1-runtime-ubuntu24.04
+RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates python3 python3-pip python3-venv curl libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+COPY --from=build /opt/scream /opt/scream
+WORKDIR /opt/scream
+ENTRYPOINT ["/bin/bash"]

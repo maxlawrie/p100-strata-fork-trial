@@ -1,0 +1,24 @@
+q4e-think-low run 1 code  semver_sort          PASS  1317 tok @ 157.4 tok/s    8.7 s  
+q4e-think-low run 1 code  cron_next            FAIL  1630 tok @ 162.3 tok/s   10.3 s  AssertionError: ('*/15 9-17 * * 1-5', datetime.datetime(2027, 12, 31, 23, 59), datetime.datetime(202
+q4e-think-low run 1 code  json_parse           PASS  2820 tok @ 166.4 tok/s   17.2 s  
+q4e-think-low run 1 code  regex_match          FAIL 19437 tok @ 142.2 tok/s  148.5 s  used a forbidden module: ['re']
+q4e-think-low run 1 code  osa_distance         PASS   409 tok @ 172.3 tok/s    2.7 s  
+q4e-think-low run 1 code  parse_csv            FAIL  3260 tok @ 147.0 tok/s   22.4 s  ValueError: unterminated quoted field
+q4e-think-low run 1 code  run_limited          FAIL   474 tok @ 166.8 tok/s    3.1 s  AssertionError: [0, 10, 20, None, None, None, None, None, None, None]
+q4e-think-low run 1 code  lex_shortest_path    FAIL  4528 tok @ 139.9 tok/s   32.6 s  AssertionError: ({'b': {'a': 0, 'e': 1, 'f': 1}, 'a': {'g': 0}, 'd': {'h': 0, 'f': 2}, 'h': {'b': 0}
+q4e-think-low run 1 code  b64                  FAIL  1641 tok @ 172.7 tok/s    9.8 s  IndexError: string index out of range
+q4e-think-low run 1 code  glob_match           PASS  2157 tok @ 157.6 tok/s   14.0 s  
+q4e-think-low run 1 code  fraction_to_decimal  FAIL   870 tok @ 162.0 tok/s    5.7 s  AssertionError: (0, -5, '-0', '0')
+q4e-think-low run 1 code  knapsack_pick        FAIL  1476 tok @ 151.8 tok/s   10.0 s  AssertionError: ([(8, 7), (5, 2), (2, 0), (9, 2), (2, 8), (1, 5), (2, 0)], 21, (22, [0, 1, 2, 4, 5, 
+q4e-think-low run 1 code  kth_permutation      PASS  1604 tok @ 156.1 tok/s   10.5 s  
+q4e-think-low run 1 code  text_justify         PASS   384 tok @ 175.5 tok/s    2.5 s  
+q4e-think-low run 1 code  add_days             PASS  2458 tok @ 165.9 tok/s   15.1 s  
+q4e-think-low run 1 code  crc32                PASS   822 tok @ 161.1 tok/s    5.4 s  
+q4e-think-low run 1 code  weighted_intervals   PASS  1043 tok @ 162.4 tok/s    6.7 s  
+q4e-think-low run 1 code  normpath             PASS  4192 tok @ 147.9 tok/s   28.6 s  
+q4e-think-low run 1 code  min_window           PASS   495 tok @ 165.9 tok/s    3.3 s  
+q4e-think-low run 1 code  int_to_words         PASS   580 tok @ 178.2 tok/s    3.5 s  
+q4e-think-low run 1 code  big_mul              FAIL  2027 tok @ 153.9 tok/s   13.4 s  AssertionError: (2500, 2500, '067972735210533280341126536148')
+q4e-think-low code total 12/21 (57%); per run: 12; always 12, never 9, mixed 0 of 21 tasks
+q4e-think-low code by task: semver_sort 1/1  cron_next 0/1  json_parse 1/1  regex_match 0/1  osa_distance 1/1  parse_csv 0/1  run_limited 0/1  lex_shortest_path 0/1  b64 0/1  glob_match 1/1  fraction_to_decimal 0/1  knapsack_pick 0/1  kth_permutation 1/1  text_justify 1/1  add_days 1/1  crc32 1/1  weighted_intervals 1/1  normpath 1/1  min_window 1/1  int_to_words 1/1  big_mul 0/1
+QUALITY-DONE

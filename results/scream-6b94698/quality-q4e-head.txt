@@ -1,0 +1,24 @@
+q4e-head   run 1 code  semver_sort          PASS   439 tok @ 158.1 tok/s    3.0 s  
+q4e-head   run 1 code  cron_next            FAIL   822 tok @ 167.8 tok/s    5.2 s  AssertionError: ('0 0 29 2 *', datetime.datetime(2026, 10, 20, 19, 47, 31), datetime.datetime(2027, 
+q4e-head   run 1 code  json_parse           FAIL  1778 tok @ 167.1 tok/s   10.9 s  ValueError: Invalid hex digits in \u escape: 'ude0'
+q4e-head   run 1 code  regex_match          FAIL  1652 tok @ 169.0 tok/s   10.0 s  AssertionError: 115 wrong, e.g. [('[ab]\\.+(())', 'a.', True), ('b?[^a.]?a*|[ab]c', '.', False), ('[
+q4e-head   run 1 code  osa_distance         PASS   310 tok @ 171.1 tok/s    2.1 s  
+q4e-head   run 1 code  parse_csv            PASS   546 tok @ 168.3 tok/s    3.5 s  
+q4e-head   run 1 code  run_limited          PASS   270 tok @ 169.7 tok/s    2.5 s  
+q4e-head   run 1 code  lex_shortest_path    PASS   631 tok @ 164.8 tok/s    4.7 s  
+q4e-head   run 1 code  b64                  FAIL   963 tok @ 176.3 tok/s    6.4 s  AssertionError: ('OwMuESoytXkIDwix9+1MLl06B/l/Ie4jLReKIA==', b';\x03.\x11*2\xb5y\x08\x0f\x08\xb1\xf7
+q4e-head   run 1 code  glob_match           FAIL   796 tok @ 162.2 tok/s    5.8 s  AssertionError: ('***[!a]', 'cb]', False, True)
+q4e-head   run 1 code  fraction_to_decimal  PASS   509 tok @ 222.3 tok/s    3.2 s  
+q4e-head   run 1 code  knapsack_pick        FAIL   528 tok @ 168.2 tok/s    4.1 s  exit 137
+q4e-head   run 1 code  kth_permutation      FAIL   314 tok @ 169.8 tok/s    2.1 s  ValueError: factorial() not defined for negative values
+q4e-head   run 1 code  text_justify         PASS   438 tok @ 171.6 tok/s    2.8 s  
+q4e-head   run 1 code  add_days             PASS   692 tok @ 173.5 tok/s    4.2 s  
+q4e-head   run 1 code  crc32                PASS   314 tok @ 166.2 tok/s    2.1 s  
+q4e-head   run 1 code  weighted_intervals   PASS   598 tok @ 169.5 tok/s    3.8 s  
+q4e-head   run 1 code  normpath             PASS   260 tok @ 169.2 tok/s    1.8 s  
+q4e-head   run 1 code  min_window           PASS   293 tok @ 175.2 tok/s    1.9 s  
+q4e-head   run 1 code  int_to_words         PASS   535 tok @ 171.4 tok/s    3.4 s  
+q4e-head   run 1 code  big_mul              PASS   318 tok @ 175.7 tok/s    2.1 s  
+q4e-head   code total 14/21 (67%); per run: 14; always 14, never 7, mixed 0 of 21 tasks
+q4e-head   code by task: semver_sort 1/1  cron_next 0/1  json_parse 0/1  regex_match 0/1  osa_distance 1/1  parse_csv 1/1  run_limited 1/1  lex_shortest_path 1/1  b64 0/1  glob_match 0/1  fraction_to_decimal 1/1  knapsack_pick 0/1  kth_permutation 0/1  text_justify 1/1  add_days 1/1  crc32 1/1  weighted_intervals 1/1  normpath 1/1  min_window 1/1  int_to_words 1/1  big_mul 1/1
+QUALITY-DONE

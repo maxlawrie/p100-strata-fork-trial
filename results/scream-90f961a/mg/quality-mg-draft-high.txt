@@ -1,0 +1,24 @@
+mg-draft-high run 1 code  semver_sort          PASS  2033 tok @ 101.8 tok/s   20.7 s  
+mg-draft-high run 1 code  cron_next            PASS  9755 tok @  80.7 tok/s  121.4 s  
+mg-draft-high run 1 code  json_parse           PASS  7265 tok @  76.3 tok/s   95.5 s  
+mg-draft-high run 1 code  regex_match          PASS 11285 tok @  77.6 tok/s  146.0 s  
+mg-draft-high run 1 code  osa_distance         PASS  1990 tok @ 108.6 tok/s   18.7 s  
+mg-draft-high run 1 code  parse_csv            PASS  6015 tok @  72.9 tok/s   82.9 s  
+mg-draft-high run 1 code  run_limited          PASS  9899 tok @  65.9 tok/s  150.7 s  
+mg-draft-high run 1 code  lex_shortest_path    PASS 13196 tok @  62.3 tok/s  212.3 s  
+mg-draft-high run 1 code  b64                  PASS  3637 tok @  90.3 tok/s   40.6 s  
+mg-draft-high run 1 code  glob_match           PASS  9398 tok @  69.9 tok/s  134.9 s  
+mg-draft-high run 1 code  fraction_to_decimal  PASS  1384 tok @ 115.3 tok/s   12.5 s  
+mg-draft-high run 1 code  knapsack_pick        PASS 15840 tok @  65.8 tok/s  241.1 s  
+mg-draft-high run 1 code  kth_permutation      PASS  2375 tok @  95.4 tok/s   25.3 s  
+mg-draft-high run 1 code  text_justify         PASS  1543 tok @ 106.0 tok/s   15.1 s  
+mg-draft-high run 1 code  add_days             PASS  2160 tok @ 106.2 tok/s   20.7 s  
+mg-draft-high run 1 code  crc32                PASS  8984 tok @  78.5 tok/s  114.8 s  
+mg-draft-high run 1 code  weighted_intervals   PASS  2582 tok @  90.8 tok/s   28.8 s  
+mg-draft-high run 1 code  normpath             FAIL 22000 tok @ 117.6 tok/s  187.5 s  no code block
+mg-draft-high run 1 code  min_window           PASS  2229 tok @  89.5 tok/s   25.3 s  
+mg-draft-high run 1 code  int_to_words         PASS  2186 tok @  99.8 tok/s   22.4 s  
+mg-draft-high run 1 code  big_mul              PASS 10998 tok @  61.7 tok/s  178.6 s  
+mg-draft-high code total 20/21 (95%); per run: 20; always 20, never 1, mixed 0 of 21 tasks
+mg-draft-high code by task: semver_sort 1/1  cron_next 1/1  json_parse 1/1  regex_match 1/1  osa_distance 1/1  parse_csv 1/1  run_limited 1/1  lex_shortest_path 1/1  b64 1/1  glob_match 1/1  fraction_to_decimal 1/1  knapsack_pick 1/1  kth_permutation 1/1  text_justify 1/1  add_days 1/1  crc32 1/1  weighted_intervals 1/1  normpath 0/1  min_window 1/1  int_to_words 1/1  big_mul 1/1
+QUALITY-DONE

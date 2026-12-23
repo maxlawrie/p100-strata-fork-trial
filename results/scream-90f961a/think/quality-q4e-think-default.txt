@@ -1,0 +1,24 @@
+q4e-think-default run 1 code  semver_sort          FAIL  1551 tok @ 155.5 tok/s   10.3 s  AssertionError: ['1.0.0', '1.0.0-alpha', '1.0.0-alpha.1', '1.0.0-alpha.beta', '1.0.0-beta', '1.0.0-b
+q4e-think-default run 1 code  cron_next            FAIL 11686 tok @ 142.2 tok/s   82.5 s  AttributeError: type object 'datetime.datetime' has no attribute 'datetime'
+q4e-think-default run 1 code  json_parse           PASS  5964 tok @ 142.3 tok/s   42.2 s  
+q4e-think-default run 1 code  regex_match          FAIL 19516 tok @ 132.8 tok/s  161.6 s  AssertionError: 375 wrong, e.g. [('(a*)*', 'aaaa', True), ('(a|)+', 'aaa', True), ('(a|ab)(c|bcd)', 
+q4e-think-default run 1 code  osa_distance         PASS   684 tok @ 168.4 tok/s    4.4 s  
+q4e-think-default run 1 code  parse_csv            FAIL  5499 tok @ 147.6 tok/s   37.5 s  SyntaxError: unterminated string literal (detected at line 27)
+q4e-think-default run 1 code  run_limited          PASS  3754 tok @ 144.1 tok/s   26.3 s  
+q4e-think-default run 1 code  lex_shortest_path    PASS  9094 tok @ 136.1 tok/s   67.1 s  
+q4e-think-default run 1 code  b64                  PASS  2424 tok @ 168.7 tok/s   14.7 s  
+q4e-think-default run 1 code  glob_match           FAIL  7900 tok @ 137.5 tok/s   57.7 s  used a forbidden module: ['re']
+q4e-think-default run 1 code  fraction_to_decimal  PASS  1734 tok @ 159.0 tok/s   11.2 s  
+q4e-think-default run 1 code  knapsack_pick        PASS 11688 tok @ 127.4 tok/s   92.0 s  
+q4e-think-default run 1 code  kth_permutation      PASS  1617 tok @ 158.4 tok/s   11.1 s  
+q4e-think-default run 1 code  text_justify         PASS  1073 tok @ 164.9 tok/s    6.8 s  
+q4e-think-default run 1 code  add_days             PASS  6344 tok @ 146.3 tok/s   43.6 s  
+q4e-think-default run 1 code  crc32                PASS  1091 tok @ 162.2 tok/s    7.0 s  
+q4e-think-default run 1 code  weighted_intervals   FAIL  2185 tok @ 158.4 tok/s   14.1 s  TypeError: 'int' object is not subscriptable
+q4e-think-default run 1 code  normpath             FAIL  4371 tok @ 169.7 tok/s   26.6 s  AssertionError: ('./../..', '..', '../..')
+q4e-think-default run 1 code  min_window           PASS   748 tok @ 168.6 tok/s    4.7 s  
+q4e-think-default run 1 code  int_to_words         PASS  1339 tok @ 167.4 tok/s    8.3 s  
+q4e-think-default run 1 code  big_mul              PASS 12683 tok @ 129.6 tok/s   98.1 s  
+q4e-think-default code total 14/21 (67%); per run: 14; always 14, never 7, mixed 0 of 21 tasks
+q4e-think-default code by task: semver_sort 0/1  cron_next 0/1  json_parse 1/1  regex_match 0/1  osa_distance 1/1  parse_csv 0/1  run_limited 1/1  lex_shortest_path 1/1  b64 1/1  glob_match 0/1  fraction_to_decimal 1/1  knapsack_pick 1/1  kth_permutation 1/1  text_justify 1/1  add_days 1/1  crc32 1/1  weighted_intervals 0/1  normpath 0/1  min_window 1/1  int_to_words 1/1  big_mul 1/1
+QUALITY-DONE

@@ -1,0 +1,6 @@
+greedy                                   story 137.8 137.8 tok/s (500 500 tokens)
+greedy                                   code  171.7 171.9 tok/s (500 500 tokens)
+t0.7 top-p 0.95                          story 128.6 128.3 tok/s (500 500 tokens)
+t0.7 top-p 0.95                          code  163.9 164.2 tok/s (500 500 tokens)
+t0.7 top-p 0.95 top-k 20 presence 1.0    story 132.8 129.6 tok/s (500 500 tokens)
+t0.7 top-p 0.95 top-k 20 presence 1.0    code  163.4 164.5 tok/s (500 500 tokens)
