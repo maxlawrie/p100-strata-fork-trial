@@ -1,0 +1,8 @@
+error.png    ok       6 s  The error code is **0x7F3A91C4**. The file named is **`/etc/net/vmbr2.conf`**, specifically **line 14**.
+receipt.png  ok       3 s  The total is **187.35**, and **7** of the **6204-2RS** bearings were bought.
+chart.png    ok       3 s  May used the most power, at approximately **420 kWh**.
+gauge.png    ok      10 s  The gauge shows approximately **70 psi**.
+label.png    WRONG    6 s  The part number is **NTK-4471-0B80**.
+smudge.png   ok       2 s  The full serial number can’t be determined because the black oval obscures part of it. The visible portion reads **“SN 5830…”**.
+shapes.png   ok       3 s  There are **7 red circles**.
+pictures: 6 of 7

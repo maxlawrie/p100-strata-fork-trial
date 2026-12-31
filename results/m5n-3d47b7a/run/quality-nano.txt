@@ -1,0 +1,66 @@
+nano       run 1 code  semver_sort          PASS   518 tok @ 131.6 tok/s    4.6 s  
+nano       run 1 code  cron_next            PASS  4657 tok @ 140.3 tok/s   33.7 s  
+nano       run 1 code  json_parse           PASS  3692 tok @ 166.3 tok/s   22.7 s  
+nano       run 1 code  regex_match          FAIL  6000 tok @ 123.6 tok/s   49.1 s  no code block
+nano       run 1 code  osa_distance         PASS   508 tok @ 172.7 tok/s    3.4 s  
+nano       run 1 code  parse_csv            PASS  2719 tok @ 158.9 tok/s   17.6 s  
+nano       run 1 code  run_limited          PASS  3272 tok @ 144.4 tok/s   23.1 s  
+nano       run 1 code  lex_shortest_path    PASS  2662 tok @ 141.5 tok/s   19.3 s  
+nano       run 1 code  b64                  FAIL  6000 tok @ 180.9 tok/s   33.7 s  no code block
+nano       run 1 code  glob_match           PASS  5307 tok @ 113.2 tok/s   47.6 s  
+nano       run 1 code  fraction_to_decimal  PASS   656 tok @ 156.2 tok/s    4.8 s  
+nano       run 1 code  knapsack_pick        PASS  3382 tok @ 141.0 tok/s   24.5 s  
+nano       run 1 code  kth_permutation      PASS  2445 tok @ 146.2 tok/s   17.2 s  
+nano       run 1 code  text_justify         PASS   459 tok @ 161.0 tok/s    3.4 s  
+nano       run 1 code  add_days             PASS   857 tok @ 153.5 tok/s    6.1 s  
+nano       run 1 code  crc32                PASS   388 tok @ 137.7 tok/s    3.4 s  
+nano       run 1 code  weighted_intervals   PASS  1044 tok @ 146.0 tok/s    7.6 s  
+nano       run 1 code  normpath             PASS   462 tok @ 159.9 tok/s    3.4 s  
+nano       run 1 code  min_window           PASS   653 tok @ 170.9 tok/s    4.3 s  
+nano       run 1 code  int_to_words         PASS   742 tok @ 165.8 tok/s    5.0 s  
+nano       run 1 code  big_mul              PASS  1996 tok @ 143.1 tok/s   14.5 s  
+nano       run 2 code  semver_sort          PASS   518 tok @ 146.7 tok/s    4.1 s  
+nano       run 2 code  cron_next            PASS  4657 tok @ 126.5 tok/s   37.3 s  
+nano       run 2 code  json_parse           PASS  3692 tok @ 140.6 tok/s   26.8 s  
+nano       run 2 code  regex_match          FAIL  6000 tok @ 111.8 tok/s   54.2 s  no code block
+nano       run 2 code  osa_distance         PASS   508 tok @ 172.3 tok/s    3.5 s  
+nano       run 2 code  parse_csv            PASS  2719 tok @ 160.8 tok/s   17.4 s  
+nano       run 2 code  run_limited          PASS  3272 tok @ 142.8 tok/s   23.4 s  
+nano       run 2 code  lex_shortest_path    PASS  2662 tok @ 144.1 tok/s   19.0 s  
+nano       run 2 code  b64                  FAIL  6000 tok @ 173.0 tok/s   35.2 s  no code block
+nano       run 2 code  glob_match           PASS  5307 tok @ 111.4 tok/s   48.4 s  
+nano       run 2 code  fraction_to_decimal  PASS   656 tok @ 157.9 tok/s    4.7 s  
+nano       run 2 code  knapsack_pick        PASS  3382 tok @ 136.3 tok/s   25.3 s  
+nano       run 2 code  kth_permutation      PASS  2445 tok @ 140.4 tok/s   17.9 s  
+nano       run 2 code  text_justify         PASS   459 tok @ 152.2 tok/s    3.6 s  
+nano       run 2 code  add_days             PASS   857 tok @ 148.1 tok/s    6.3 s  
+nano       run 2 code  crc32                PASS   388 tok @ 135.9 tok/s    3.4 s  
+nano       run 2 code  weighted_intervals   PASS  1044 tok @ 143.7 tok/s    7.7 s  
+nano       run 2 code  normpath             PASS   462 tok @ 153.0 tok/s    3.5 s  
+nano       run 2 code  min_window           PASS   653 tok @ 159.6 tok/s    4.5 s  
+nano       run 2 code  int_to_words         PASS   742 tok @ 158.5 tok/s    5.2 s  
+nano       run 2 code  big_mul              PASS  1996 tok @ 143.4 tok/s   14.4 s  
+nano       run 3 code  semver_sort          PASS   518 tok @ 143.4 tok/s    4.2 s  
+nano       run 3 code  cron_next            PASS  4657 tok @ 122.9 tok/s   38.4 s  
+nano       run 3 code  json_parse           PASS  3692 tok @ 158.9 tok/s   23.7 s  
+nano       run 3 code  regex_match          FAIL  6000 tok @ 115.0 tok/s   52.7 s  no code block
+nano       run 3 code  osa_distance         PASS   508 tok @ 149.9 tok/s    3.9 s  
+nano       run 3 code  parse_csv            PASS  2719 tok @ 157.6 tok/s   17.7 s  
+nano       run 3 code  run_limited          PASS  3272 tok @ 144.2 tok/s   23.1 s  
+nano       run 3 code  lex_shortest_path    PASS  2662 tok @ 141.9 tok/s   19.3 s  
+nano       run 3 code  b64                  FAIL  6000 tok @ 192.2 tok/s   31.8 s  no code block
+nano       run 3 code  glob_match           PASS  5307 tok @ 117.6 tok/s   45.8 s  
+nano       run 3 code  fraction_to_decimal  PASS   656 tok @ 156.7 tok/s    4.7 s  
+nano       run 3 code  knapsack_pick        PASS  3382 tok @ 141.1 tok/s   24.5 s  
+nano       run 3 code  kth_permutation      PASS  2445 tok @ 143.7 tok/s   17.5 s  
+nano       run 3 code  text_justify         PASS   459 tok @ 158.9 tok/s    3.5 s  
+nano       run 3 code  add_days             PASS   857 tok @ 154.0 tok/s    6.1 s  
+nano       run 3 code  crc32                PASS   388 tok @ 137.4 tok/s    3.4 s  
+nano       run 3 code  weighted_intervals   PASS  1044 tok @ 145.8 tok/s    7.7 s  
+nano       run 3 code  normpath             PASS   462 tok @ 159.8 tok/s    3.4 s  
+nano       run 3 code  min_window           PASS   653 tok @ 171.3 tok/s    4.2 s  
+nano       run 3 code  int_to_words         PASS   742 tok @ 164.9 tok/s    5.0 s  
+nano       run 3 code  big_mul              PASS  1996 tok @ 141.4 tok/s   14.6 s  
+nano       code total 57/63 (90%); per run: 19 19 19; always 19, never 2, mixed 0 of 21 tasks
+nano       code by task: semver_sort 3/3  cron_next 3/3  json_parse 3/3  regex_match 0/3  osa_distance 3/3  parse_csv 3/3  run_limited 3/3  lex_shortest_path 3/3  b64 0/3  glob_match 3/3  fraction_to_decimal 3/3  knapsack_pick 3/3  kth_permutation 3/3  text_justify 3/3  add_days 3/3  crc32 3/3  weighted_intervals 3/3  normpath 3/3  min_window 3/3  int_to_words 3/3  big_mul 3/3
+QUALITY-DONE

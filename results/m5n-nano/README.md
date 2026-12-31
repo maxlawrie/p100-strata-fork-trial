@@ -1,5 +1,7 @@
 # Mistral 5 Nano (95B-A7B preview) on Scream-P100's `engine-m5n`, two P100s, 24 Dec
 
+**Measured again on 31 Dec with a newer engine:** [m5n-3d47b7a](../m5n-3d47b7a/README.md).
+
 `NemoChonk-Nano-95B-A7B-Preview-MXFP4.gguf` (53.4 GB, ggml-org revision `f3fb9c7`, hash checked) on `engine-m5n` at `fbc4654`
 ([Dockerfile.m5n](Dockerfile.m5n), built from source), its own server, GPUs 1 and 2 on PCIe 3.0 x8, 140 W, 262,144 context,
 one load, one run of each ([chain.sh](chain.sh)). Reasoning cannot be turned off, so it ran at `low`, as Muse Glimmer did.

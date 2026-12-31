@@ -1,0 +1,15 @@
+# Megla123/Scream-P100 at 3d47b7a (31 Dec 2026): engine-m5n (Mistral 5 Nano on two P100s) with its server, tokenizer and picture helper,
+# on the 24 Dec picture image, which has CUDA 12.9, g++-13, the Python venv and llama.cpp b13599 with libmtmd. Context: a clone of
+# Scream-P100. Two targets: "light" (tokenizer, picture helper) builds beside serving; the engine wants 30 GiB of free RAM, so serving
+# is stopped for it. On 4 of the processor's 12 threads: the rig has reset under an all-core compile. build-on-rig.sh runs both.
+FROM local/scream-p100:m5n-vis AS light
+RUN rm -rf /opt/scream/engine-m5n /opt/scream/engine-mg
+COPY engine-m5n /opt/scream/engine-m5n
+COPY engine-mg /opt/scream/engine-mg
+RUN L=/opt/llama.cpp && cd /opt/scream && taskset -c 0-3 g++ -O2 -std=c++17 -pthread -I$L/include -I$L/ggml/include \
+    -o engine-m5n/serve/m5n_tok engine-m5n/serve/m5n_tok.cpp -L$L/build/bin -lllama -Wl,-rpath,$L/build/bin
+RUN L=/opt/llama.cpp && cd /opt/scream && taskset -c 0-3 g++ -O2 -std=c++17 -I$L/include -I$L/ggml/include -I$L/tools/mtmd \
+    -o engine-m5n/serve/m5n_vis engine-m5n/serve/m5n_vis.cpp -L$L/build/bin -lmtmd -lllama -lggml -lggml-base -Wl,-rpath,$L/build/bin
+
+FROM light
+RUN cd /opt/scream/engine-m5n && taskset -c 0-3 bash build.sh && test -x m5n || { cat m5n.log; exit 1; }

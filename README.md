@@ -52,6 +52,12 @@ coding set, and the agent benchmark in 237 s against 304. An hour's soak at 125 
 it: [results/scream-2837ffa/](results/scream-2837ffa/README.md). Write-up:
 [The same two cards, 1.6 times as fast](https://lawrie.co.nz/posts/p100-404-kernels.html).
 
+**31 Dec: Mistral 5 Nano again, a week later, about a third faster.** Scream-P100's `engine-m5n` at `3d47b7a`: stories at temperature 0.7 at
+119-162 tok/s against 99-107, 19 of 21 hard coding tasks, pictures on the cards in 2 to 10 s instead of about 100 on the processor. Level
+with Qwen4 on my own agent's tests the same day, but it writes slower and left 3.5 GB of RAM at the lowest. Not adopted:
+[results/m5n-3d47b7a/](results/m5n-3d47b7a/README.md). Write-up:
+[The 95B model, one week later](https://lawrie.co.nz/posts/p100-nano-again.html).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/q4e-kernels-dark.svg">
   <img src="charts/q4e-kernels-light.svg" alt="Writing speed in tokens per second, before and after. Fresh replies 143 and 244. Stories at temperature 0.7 123 and 197. Editing a Python file 267 and 421" width="720" height="380">
