@@ -1,0 +1,256 @@
+diff --git a/engine-m5n/src/m5n.cu b/engine-m5n/src/m5n.cu
+index 4328ec8..cccf372 100644
+--- a/engine-m5n/src/m5n.cu
++++ b/engine-m5n/src/m5n.cu
+@@ -4096,6 +4096,7 @@ static void engine_env(Engine& E) {
+ // from engine-q4e) with this engine underneath, one conversation, one token a window (no drafts yet). The recurrent states (GDP's
+ // S and conv) go back only to a snapshot: one every M5N_SNAP_EVERY positions while a prompt is read and one at each prompt's end
+ // (M5N_SNAPS of them a card, the earliest dropped first); K/V rows past a rewind are written again.
++#include "m5n_park.cuh"   // 24 Dec: several conversations, the others in RAM
+ struct M5nServe : q4e::ServeEngine {
+     Model& M;
+     Engine& E;
+@@ -4109,7 +4110,8 @@ struct M5nServe : q4e::ServeEngine {
+     };
+     std::vector<Snap> snaps;
+     std::vector<float> hl;
+-    M5nServe(Model& m, Engine& e, int c) : M(m), E(e), ctx(c), hl((size_t) VOCAB) {
++    Parker pk;
++    M5nServe(Model& m, Engine& e, int c) : M(m), E(e), ctx(c), hl((size_t) VOCAB), pk(m, snap_bytes(m)) {
+         if (const char* v = env("M5N_SNAP_EVERY")) snap_every = std::max(256, atoi(v));
+         if (const char* v = env("M5N_CHUNK_MIN")) chunk_min = std::max(1, atoi(v));
+     }
+@@ -4283,6 +4285,52 @@ struct M5nServe : q4e::ServeEngine {
+         snaps.push_back(Snap{pos, buf});
+         return buf;
+     }
++    long conversation_cache_mib() const override { return (long) (pk.budget >> 20); }
++    // before a prompt (24 Dec, m5n_park.cuh): the conversation on the cards goes to RAM if the prompt would write over 1,024 or more of its
++    // positions; a parked one that the prompt can go on from further than from what is on the cards comes back
++    void batch_adopt(const int* ids, int n) override {
++        if (pk.budget == 0 || M.cards[0].snapbuf.empty() || n < 2) return;
++        const int same = Parker::common(toks, ids, n - 1);   // (the prompt's last token is always read)
++        int last = 0, here = same == (int) toks.size() ? same : 0;
++        for (const Snap& s : snaps) {
++            last = std::max(last, s.pos);
++            if (s.pos <= same) here = std::max(here, s.pos);
++        }
++        std::vector<int> want;
++        int far = here + 255;
++        for (const auto& v : pk.parked) {
++            const int k = v.reach(ids, n - 1);
++            if (k > far) far = k, want = v.toks;
++        }
++        if (!want.empty())
++            for (auto& v : pk.parked)
++                if (v.toks == want) v.used = ++pk.clock_;
++        if (last - same >= 1024 || (!want.empty() && last >= 256)) {
++            std::vector<std::pair<int, int>> sn;
++            for (const Snap& s : snaps) sn.push_back({s.pos, s.buf});
++            pk.park(toks, sn);
++        }
++        if (want.empty()) return;
++        for (auto& v : pk.parked) {
++            if (v.toks != want) continue;   // (parking may have dropped or moved it)
++            const double t0 = now_s();
++            const int len = (int) v.toks.size();
++            E.kv_have = 0;   // nothing on the cards is kept
++            E.kv_fit(len);
++            if (M.cards[0].kv_ram || v.snaps.size() > M.cards[0].snapbuf.size()) {   // (not reached: only shorter ones are parked)
++                snaps.clear(), toks.clear();
++                return;
++            }
++            pk.restore(v);
++            toks = v.toks, snaps.clear(), pending = -1, win_n = 0, mt_rows = 0;
++            for (size_t i = 0; i < v.snaps.size(); ++i) snaps.push_back(Snap{v.snaps[i], (int) i});
++            copy_states(snaps.back().buf, false);
++            E.kv_have = len;
++            v.used = ++pk.clock_;
++            std::fprintf(stderr, "m5n serve: a conversation of %d tokens back from RAM in %.0f ms (%d of them for this prompt)\n", len, (now_s() - t0) * 1e3, far);
++            return;
++        }
++    }
+     int rewind(int p) override {
+         pending = -1;
+         mt_rows = 0;
+diff --git a/engine-m5n/src/m5n_park.cuh b/engine-m5n/src/m5n_park.cuh
+new file mode 100644
+index 0000000..7e12b7c
+--- /dev/null
++++ b/engine-m5n/src/m5n_park.cuh
+@@ -0,0 +1,175 @@
++// m5n_park.cuh (24 Dec 2026): conversations kept in RAM while another one uses the cards, after engine-mg's mg_park.cuh. Included by m5n.cu before M5nServe.
++//  - Before a prompt that would write over the conversation on the cards, that conversation's K/V and indexer rows up to its last snapshot go to
++//    page-locked RAM with its latest snapshots of the recurrent states: 10 KB a token (both cards hold the same rows, so one copy) and 32 MB a snapshot.
++//  - A prompt that goes on from a parked conversation gets it back on both cards. The copy in RAM stays: a new chat that shares only the system
++//    prompt may start from it and write over what is on the cards. A longer version of the same conversation takes the copy's place.
++//  - Every byte comes back as it was. M5N_PARK_CHECK=1 reads it all back from the cards after a restore and compares.
++//  - Not parked: a conversation whose rows are past the cards (M5N_KVRAM, more than ~130,000 positions): the ring cache would have to go with it.
++// M5N_PARK_MIB: the most RAM (0: off; default 4096, at most a quarter of what is free at the start). The longest unused goes first. New blocks are
++// only taken while M5N_PARK_FLOOR_MIB (2560) of RAM stay free. M5N_PARK_SNAPS (3): snapshots kept with a conversation.
++#pragma once
++
++struct Parker {
++    static constexpr size_t BLK = (size_t) 32 << 20;
++    struct Conv {
++        std::vector<int> toks;          // up to the last snapshot: what a later prompt can share
++        std::vector<int> snaps;         // their positions, ascending; the last one is toks.size()
++        std::vector<uint8_t*> h[NC];    // card 0: a block's K and indexer rows, block by block; card 1: the V rows; then its own half of each snapshot
++        long used = 0;
++        int reach(const int* ids, int n) const {   // where a prompt could go on from: the last snapshot within what they share
++            const int s = common(toks, ids, n);
++            int r = 0;
++            for (const int p : snaps)
++                if (p <= s) r = p;
++            return r;
++        }
++    };
++    static int common(const std::vector<int>& a, const int* b, int n) {
++        int k = 0;
++        while (k < (int) a.size() && k < n && a[(size_t) k] == b[k]) ++k;
++        return k;
++    }
++    static long avail_mib() {
++        long kb = 0;
++        if (std::FILE* f = std::fopen("/proc/meminfo", "r")) {
++            char l[128];
++            while (std::fgets(l, sizeof l, f))
++                if (std::sscanf(l, "MemAvailable: %ld", &kb) == 1) break;
++            std::fclose(f);
++        }
++        return kb >> 10;
++    }
++    static long num(const char* name, long def) { return env(name) ? std::max(0L, std::atol(env(name))) : def; }
++    Model& M;
++    const size_t sbytes;   // a card's half of a snapshot
++    const size_t budget = (size_t) num("M5N_PARK_MIB", std::min(4096L, avail_mib() / 4)) << 20;
++    const long floor_mib = num("M5N_PARK_FLOOR_MIB", 2560);
++    const size_t keep = (size_t) std::max(1L, num("M5N_PARK_SNAPS", 3));
++    const bool check = num("M5N_PARK_CHECK", 0) != 0;
++    std::vector<uint8_t*> free_;
++    size_t total = 0;      // bytes of blocks taken from the system, free ones too
++    long clock_ = 0;
++    std::vector<Conv> parked;
++    Parker(Model& m, size_t sb) : M(m), sbytes(sb) {}
++
++    size_t bytes(int c, size_t n, size_t ns) const {
++        size_t b = ns * sbytes;
++        for (const Block& k : M.cards[0].B)
++            if (k.kind == K_MQA) b += n * (c == 0 ? HD + ID : HD) * 2;
++        return b;
++    }
++    void release(size_t i) {
++        for (auto& v : parked[i].h) free_.insert(free_.end(), v.begin(), v.end());
++        parked.erase(parked.begin() + (long) i);
++    }
++    bool more() {   // one more free block: a new one within the budget and the free RAM
++        if (!free_.empty()) return true;
++        if (total + BLK > budget || avail_mib() < floor_mib + (long) (BLK >> 20)) return false;
++        void* p = nullptr;
++        if (cudaHostAlloc(&p, BLK, cudaHostAllocPortable) != cudaSuccess) {
++            cudaGetLastError();
++            return false;
++        }
++        total += BLK, free_.push_back((uint8_t*) p);
++        return true;
++    }
++    // n bytes at `at` of a conversation's blocks v to / from a card
++    static void copy(const std::vector<uint8_t*>& v, size_t& at, void* dev, size_t n, bool save, cudaStream_t st) {
++        for (uint8_t* d = (uint8_t*) dev; n;) {
++            const size_t o = at % BLK, m = std::min(n, BLK - o);
++            uint8_t* h = v[at / BLK] + o;
++            if (save) CK(cudaMemcpyAsync(h, d, m, cudaMemcpyDeviceToHost, st));
++            else CK(cudaMemcpyAsync(d, h, m, cudaMemcpyHostToDevice, st));
++            d += m, at += m, n -= m;
++        }
++    }
++    // the conversation on the cards into RAM. toks: its tokens; snaps: (position, buffer) of its snapshots
++    void park(const std::vector<int>& toks, std::vector<std::pair<int, int>> snaps) {
++        if (budget == 0 || snaps.empty() || M.cards[0].kv_ram) return;
++        std::sort(snaps.begin(), snaps.end());
++        if (snaps.size() > keep) snaps.erase(snaps.begin(), snaps.end() - (long) keep);
++        const int n = snaps.back().first;
++        if (n < 256 || n > (int) toks.size()) return;
++        for (size_t i = 0; i < parked.size();) {   // the same conversation, as long or longer: there already; shorter: this one takes its place
++            const int m = (int) parked[i].toks.size(), s = common(parked[i].toks, toks.data(), n);
++            if (s == n && std::find(parked[i].snaps.begin(), parked[i].snaps.end(), n) != parked[i].snaps.end()) {
++                parked[i].used = ++clock_;
++                return;
++            }
++            if (s == m) release(i);
++            else ++i;
++        }
++        size_t want[NC], nb = 0;
++        for (int c = 0; c < NC; ++c) want[c] = (bytes(c, (size_t) n, snaps.size()) + BLK - 1) / BLK, nb += want[c];
++        if (nb * BLK > budget) return;
++        const double t0 = now_s();
++        Conv v;
++        for (int c = 0; c < NC; ++c)
++            while (v.h[c].size() < want[c]) {
++                if (!more()) {
++                    if (parked.empty()) {   // no room: not kept
++                        for (auto& h : v.h) free_.insert(free_.end(), h.begin(), h.end());
++                        std::fprintf(stderr, "m5n serve: no RAM to park a conversation of %d tokens (%ld MiB free)\n", n, avail_mib());
++                        return;
++                    }
++                    size_t o = 0;
++                    for (size_t i = 1; i < parked.size(); ++i)
++                        if (parked[i].used < parked[o].used) o = i;
++                    release(o);
++                    continue;
++                }
++                v.h[c].push_back(free_.back()), free_.pop_back();
++            }
++        g_pool.both([&](int c) {
++            CK(cudaSetDevice(c));
++            Card& K = M.cards[c];
++            size_t at = 0;
++            for (const Block& b : K.B)
++                if (b.kind == K_MQA) {
++                    copy(v.h[c], at, c == 0 ? b.K : b.V, (size_t) n * HD * 2, true, K.st);
++                    if (c == 0) copy(v.h[c], at, b.Ki, (size_t) n * ID * 2, true, K.st);
++                }
++            for (const auto& s : snaps) copy(v.h[c], at, K.snapbuf[(size_t) s.second], sbytes, true, K.st);
++            CK(cudaStreamSynchronize(K.st));
++        });
++        v.toks.assign(toks.begin(), toks.begin() + n);
++        for (const auto& s : snaps) v.snaps.push_back(s.first);
++        v.used = ++clock_;
++        parked.push_back(std::move(v));
++        std::fprintf(stderr, "m5n serve: a conversation of %d tokens parked in RAM in %.0f ms (%zu parked, %.2f of %.2f GiB)\n", n, (now_s() - t0) * 1e3,
++                     parked.size(), (double) (total - free_.size() * BLK) / 1073741824.0, budget / 1073741824.0);
++    }
++    // conversation v onto both cards, its snapshots into buffers 0, 1, ..; the rows' room is there (kv_fit)
++    void restore(const Conv& v) {
++        const size_t n = v.toks.size();
++        const auto all = [&](int c, const std::function<void(const std::vector<uint8_t*>&, size_t&, void*, size_t)>& f) {
++            Card& K = M.cards[c];
++            size_t a[NC] = {};
++            for (const Block& b : K.B)
++                if (b.kind == K_MQA) f(v.h[0], a[0], b.K, n * HD * 2), f(v.h[0], a[0], b.Ki, n * ID * 2), f(v.h[1], a[1], b.V, n * HD * 2);
++            for (size_t i = 0; i < v.snaps.size(); ++i) f(v.h[c], a[c], K.snapbuf[i], sbytes);
++        };
++        g_pool.both([&](int c) {
++            CK(cudaSetDevice(c));
++            all(c, [&](const std::vector<uint8_t*>& h, size_t& at, void* d, size_t m) { copy(h, at, d, m, false, M.cards[c].st); });
++            CK(cudaStreamSynchronize(M.cards[c].st));
++        });
++        if (!check) return;
++        std::vector<uint8_t> t;
++        size_t bad = 0, seen = 0;
++        for (int c = 0; c < NC; ++c) {
++            CK(cudaSetDevice(c));
++            all(c, [&](const std::vector<uint8_t*>& h, size_t& at, void* d, size_t m) {
++                t.resize(m);
++                CK(cudaMemcpy(t.data(), d, m, cudaMemcpyDeviceToHost));
++                for (size_t o = 0; o < m;) {
++                    const size_t k = std::min(m - o, BLK - at % BLK);
++                    bad += std::memcmp(t.data() + o, h[at / BLK] + at % BLK, k) != 0;
++                    o += k, at += k, seen += k;
++                }
++            });
++        }
++        std::fprintf(stderr, "m5n serve: park check: %zu pieces differ, %.1f MB compared\n", bad, seen / 1e6);
++        if (bad) throw std::runtime_error("m5n: a parked conversation came back changed");
++    }
++};

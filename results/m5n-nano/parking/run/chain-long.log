@@ -1,0 +1,7 @@
+15:29:59 power limit 140.00 W 140.00 W 140.00 W 
+15:32:29 ref: load, GPU C 53 51 60 
+15:34:07 match ref
+15:38:45 long: load, GPU C 52 49 60 
+15:40:28 match long
+15:43:08 MATCH 10 of 10; rows moved to RAM: 1
+15:44:20 serving: Up 55 seconds (health: starting) CHAIN-DONE

@@ -1,0 +1,22 @@
+start 10:19:10, GPU C: 46 43 48 
+p4k        prompt  3070 tok @ 1133.0 tok/s | gen   10 tok @  62.6 tok/s | drafts 0/0 | ''
+p16k       prompt 12185 tok @ 1428.2 tok/s | gen   10 tok @  55.0 tok/s | drafts 0/0 | ''
+p32k       prompt 24798 tok @ 1484.7 tok/s | gen   10 tok @  60.3 tok/s | drafts 0/0 | ''
+gen        prompt    27 tok @   68.9 tok/s | gen  300 tok @  96.9 tok/s | drafts 0/0 | ''
+gen        prompt    27 tok @  115.4 tok/s | gen  300 tok @ 103.8 tok/s | drafts 0/0 | ''
+gen        prompt    27 tok @  143.8 tok/s | gen  300 tok @ 105.3 tok/s | drafts 0/0 | ''
+tool       prompt    84 tok @  151.0 tok/s | gen   36 tok @  88.0 tok/s | drafts 0/0 | [('get_weather', '{"city": "Brisbane"}')]
+nano-low code parse_duration   PASS   663 tok @ 107.6 tok/s    6.8 s  think  1729 ch  
+nano-low code merge_intervals  PASS   537 tok @ 105.6 tok/s    5.6 s  think  1725 ch  
+nano-low code lru_cache        PASS   793 tok @ 105.2 tok/s    8.1 s  think  1544 ch  
+nano-low code roman            PASS   725 tok @  98.4 tok/s    8.0 s  think  1297 ch  
+nano-low code toposort         PASS   675 tok @ 107.0 tok/s    6.9 s  think  2057 ch  
+nano-low code fix_bisect       PASS   196 tok @ 116.5 tok/s    2.3 s  think   406 ch  
+nano-low code calc             PASS  2249 tok @ 102.3 tok/s   22.4 s  think  6399 ch  
+nano-low code wrap             PASS  1340 tok @  99.5 tok/s   14.1 s  think  5106 ch  
+nano-low code total 8/8 passed, 7178 tokens, 74 s
+end 10:21:08
+GPU0 max 47C, max 35W, thermal slowdown 0/59
+GPU1 max 63C, max 152W, thermal slowdown 0/59
+GPU2 max 70C, max 150W, thermal slowdown 0/59
+DONE

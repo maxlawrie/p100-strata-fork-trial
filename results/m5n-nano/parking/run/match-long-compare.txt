@@ -1,0 +1,11 @@
+A1  same  prompt  10542, written 170 | in turn: reused      0,   8.50 s to read | taking turns: reused      0,   8.44 s
+A2  same  prompt  10610, written 240 | in turn: reused  10542,   0.20 s to read | taking turns: reused  10542,   0.24 s
+A3  same  prompt  10693, written 177 | in turn: reused  10610,   0.22 s to read | taking turns: reused  10610,   0.34 s
+A4  same  prompt  10748, written 183 | in turn: reused  10693,   0.17 s to read | taking turns: reused  10693,   0.23 s
+C1  same  prompt  21632, written 226 | in turn: reused      0,  14.34 s to read | taking turns: reused      0,  14.21 s
+C2  same  prompt  21711, written 350 | in turn: reused  21632,   0.22 s to read | taking turns: reused  21632,   0.22 s
+C3  same  prompt  21732, written 350 | in turn: reused  21711,   0.16 s to read | taking turns: reused  21711,   0.14 s
+C4  same  prompt  21749, written 276 | in turn: reused  21732,   0.13 s to read | taking turns: reused  21732,   0.13 s
+L1  same  prompt 134960, written 292 | in turn: reused      0,  93.94 s to read | taking turns: reused      0, 102.79 s
+L2  same  prompt 135048, written 223 | in turn: reused 134960,   0.29 s to read | taking turns: reused 134960,   0.31 s
+MATCH 10 of 10

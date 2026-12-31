@@ -1,0 +1,92 @@
+{
+ "A1": {
+  "think": "I should respond to user asks \"What is this text about? Two sentences.\" I'll summarize provided huge repo docs. Keep it to two sentences, brief. Should mention Strata open-source local AI app/terminal, installation models hardware APIs, contributing docs. Exactly two sentences. Could say \"This text is repository documentation for Strata, an open-source tool for running AI models locally through a desktop app or terminal. It covers installation, supported models and hardware, API integrations, and guidelines for contributing code, documentation, and benchmarks.\" That's two sentences. Ensure no extra.",
+  "text": "This text is repository documentation for Strata, an open-source tool for running AI models locally through a desktop app or terminal. It covers installation, supported models and hardware, API integrations, and guidelines for contributing code, documentation, and benchmarks.",
+  "prompt": 10542,
+  "written": 170,
+  "reused": 0,
+  "read_s": 8.4985,
+  "wall": 10.405023336410522
+ },
+ "A2": {
+  "think": "I'll respond briefly. Should name three functions/files/terms from text and purpose. Could choose strata launch, docs/AI_REFERENCE.md, CONTRIBUTING.md. Make sure the functions are accurate. \"strata launch\" sets up/serves model; docs/AI_REFERENCE.md model availability APIs hardware limits source-backed claims; CONTRIBUTING.md rules issues PR benchmarks. Or installer. User asks three functions, files or terms. Respond concise bullets. No need to mention the previous two sentences. I should respond in English. Perhaps:\n- `strata launch`: sets up and serves a local model from Terminal.\n- `docs/AI_REFERENCE.md`: reference for model availability, APIs, hardware limits, and supported claims.\n- `CONTRIBUTING.md`: rules for issues, pull requests, and benchmark reports.\nThat's it.",
+  "text": "- **`strata launch`**: Sets up and serves a local AI model from the Terminal.\n- **`docs/AI_REFERENCE.md`**: Documents model availability, APIs, hardware limits, and supported claims.\n- **`CONTRIBUTING.md`**: Explains the rules for issues, pull requests, and benchmark reports.",
+  "prompt": 10610,
+  "written": 240,
+  "reused": 10542,
+  "read_s": 0.2033,
+  "wall": 2.7041077613830566
+ },
+ "A3": {
+  "think": "I should respond briefly. Should infer \"this went wrong\" ambiguous. Going by text, first check docs troubleshooting or exact error logs, version OS GPU etc. User asks what would you check first if this went wrong, going by text? Likely docs/TROUBLESHOOTING.md and exact error/logs. I'll respond concise. Could say \"I\u2019d check `docs/TROUBLESHOOTING.md` first, then capture the exact error and relevant logs with the Strata version, OS, GPU/VRAM, and model configuration.\" This aligns contributing. Perhaps if installation went wrong, check installer? But generic. Respond one sentence.",
+  "text": "I\u2019d check **`docs/TROUBLESHOOTING.md`** first, then record the exact error and logs along with the Strata version, OS, GPU/VRAM, and model configuration.",
+  "prompt": 10693,
+  "written": 177,
+  "reused": 10610,
+  "read_s": 0.22030000000000002,
+  "wall": 1.9833242893218994
+ },
+ "A4": {
+  "think": "I'll respond to user: \"Quote one short line from the text and explain it.\" Should quote one short line from provided text and explain. Should be concise. Could quote \"Keep the server on `127.0.0.1` unless the user asks for more.\" Explain means local-only by default, only expose network if requested. Or \"No account needed.\" from README. Better technical line. Make sure exact quote. \"Keep the server on `127.0.0.1` unless the user asks for more.\" Explanation: server should listen only on local machine by default; network access requires explicit request. That's good. Respond brief.",
+  "text": "> \u201cKeep the server on `127.0.0.1` unless the user asks for more.\u201d\n\nThis means the server should be accessible only on the local computer by default; exposing it to other devices requires an explicit request.",
+  "prompt": 10748,
+  "written": 183,
+  "reused": 10693,
+  "read_s": 0.1687,
+  "wall": 1.839273452758789
+ },
+ "C1": {
+  "think": "I should respond to user asking \"What is this text about? Two sentences.\" I'll summarize the provided huge text in exactly two sentences, brief. Should understand content: Strata local AI desktop app/Terminal/engine security architecture, local-only listeners, API keys/origin/CORS, updates signed, install trust, process cleanup tests, UI audit fixes. I'll produce two sentences concise. Could say \"The text documents Strata\u2019s local AI desktop app, Terminal, and engine, focusing on their security boundaries\u2014loopback-only services, API-key/origin checks, protected owner channels, and signed updates\u2014and the trust limits of script-based installation. It also includes Windows app shutdown tests and a record of UI audit fixes, with verification results and remaining limitations.\" Exactly two sentences. Ensure no extra.",
+  "text": "The text documents Strata\u2019s local AI desktop app, Terminal, and engine, focusing on security boundaries such as loopback-only services, API-key and origin checks, protected owner channels, and signed updates. It also covers Windows app shutdown tests and UI audit fixes, including verification results and remaining limitations.",
+  "prompt": 21632,
+  "written": 226,
+  "reused": 0,
+  "read_s": 14.3365,
+  "wall": 17.01227116584778
+ },
+ "C2": {
+  "think": "I'll respond to user: \"Name three functions, files or terms from it and say what each is for.\" Should refer to provided text. Should choose three clear items and purposes. Instructions say answer briefly. I should concise bullets. Could choose `app-close-matrix.py`, `stage-control.py`, `allowed_hosts` or `trusted_origins`. Make sure the functions/files/terms are accurate. Three:\n- `app-close-matrix.py`: Windows test script that closes installed app in various ways and verifies no processes/ports/state left.\n- `stage-control.py`: build script that packages/stages bundled Python Control component and verifies it.\n- `trusted_origins`: config allowing specific web origins to make otherwise restricted requests (settings etc) / CORS? Should be precise: trusted origins allows browser POST from those origins for protected endpoints; cors_origins for CORS. Could use `allowed_hosts`: adds accepted host names for engine HTTP server. Simpler.\nPerhaps user expects three functions/files/terms from text. I can name `main_window`, `dedupe_python`, `allowed_hosts`. Better variety. Respond brief. No extra. Ensure no hallucination. Could say:\n- **`app-close-matrix.py`** \u2014 Windows test that closes the installed app in different ways and checks that no app/engine processes, ports, or runtime state are left behind.\n- **`stage-control.py`** \u2014 Builds and stages the bundled Python \u201cControl\u201d component, then checks that it is complete and runnable.\n- **`allowed_hosts`** \u2014 Engine-server setting that adds accepted host names; with an API key, the key determines access instead.\nThis is good. Perhaps \"with",
+  "text": "",
+  "prompt": 21711,
+  "written": 350,
+  "reused": 21632,
+  "read_s": 0.219,
+  "wall": 4.029737710952759
+ },
+ "C3": {
+  "think": "I should respond to user: \"What would you check first if this went wrong, going by the text?\" Should infer context. User provided large text about Strata security, app close matrix, audit fixes. Previous asked what text about, then name three functions files terms (assistant no answer weird). Now asks what would you check first if this went wrong, going by text? Should determine likely \"this\" refers app close matrix? Or overall text? I'll respond briefly per instructions. I should identify first check based on text. Could be if app went wrong, check process tree / engine port / runtime lease using app-close-matrix.py. Or if security issue, check API key/origin/allowed_hosts. Should parse conversation: User pasted text, asked summary, then \"Name three functions, files or terms from it and say what each is for.\" Assistant responded \"(no answer)\" perhaps failure. Now \"What would you check first if this went wrong, going by the text?\" Ambiguous. I should perhaps respond with a clarifying or general first diagnostic. Since \"this went wrong\" likely app close matrix scenario, text says for each case asserts no process left, engine port free, runtime lease can be taken again. First check would be whether any processes from app tree are still running, then port and lease. Or if installation/update went wrong, check signed feed etc. Should choose likely based on immediate prior request? User wanted functions/files/terms, now asks diagnostic. Could respond: \"First, check for leftover processes from the app\u2019s process tree; the matrix then verifies that the engine port is free and the runtime lease can be reacquired.\" This is concise and grounded. Could mention if referring",
+  "text": "",
+  "prompt": 21732,
+  "written": 350,
+  "reused": 21711,
+  "read_s": 0.16119999999999998,
+  "wall": 3.7071762084960938
+ },
+ "C4": {
+  "think": "I should respond to the user's latest request: \"Quote one short line from the text and explain it.\" Should consider prior assistant weird \"(no answer)\" but now respond. Should quote short line from provided text and explain. Instructions say answer briefly. I should choose concise line e.g. \"Strata has not had an outside security audit yet.\" Explain means security claims not independently verified. Or \"Starting a model and serving never download anything.\" Explain model start/serving local no downloads; downloads explicit updates. Best short line and explanation. Make sure the quote is exact. \"Strata has not had an outside security audit yet.\" Then explanation: its security protections haven't been independently audited, so don't treat them as externally verified. That's brief. Could quote \"The app's host listens on this PC only.\" Explain local host only accessible on same PC by default. Either. User likely testing context. I should just respond one line. No need to mention previous. Use exact quote. Perhaps \"Starting a model and serving never download anything.\" Explain starting/serving local model doesn't fetch files; downloads/updates separate explicit steps. This is useful. Keep concise.",
+  "text": "> \u201cStarting a model and serving never download anything.\u201d\n\nThis means loading or serving a model does not fetch files from the internet; downloads and updates are separate, explicit actions.",
+  "prompt": 21749,
+  "written": 276,
+  "reused": 21732,
+  "read_s": 0.1301,
+  "wall": 2.909001350402832
+ },
+ "L1": {
+  "think": "I need respond to user asking \"What is this text about? Two sentences.\" Should summarize huge pasted text in two sentences. Should understand content. It's a collection of docs/code for Strata local AI app: audit fixes, UI redesign, annotations, native engine integration, persona reviews. Should have concise two sentences. I should mention it's project documentation and implementation scripts for Strata, covering UI fixes, model/engine pages, onboarding, settings, serving, dark mode, native integration, plus simulated persona design reviews. Second sentence perhaps emphasizes verification and boundaries: simulated/demo data, tests/builds, real native engine integration deferred. Make sure two sentences exactly. Could say: \"This is a large collection of Strata local-AI app documentation and implementation scripts covering UI audits and fixes, model/engine/onboarding redesigns, settings and serving, dark mode, and native-engine integration. It also records tests, screenshots, and simulated persona design reviews, while clearly distinguishing demo/fixture behavior from real model execution and deferred production integration.\" That's two sentences. Good. Should have no extra.",
+  "text": "This is a collection of Strata local-AI app documentation and implementation scripts covering UI audits and fixes, model/engine/onboarding redesigns, settings, serving, dark mode, and native-engine integration. It also records tests, screenshots, and simulated persona design reviews, while distinguishing demo/fixture behavior from real model execution and deferred production integration.",
+  "prompt": 134960,
+  "written": 292,
+  "reused": 0,
+  "read_s": 93.93860000000001,
+  "wall": 97.69079494476318
+ },
+ "L2": {
+  "think": "I'll respond briefly. User asks name three functions files or terms from it and say what each is for. I'll pick from provided text. Could name formatModelName, ErrorNotice, versionFit. Explain each. Ensure accurate. formatModelName in src/lib/format.ts formats loaded model identity family quant version. ErrorNotice shared error component sanitizes Fixture prefixes, cause recovery retry role alert. versionFit in src/lib/model-versions.ts estimates memory and classifies fit fast slower too-big unknown based hardware context. Three bullets concise. No extra.",
+  "text": "- **`formatModelName()`** \u2014 `src/lib/format.ts`: formats the loaded model\u2019s family, version, and quantization into one consistent display name.\n- **`ErrorNotice`** \u2014 `src/components/ui.tsx`: displays announced errors with a sanitized cause, recovery guidance, and an optional retry action.\n- **`versionFit()`** \u2014 `src/lib/model-versions.ts`: estimates a model version\u2019s memory needs and classifies its fit as `fast`, `slower`, `too-big`, or `unknown`.",
+  "prompt": 135048,
+  "written": 223,
+  "reused": 134960,
+  "read_s": 0.2927,
+  "wall": 3.3621909618377686
+ }
+}

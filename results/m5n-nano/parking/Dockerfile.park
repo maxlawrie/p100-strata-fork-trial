@@ -1,0 +1,5 @@
+# engine-m5n at fbc4654 with conversation parking (parking.patch), on top of the trial's image. Context: the patched Scream-P100 clone.
+# The build needs 30 GiB of free RAM (serving stopped).
+FROM local/scream-p100:m5n-fbc4654
+COPY engine-m5n/src /opt/scream/engine-m5n/src
+RUN cd /opt/scream/engine-m5n && rm -f m5n && bash build.sh && test -x m5n || { cat m5n.log; exit 1; }

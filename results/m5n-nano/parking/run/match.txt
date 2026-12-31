@@ -1,0 +1,22 @@
+A1  same  prompt  10542, written 170 | in turn: reused      0,   8.50 s to read | taking turns: reused      0,   8.59 s
+A2  same  prompt  10610, written 240 | in turn: reused  10542,   0.20 s to read | taking turns: reused  10542,   0.28 s
+A3  same  prompt  10693, written 177 | in turn: reused  10610,   0.22 s to read | taking turns: reused  10610,   0.32 s
+A4  same  prompt  10748, written 183 | in turn: reused  10693,   0.17 s to read | taking turns: reused  10693,   0.27 s
+B1  same  prompt   6295, written 178 | in turn: reused      0,   4.97 s to read | taking turns: reused      0,   5.04 s
+B2  same  prompt   6364, written 166 | in turn: reused   6295,   0.22 s to read | taking turns: reused   6295,   0.18 s
+B3  same  prompt   6458, written 253 | in turn: reused   6364,   0.24 s to read | taking turns: reused   6364,   0.25 s
+B4  same  prompt   6525, written 345 | in turn: reused   6458,   0.18 s to read | taking turns: reused   6458,   0.20 s
+C1  same  prompt  21632, written 226 | in turn: reused      0,  14.34 s to read | taking turns: reused      0,  14.36 s
+C2  same  prompt  21711, written 350 | in turn: reused  21632,   0.22 s to read | taking turns: reused  21632,   0.24 s
+C3  same  prompt  21732, written 350 | in turn: reused  21711,   0.16 s to read | taking turns: reused  21711,   0.14 s
+C4  same  prompt  21749, written 276 | in turn: reused  21732,   0.13 s to read | taking turns: reused  21732,   0.14 s
+D1  same  prompt   6112, written 268 | in turn: reused      0,   5.04 s to read | taking turns: reused      0,   4.85 s
+D2  same  prompt   6205, written 217 | in turn: reused   6112,   0.23 s to read | taking turns: reused   6112,   0.30 s
+D3  same  prompt   6305, written 350 | in turn: reused   6205,   0.30 s to read | taking turns: reused   6205,   0.41 s
+D4  same  prompt   6322, written 242 | in turn: reused   6305,   0.14 s to read | taking turns: reused   6305,   0.13 s
+E1  same  prompt   6348, written 215 | in turn: reused   4096,   2.51 s to read | taking turns: reused   4096,   2.47 s
+E2  same  prompt   6412, written 243 | in turn: reused   6348,   0.22 s to read | taking turns: reused   6348,   0.23 s
+E3  same  prompt   6507, written 350 | in turn: reused   6412,   0.28 s to read | taking turns: reused   6412,   0.39 s
+E4  same  prompt   6524, written 239 | in turn: reused   6507,   0.14 s to read | taking turns: reused   6507,   0.13 s
+L1  same  prompt  94728, written 244 | in turn: reused      0,  64.79 s to read | taking turns: reused      0,  72.98 s
+MATCH 21 of 21

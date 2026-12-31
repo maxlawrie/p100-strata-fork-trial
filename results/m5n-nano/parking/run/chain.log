@@ -1,0 +1,12 @@
+14:10:38 power limit 140.00 W 140.00 W 140.00 W 
+14:10:48 build
+14:12:01 built
+14:12:02 cont: load, GPU C 49 42 48 
+14:13:39 match cont
+14:18:55 inter: load, GPU C 50 49 60 
+14:20:33 match inter
+14:23:26 MATCH 21 of 21
+14:26:14 soak: load, GPU C 55 49 60 
+14:27:57 soak: start
+15:28:44 soak: done: who=end ok=True stopped_for_hang=False t=15:28:44
+15:29:57 serving: Up 55 seconds (health: starting) CHAIN-DONE

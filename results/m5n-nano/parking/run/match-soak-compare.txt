@@ -1,0 +1,7 @@
+cont  recalls greedy: 8, right 6, ran out 2, wrong word 0
+cont  recalls at 0.2: 32, right 25, ran out 7, wrong word 0
+cont  ran out by conversation: {'1': 5, '2': 3, '3': 0, '4': 0, '5': 1, '6': 0, '7': 0, '8': 0}
+inter recalls greedy: 8, right 6, ran out 2, wrong word 0
+inter recalls at 0.2: 32, right 25, ran out 7, wrong word 0
+inter ran out by conversation: {'1': 5, '2': 3, '3': 0, '4': 0, '5': 1, '6': 0, '7': 0, '8': 0}
+MATCH 88 of 88

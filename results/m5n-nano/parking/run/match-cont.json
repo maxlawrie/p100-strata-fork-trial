@@ -1,0 +1,191 @@
+{
+ "A1": {
+  "think": "I should respond to user asks \"What is this text about? Two sentences.\" I'll summarize provided huge repo docs. Keep it to two sentences, brief. Should mention Strata open-source local AI app/terminal, installation models hardware APIs, contributing docs. Exactly two sentences. Could say \"This text is repository documentation for Strata, an open-source tool for running AI models locally through a desktop app or terminal. It covers installation, supported models and hardware, API integrations, and guidelines for contributing code, documentation, and benchmarks.\" That's two sentences. Ensure no extra.",
+  "text": "This text is repository documentation for Strata, an open-source tool for running AI models locally through a desktop app or terminal. It covers installation, supported models and hardware, API integrations, and guidelines for contributing code, documentation, and benchmarks.",
+  "prompt": 10542,
+  "written": 170,
+  "reused": 0,
+  "read_s": 8.4985,
+  "wall": 10.405023336410522
+ },
+ "A2": {
+  "think": "I'll respond briefly. Should name three functions/files/terms from text and purpose. Could choose strata launch, docs/AI_REFERENCE.md, CONTRIBUTING.md. Make sure the functions are accurate. \"strata launch\" sets up/serves model; docs/AI_REFERENCE.md model availability APIs hardware limits source-backed claims; CONTRIBUTING.md rules issues PR benchmarks. Or installer. User asks three functions, files or terms. Respond concise bullets. No need to mention the previous two sentences. I should respond in English. Perhaps:\n- `strata launch`: sets up and serves a local model from Terminal.\n- `docs/AI_REFERENCE.md`: reference for model availability, APIs, hardware limits, and supported claims.\n- `CONTRIBUTING.md`: rules for issues, pull requests, and benchmark reports.\nThat's it.",
+  "text": "- **`strata launch`**: Sets up and serves a local AI model from the Terminal.\n- **`docs/AI_REFERENCE.md`**: Documents model availability, APIs, hardware limits, and supported claims.\n- **`CONTRIBUTING.md`**: Explains the rules for issues, pull requests, and benchmark reports.",
+  "prompt": 10610,
+  "written": 240,
+  "reused": 10542,
+  "read_s": 0.2033,
+  "wall": 2.7041077613830566
+ },
+ "A3": {
+  "think": "I should respond briefly. Should infer \"this went wrong\" ambiguous. Going by text, first check docs troubleshooting or exact error logs, version OS GPU etc. User asks what would you check first if this went wrong, going by text? Likely docs/TROUBLESHOOTING.md and exact error/logs. I'll respond concise. Could say \"I’d check `docs/TROUBLESHOOTING.md` first, then capture the exact error and relevant logs with the Strata version, OS, GPU/VRAM, and model configuration.\" This aligns contributing. Perhaps if installation went wrong, check installer? But generic. Respond one sentence.",
+  "text": "I’d check **`docs/TROUBLESHOOTING.md`** first, then record the exact error and logs along with the Strata version, OS, GPU/VRAM, and model configuration.",
+  "prompt": 10693,
+  "written": 177,
+  "reused": 10610,
+  "read_s": 0.22030000000000002,
+  "wall": 1.9833242893218994
+ },
+ "A4": {
+  "think": "I'll respond to user: \"Quote one short line from the text and explain it.\" Should quote one short line from provided text and explain. Should be concise. Could quote \"Keep the server on `127.0.0.1` unless the user asks for more.\" Explain means local-only by default, only expose network if requested. Or \"No account needed.\" from README. Better technical line. Make sure exact quote. \"Keep the server on `127.0.0.1` unless the user asks for more.\" Explanation: server should listen only on local machine by default; network access requires explicit request. That's good. Respond brief.",
+  "text": "> “Keep the server on `127.0.0.1` unless the user asks for more.”\n\nThis means the server should be accessible only on the local computer by default; exposing it to other devices requires an explicit request.",
+  "prompt": 10748,
+  "written": 183,
+  "reused": 10693,
+  "read_s": 0.1687,
+  "wall": 1.839273452758789
+ },
+ "B1": {
+  "think": "I'll respond to user asking what text about two sentences. Should summarize provided README excerpts multilingual Strata local AI. Keep it brief, exactly two sentences. I should mention Strata open-source free local AI desktop/terminal, model installation hardware tools support. Two sentences. No need to overthink. Ensure no weird. \"The text is a multilingual README for Strata, a free, open-source tool for running AI models locally on your own computer. It explains model options, installation methods, supported hardware, benchmarks, integrations with coding tools, and links to documentation and support.\" That's two sentences.",
+  "text": "The text is a multilingual README for Strata, a free, open-source tool for running AI models locally on your own computer. It covers model options, installation, supported hardware, performance benchmarks, coding-tool integrations, documentation, and support.",
+  "prompt": 6295,
+  "written": 178,
+  "reused": 0,
+  "read_s": 4.9738999999999995,
+  "wall": 6.959096670150757
+ },
+ "B2": {
+  "think": "I'll respond briefly. Should name three functions/files/terms from text and what each for. Could choose strata launch, strata connect, docs/MODELS.md. Make sure the functions are accurate. \"strata launch\" downloads/starts model following prompts or specified. \"strata connect\" setup instructions for coding tools. docs/MODELS.md guide compare sizes memory compatibility and pick by memory. Three bullets concise. No issue.",
+  "text": "- **`strata launch`** — downloads and starts a local AI model, either interactively or with specified options.\n- **`strata connect`** — shows setup instructions for connecting coding tools such as Claude Code or Codex CLI.\n- **`docs/MODELS.md`** — explains model sizes, memory requirements, compatibility, and how to choose a model for your computer.",
+  "prompt": 6364,
+  "written": 166,
+  "reused": 6295,
+  "read_s": 0.21630000000000002,
+  "wall": 2.132885694503784
+ },
+ "B3": {
+  "think": "I should respond based on text. User asks what check first if this went wrong, going by text. Should infer installation/model launch. Text says help troubleshooting, install guide, hardware, memory. \"What would you check first\" likely hardware compatibility and memory/disk? Should be concise. Could say \"I’d check the hardware and memory requirements first—especially whether the model fits in RAM/VRAM and whether you have enough free disk space—then consult docs/TROUBLESHOOTING.md.\" But \"first\" singular. Going by text, if install went wrong, check supported hardware and install guide. Should decide context: previous functions strata launch etc. User asks generic. Best response: \"I’d check the hardware and memory requirements first: confirm your GPU/OS is supported, the model fits in memory, and you have enough free disk space. If those are fine, I’d use docs/TROUBLESHOOTING.md.\" Two sentences perhaps. Brief.",
+  "text": "I’d check the **hardware and memory requirements first**: confirm your GPU and OS are supported, the model fits in memory, and you have enough free disk space. If those are fine, I’d consult `docs/TROUBLESHOOTING.md`.",
+  "prompt": 6458,
+  "written": 253,
+  "reused": 6364,
+  "read_s": 0.2389,
+  "wall": 2.713148593902588
+ },
+ "B4": {
+  "think": "I'll respond to user: \"Quote one short line from the text and explain it.\" Should quote short line from provided text and explain. Should be concise. Could quote \"**Bezpłatna, z otwartym kodem źródłowym i do uruchomienia u siebie.**\" but Polish perhaps less accessible. Better English line: \"**Free, open source and yours to run.**\" Actually text says \"**Free, open source and yours to run.**\" Wait provided English beginning omitted? It starts mid README, but Polish has translation. English visible: \"Help keep local AI open to everyone.\" Could quote \"No account is needed.\" Not in visible English? Polish \"Konto nie jest potrzebne.\" Portuguese \"Não precisa de conta.\" I should quote exact short line from text. Options:\n- \"`strata launch`\" — command to download and start a model.\n- \"**Help keep local AI open to everyone.**\" — support section encouraging donations.\n- \"Install the app, choose a model, and start chatting.\" — desktop app instructions.\n- \"**Download Strata for Windows, Linux or Mac →**\" — link to latest release.\nI'll quote one short line and explain. Best: “Install the app, choose a model, and start chatting.” It explains desktop app workflow: install Strata, select local model, begin conversation. Concise. Ensure exact quote from text: \"Install the app, choose a model, and start chatting.\" Yes. Respond one or two sentences.",
+  "text": "> “Install the app, choose a model, and start chatting.”\n\nThis describes the desktop-app workflow: install Strata, select a local AI model, and begin using it.",
+  "prompt": 6525,
+  "written": 345,
+  "reused": 6458,
+  "read_s": 0.1785,
+  "wall": 3.5239479541778564
+ },
+ "C1": {
+  "think": "I should respond to user asking \"What is this text about? Two sentences.\" I'll summarize the provided huge text in exactly two sentences, brief. Should understand content: Strata local AI desktop app/Terminal/engine security architecture, local-only listeners, API keys/origin/CORS, updates signed, install trust, process cleanup tests, UI audit fixes. I'll produce two sentences concise. Could say \"The text documents Strata’s local AI desktop app, Terminal, and engine, focusing on their security boundaries—loopback-only services, API-key/origin checks, protected owner channels, and signed updates—and the trust limits of script-based installation. It also includes Windows app shutdown tests and a record of UI audit fixes, with verification results and remaining limitations.\" Exactly two sentences. Ensure no extra.",
+  "text": "The text documents Strata’s local AI desktop app, Terminal, and engine, focusing on security boundaries such as loopback-only services, API-key and origin checks, protected owner channels, and signed updates. It also covers Windows app shutdown tests and UI audit fixes, including verification results and remaining limitations.",
+  "prompt": 21632,
+  "written": 226,
+  "reused": 0,
+  "read_s": 14.3365,
+  "wall": 17.01227116584778
+ },
+ "C2": {
+  "think": "I'll respond to user: \"Name three functions, files or terms from it and say what each is for.\" Should refer to provided text. Should choose three clear items and purposes. Instructions say answer briefly. I should concise bullets. Could choose `app-close-matrix.py`, `stage-control.py`, `allowed_hosts` or `trusted_origins`. Make sure the functions/files/terms are accurate. Three:\n- `app-close-matrix.py`: Windows test script that closes installed app in various ways and verifies no processes/ports/state left.\n- `stage-control.py`: build script that packages/stages bundled Python Control component and verifies it.\n- `trusted_origins`: config allowing specific web origins to make otherwise restricted requests (settings etc) / CORS? Should be precise: trusted origins allows browser POST from those origins for protected endpoints; cors_origins for CORS. Could use `allowed_hosts`: adds accepted host names for engine HTTP server. Simpler.\nPerhaps user expects three functions/files/terms from text. I can name `main_window`, `dedupe_python`, `allowed_hosts`. Better variety. Respond brief. No extra. Ensure no hallucination. Could say:\n- **`app-close-matrix.py`** — Windows test that closes the installed app in different ways and checks that no app/engine processes, ports, or runtime state are left behind.\n- **`stage-control.py`** — Builds and stages the bundled Python “Control” component, then checks that it is complete and runnable.\n- **`allowed_hosts`** — Engine-server setting that adds accepted host names; with an API key, the key determines access instead.\nThis is good. Perhaps \"with",
+  "text": "",
+  "prompt": 21711,
+  "written": 350,
+  "reused": 21632,
+  "read_s": 0.219,
+  "wall": 4.029737710952759
+ },
+ "C3": {
+  "think": "I should respond to user: \"What would you check first if this went wrong, going by the text?\" Should infer context. User provided large text about Strata security, app close matrix, audit fixes. Previous asked what text about, then name three functions files terms (assistant no answer weird). Now asks what would you check first if this went wrong, going by text? Should determine likely \"this\" refers app close matrix? Or overall text? I'll respond briefly per instructions. I should identify first check based on text. Could be if app went wrong, check process tree / engine port / runtime lease using app-close-matrix.py. Or if security issue, check API key/origin/allowed_hosts. Should parse conversation: User pasted text, asked summary, then \"Name three functions, files or terms from it and say what each is for.\" Assistant responded \"(no answer)\" perhaps failure. Now \"What would you check first if this went wrong, going by the text?\" Ambiguous. I should perhaps respond with a clarifying or general first diagnostic. Since \"this went wrong\" likely app close matrix scenario, text says for each case asserts no process left, engine port free, runtime lease can be taken again. First check would be whether any processes from app tree are still running, then port and lease. Or if installation/update went wrong, check signed feed etc. Should choose likely based on immediate prior request? User wanted functions/files/terms, now asks diagnostic. Could respond: \"First, check for leftover processes from the app’s process tree; the matrix then verifies that the engine port is free and the runtime lease can be reacquired.\" This is concise and grounded. Could mention if referring",
+  "text": "",
+  "prompt": 21732,
+  "written": 350,
+  "reused": 21711,
+  "read_s": 0.16119999999999998,
+  "wall": 3.7071762084960938
+ },
+ "C4": {
+  "think": "I should respond to the user's latest request: \"Quote one short line from the text and explain it.\" Should consider prior assistant weird \"(no answer)\" but now respond. Should quote short line from provided text and explain. Instructions say answer briefly. I should choose concise line e.g. \"Strata has not had an outside security audit yet.\" Explain means security claims not independently verified. Or \"Starting a model and serving never download anything.\" Explain model start/serving local no downloads; downloads explicit updates. Best short line and explanation. Make sure the quote is exact. \"Strata has not had an outside security audit yet.\" Then explanation: its security protections haven't been independently audited, so don't treat them as externally verified. That's brief. Could quote \"The app's host listens on this PC only.\" Explain local host only accessible on same PC by default. Either. User likely testing context. I should just respond one line. No need to mention previous. Use exact quote. Perhaps \"Starting a model and serving never download anything.\" Explain starting/serving local model doesn't fetch files; downloads/updates separate explicit steps. This is useful. Keep concise.",
+  "text": "> “Starting a model and serving never download anything.”\n\nThis means loading or serving a model does not fetch files from the internet; downloads and updates are separate, explicit actions.",
+  "prompt": 21749,
+  "written": 276,
+  "reused": 21732,
+  "read_s": 0.1301,
+  "wall": 2.909001350402832
+ },
+ "D1": {
+  "think": "I'll respond to user asking \"What is this text about? Two sentences.\" Should summarize provided long text. Should understand content. It's a set of audit-fix scripts and checklist for UI app, likely Strata host. Should have two sentences concise. Mention it's a review/audit checklist and patch scripts for UI fixes: model naming/navigation, composer/errors, previews, telemetry, motion, themes, evidence. Also notes incomplete items screenshots, grep exception, motion budget. I'll respond exactly two sentences. Could say: \"The text is an audit-fix checklist and set of patch scripts for a desktop app’s UI, covering model selection and naming, composer/error handling, previews, telemetry, navigation, and theme/motion checks. It also records review evidence and delivery constraints, while flagging unfinished screenshot capture, an intentional real-model source exception, and an unmeasured motion-performance budget.\" That's two sentences. Ensure no extra.",
+  "text": "The text is an audit-fix checklist and patch script set for a desktop app’s UI, covering model naming and selection, composer/error handling, previews, telemetry, navigation, and theme/motion checks. It also documents review evidence and delivery constraints, while flagging unfinished screenshot capture, an intentional real-model source exception, and an unmeasured motion-performance budget.",
+  "prompt": 6112,
+  "written": 268,
+  "reused": 0,
+  "read_s": 5.0358,
+  "wall": 7.8343586921691895
+ },
+ "D2": {
+  "think": "I'll respond with three functions/files/terms from text and what each is for. Should be accurate. Could choose memoryReading in src/lib/hardware-summary.ts clamps used/total memory and computes free/over. formatModelName in src/lib/format.ts supplies consistent loaded-model identity throughout UI. PreviewControls in src/components/PreviewControls.tsx unified zoom/page controls for image/PDF previews. Or AutoTune animation. Should have concise three bullets. Ensure formatModelName file inferred from import and checklist. Good. Could mention ErrorNotice strips Fixture prefixes. User asks three functions files or terms. I can give exactly three. No extra.",
+  "text": "- **`formatModelName`** (`src/lib/format.ts`): Provides one consistent formatter for loaded-model names throughout the UI.\n- **`memoryReading`** (`src/lib/hardware-summary.ts`): Clamps invalid memory readings and calculates free and over-capacity values.\n- **`PreviewControls`** (`src/components/PreviewControls.tsx`): Supplies shared zoom and page-navigation controls for image and PDF previews.",
+  "prompt": 6205,
+  "written": 217,
+  "reused": 6112,
+  "read_s": 0.2294,
+  "wall": 2.710733413696289
+ },
+ "D3": {
+  "think": "I should respond to user: \"What would you check first if this went wrong, going by the text?\" Should infer context. User asks based on text, likely first check if something went wrong. Should choose most likely failure point. I should be concise but useful. Should consider patches are string replacements, fragile. If went wrong, first check whether scripted replacements actually applied, especially apply-chat.py truncated? The text includes apply-chat.py ending mid-line \"const streaming=replies.fi\" suggesting incomplete patch. Could say first inspect whether patches applied cleanly and source compiles, starting with `src/components/ComposerControls.tsx` and `src/lib/chat-metrics.ts`, because `apply-chat.py` relies on exact string matches and ends mid-statement. Or if UI issue, check model identity formatter? Should determine expected response. User asks \"What would you check first if this went wrong, going by the text?\" Could refer to overall audit. I should respond with one thing and rationale. Since text is patch scripts with brittle `.replace()` and `.index()` operations, first check patch application/source integrity, not screenshots. Specifically `apply-chat.py` appears truncated at `const streaming=replies.fi`, so verify file isn't incomplete and run typecheck/tests. This is grounded. Perhaps mention if runtime UI issue, check ComposerControls. I can phrase: \"I’d first verify that the patch scripts actually applied cleanly—especially `apply-chat.py`, which appears cut off at `const streaming=replies.fi`. Then run the TypeScript/build check; a silent failed `.replace()` or truncated script could leave `ComposerControls.tsx` or `chat-metrics.ts` broken.\" That's two sentences perhaps. User didn",
+  "text": "",
+  "prompt": 6305,
+  "written": 350,
+  "reused": 6205,
+  "read_s": 0.29760000000000003,
+  "wall": 3.8772032260894775
+ },
+ "D4": {
+  "think": "I should respond to user: \"Quote one short line from the text and explain it.\" I'll choose a short line from the provided text. Could quote checklist item e.g. \"**Not measured:** harness self-check could not detect a known-expensive effect (`motion-budget.log`). No performance claim made.\" That's not super short but okay. Or \"No Git metadata exists here; baseline archive and changed-file inventory supplied instead of branch commits.\" Explain. Better short line: \"**Not measured:** harness self-check could not detect a known-expensive effect (`motion-budget.log`).\" Explain means motion budget wasn't actually verified, so no performance claim. Or \"No performance claim made.\" Very short, explain means authors explicitly avoid claiming motion performance passed because not measured. I'll quote exactly one short line and explain. Could say: “No performance claim made.” This means the team did not claim the motion budget passed because the harness failed to detect a known-expensive effect. That's concise. Ensure no issue.",
+  "text": "> “No performance claim made.”\n\nThis means the team did **not** claim the motion budget passed, because the test harness failed to detect a known-expensive effect.",
+  "prompt": 6322,
+  "written": 242,
+  "reused": 6305,
+  "read_s": 0.1351,
+  "wall": 2.3342628479003906
+ },
+ "E1": {
+  "think": "I should respond to user asking \"What is this text about? Two sentences.\" Should summarize provided text. Should understand it's code patch scripts for app UI, audit fixes, auto-tune, model catalog, engine tuning, previews, telemetry, etc. I'll produce exactly two sentences concise. I should mention it's a series of Python patch scripts modifying a local AI app's React/TypeScript frontend and server, improving UI, model selection, tuning, previews, telemetry, accessibility. Two sentences. No need to overdo. Ensure no weird. Could say: \"The text is a collection of Python patch scripts that modify a local AI application’s React/TypeScript interface and server code. The changes cover auto-tuning and engine settings, model catalogs, previews, telemetry handling, and various UI/accessibility fixes.\" That's two sentences.",
+  "text": "The text contains Python patch scripts that modify a local AI application’s React/TypeScript interface and server code. The changes cover auto-tuning, engine settings, model catalogs, previews, telemetry handling, and various UI and accessibility fixes.",
+  "prompt": 6348,
+  "written": 215,
+  "reused": 4096,
+  "read_s": 2.5105999999999997,
+  "wall": 4.833222150802612
+ },
+ "E2": {
+  "think": "I'll respond to user: \"Name three functions, files or terms from it and say what each is for.\" Should base on provided text. Should choose three clear items and explain. Could name AutoTune component, memoryReading function, PreviewControls component, or files. Should be concise. Ensure accurate. I can list three bullets. AutoTune: animated dialog guides auto-tuning and enables review after steps. memoryReading: clamps used/total memory readings and computes free/over. PreviewControls: shared zoom/page controls for image/PDF previews. Or apply-engine.py modifies Tuning. User asks three functions, files or terms. I can give exactly three. No extra. Perhaps mention server/real-model-catalog.mjs stores verified real model identities. Better variety. Respond with three bullets.",
+  "text": "- **`AutoTune`** — A React component that runs an animated auto-tuning dialog and lets the user review recommended settings afterward.\n- **`memoryReading(used, total)`** — Clamps memory telemetry to valid values and calculates free and over-capacity memory.\n- **`PreviewControls`** — A shared component providing zoom and page-navigation controls for image and PDF previews.",
+  "prompt": 6412,
+  "written": 243,
+  "reused": 6348,
+  "read_s": 0.21719999999999998,
+  "wall": 2.808612108230591
+ },
+ "E3": {
+  "think": "I should respond to user: \"What would you check first if this went wrong, going by the text?\" Should infer context. User provided patch scripts, ask what check first if went wrong. Should be careful reviewer. Should identify likely first check: apply-shared.py execution and string replacements? Or server catalog real vs design? Should analyze text deeply to give useful response. I should respond concise perhaps \"I’d first check whether the patch scripts actually applied cleanly—especially the shared setup in apply-shared.py and the exact string replacements in apply-engine.py—because a missed match could leave Tuning.tsx with missing imports/state or broken JSX. Then I’d run typecheck/build and inspect the diff.\" But user asks singular first. Should go by text. Could be \"check whether the scripts are being run against the intended repository/root, since they rely on exact string replacements and partial file contents; a mismatch would silently produce broken code.\" Should determine most salient risk.\n\nI'll inspect provided text. It is fragments of audit-fixes scripts. apply-finishing.py, apply-model.py, apply-engine.py. They exec apply-shared.py split at append format. Many p.read_text().replace without assertions. apply-engine has complex slicing based on indices. If went wrong, first check likely whether replacements matched, because silent no-ops and brittle index slicing. Could mention run git diff and typecheck. Perhaps \"the generated Tuning.tsx\" because apply-engine.py is most complex and likely failure. The question perhaps from code review scenario: \"What would you check first if this went wrong, going by the text?\" User wants practical debugging. I should respond with one clear first check and rationale. Could say \"I’d",
+  "text": "",
+  "prompt": 6507,
+  "written": 350,
+  "reused": 6412,
+  "read_s": 0.2842,
+  "wall": 3.881972312927246
+ },
+ "E4": {
+  "think": "I should respond to the user: \"Quote one short line from the text and explain it.\" Should choose short line from provided text. Should be accurate. Could quote `export function memoryReading(used:number,total:number){...}` but long. Short line e.g. `const [step,setStep]=useState(0);` explain initializes auto-tune step to zero. Or `export function PreviewControls...` long. `const [log,setLog]=useState(false);` explains log dialog state. Best short line: `const [step,setStep]=useState(0);` — initializes AutoTune's step counter to 0, so animation starts at first stage. Make sure the quote is exact. Yes. Respond concise. Could quote `const [log,setLog]=useState(false);` and explain controls whether subagent log dialog open, initially closed. Either. User asks one short line and explain. I'll do step. No extra.",
+  "text": "> `const [step,setStep]=useState(0);`\n\nThis initializes the auto-tune animation’s step counter to `0`, so it starts at the first stage.",
+  "prompt": 6524,
+  "written": 239,
+  "reused": 6507,
+  "read_s": 0.1401,
+  "wall": 2.577493667602539
+ },
+ "L1": {
+  "think": "I need respond to user asking \"What is this text about? Two sentences.\" Should summarize huge pasted text. Should have two sentences concise. Should understand content: It's a collection of project documentation and scripts for Strata local AI app, including audit fixes tasks, UI redesign, annotations, design system, DSH reconnaissance. Should mention implementation of local AI desktop/web app, model versions, engine tuning, chat, serving, settings, UI fixes, verification. Two sentences exactly. Could say: \"The text is a collection of development notes, scripts, and documentation for Strata, a local AI app with chat, model-version management, engine tuning, monitoring, serving, and settings. It mainly records UI audits and redesigns, bug fixes, feature annotations, verification results, and a comparison with the DeepSeek Harness codebase.\" That's two sentences. Should have no extra. Ensure brief.",
+  "text": "The text documents the development of Strata, a local AI app with chat, model management, engine tuning, monitoring, serving, and settings. It mainly covers UI audits and redesigns, bug fixes, feature updates, verification results, and a comparison with the DeepSeek Harness codebase.",
+  "prompt": 94728,
+  "written": 244,
+  "reused": 0,
+  "read_s": 64.7863,
+  "wall": 67.86408162117004
+ }
+}

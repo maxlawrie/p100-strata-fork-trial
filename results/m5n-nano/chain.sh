@@ -1,0 +1,43 @@
+#!/bin/bash
+# chain.sh : 24 Dec 2026. Mistral 5 Nano preview (95B-A7B, MXFP4) on Scream-P100's engine-m5n at fbc4654, GPUs 1 and 2, the power
+# limit as found, 262,144 context, the engine's own server on 127.0.0.1:8090 (not 8080, so nothing that uses the rig reaches it).
+# Reasoning cannot be turned off (lowest: low), so it runs at low, as Muse Glimmer did. Serving (qwen4) is stopped for the
+# build and the tests and started again on any exit. Output: ~/bench/m5n-1224/.
+IMG=local/scream-p100:m5n-fbc4654; F=NemoChonk-Nano-95B-A7B-Preview-MXFP4.gguf
+B=~/trial-1222/bench; R=~/bench/m5n-1224; U=http://127.0.0.1:8090; L=nano-low
+mkdir -p $R; cd $R; : > chain.log
+say() { echo "$(date +%T) $*" >> $R/chain.log; }
+temps() { nvidia-smi --query-gpu=temperature.gpu --format=csv,noheader,nounits | tr '\n' ' '; }
+cool() { for i in $(seq 1 90); do [ "$(nvidia-smi -i 1,2 --query-gpu=temperature.gpu --format=csv,noheader,nounits | sort -n | tail -1)" -le ${1:-60} ] && return; sleep 10; done; }
+finish() {
+  docker logs m5n-trial > server-$L.txt 2>&1; kill $W $G 2>/dev/null
+  docker rm -f m5n-trial >/dev/null 2>&1; docker start qwen4 >/dev/null
+  for i in $(seq 1 40); do curl -s -m 5 http://127.0.0.1:8080/health | grep -q '"loaded": *true' && break; sleep 5; done
+  say "serving: $(docker ps --filter name=^qwen4$ --format '{{.Status}}') CHAIN-DONE"
+}
+[ -f /srv/models/mistral5-nano/$F ] || { say "no model file"; exit 1; }
+trap finish EXIT; trap 'exit 1' INT TERM
+say "power limit $(nvidia-smi --query-gpu=power.limit --format=csv,noheader | tr '\n' ' ')"
+docker stop -t 120 qwen4 >/dev/null 2>&1
+if ! docker image inspect $IMG >/dev/null 2>&1; then
+  say "build"; docker build -f ~/trial-1224/Dockerfile.m5n -t $IMG ~/trial-1224/Scream-P100 > build.log 2>&1 || { say "BUILD FAILED"; exit 1; }; say "built"
+fi
+cool 60; say "load, GPU C $(temps)"
+docker run -d --name m5n-trial --gpus '"device=1,2"' --network host --memory 57g --memory-swap 57g --ulimit memlock=-1:-1 --shm-size 2g \
+  -u $(id -u):$(id -g) -e HOME=/tmp -e M5N_EFFORT=low -v /srv/models/mistral5-nano:/models:ro $IMG \
+  -c "exec bash engine-m5n/serve/run_server.sh --model /models/$F --alias mistral5-nano --host 127.0.0.1 --port 8090 -c 256k" >/dev/null
+# the rig must not run out of RAM: the engine pins about 50 GiB of 60
+( while sleep 1; do [ "$(awk '/^MemAvailable:/{print int($2/1024)}' /proc/meminfo)" -lt 1200 ] && { say "RAM LOW, engine stopped"; docker kill m5n-trial; break; }; done ) >/dev/null 2>&1 & W=$!
+nvidia-smi --query-gpu=timestamp,index,temperature.gpu,power.draw,utilization.gpu,clocks_throttle_reasons.active --format=csv,noheader -l 5 > gpu.log & G=$!
+T0=$(date +%s); ok=0
+for i in $(seq 1 90); do
+  curl -s -m 60 $U/v1/chat/completions -H 'Content-Type: application/json' -d '{"model":"x","max_tokens":4,"messages":[{"role":"user","content":"Hi"}]}' | grep -q '"choices"' && { ok=1; break; }
+  docker inspect -f '{{.State.Running}}' m5n-trial 2>/dev/null | grep -q true || break; sleep 5; done
+{ echo "ready=$ok after $(( $(date +%s) - T0 )) s"; curl -s -m 5 $U/health; echo; nvidia-smi --query-gpu=index,memory.used --format=csv,noheader; free -m | sed -n 2p; } > load-$L.txt 2>&1
+[ $ok = 1 ] || { say "LOAD FAILED"; exit 1; }
+say "chat, GPU C $(temps)"; docker exec m5n-trial /opt/py/bin/python engine-m5n/serve/test_chat.py 8090 > chat-$L.txt 2>&1
+say bench;   cool 66; $B/bench.sh $L $U none > bench-$L.out 2>&1
+say sampled; cool 66; python3 -I $B/sampled.py $U none > sampled-$L.txt 2>&1
+say code1;   cool 66; OUT_DIR=$R RUNS=1 ONLY=code python3 $B/quality.py $U none $L > quality-$L.txt 2>&1
+say needle;  cool 66; OUT_DIR=$R python3 $B/needle.py $U none $L /srv/qwen4/strata-v0.2.9 30:0 250:0 > needle-$L.txt 2>&1
+say "tests done, GPU C $(temps)"

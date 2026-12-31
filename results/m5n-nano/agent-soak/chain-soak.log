@@ -1,0 +1,5 @@
+12:13:56 power limit 140.00 W 140.00 W 140.00 W 
+12:14:05 soak: load, GPU C 49 47 57 
+12:15:58 soak: start
+13:20:04 soak: done: who=end ok=True stopped_for_hang=False t=13:20:04
+13:21:16 serving: Up 55 seconds (health: starting) CHAIN-DONE

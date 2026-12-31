@@ -1,0 +1,2 @@
+{"label": "nano-low", "ktok": 30, "pos": 0.0, "code": "GFG-2340-BRAMBLE", "answer": "GFG-2340-BRAMBLE", "ok": true, "prompt_n": 28744, "prompt_tok_s": 1459.6568201784455, "gen_n": 68, "gen_tok_s": 54.927302100161555, "secs": 21.0, "gpu_c_start": [49, 52, 66], "gpu_c_end": [49, 59, 72]}
+{"label": "nano-low", "ktok": 250, "pos": 0.0, "code": "NMM-1373-MARLIN", "answer": "NMM-1373-MARLIN", "ok": true, "prompt_n": 223497, "prompt_tok_s": 950.7496559601318, "gen_n": 87, "gen_tok_s": 62.65754411235145, "secs": 237.0, "gpu_c_start": [49, 55, 69], "gpu_c_end": [50, 67, 79]}

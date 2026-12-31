@@ -1,0 +1,10 @@
+# Scream-P100 at fbc4654 (23 Dec 2026): engine-m5n (Mistral 5 Nano on two P100s) with its server, on top of the 23 Dec Muse image,
+# which has CUDA 12.9, g++-13, the Python venv and llama.cpp b13599 (knows NemoChonk). Context: a clone of Scream-P100.
+# The last step needs 30 GiB of free RAM (engine-m5n/build.sh), so serving must be stopped while this builds.
+FROM local/scream-p100:mg-6b94698
+RUN rm -rf /opt/scream/engine-m5n /opt/scream/engine-mg
+COPY engine-m5n /opt/scream/engine-m5n
+COPY engine-mg /opt/scream/engine-mg
+RUN L=/opt/llama.cpp && cd /opt/scream && g++ -O2 -std=c++17 -I$L/include -I$L/ggml/include -o engine-m5n/serve/m5n_tok \
+    engine-m5n/serve/m5n_tok.cpp -L$L/build/bin -lllama -Wl,-rpath,$L/build/bin
+RUN cd /opt/scream/engine-m5n && bash build.sh && test -x m5n || { cat m5n.log; exit 1; }

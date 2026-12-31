@@ -39,6 +39,12 @@ had the two-card engine the rig already serves finish first, with no engine scor
 [18 Dec](#18-dec). Write-up:
 [A copy of the model on each card](https://lawrie.co.nz/posts/p100-neo-day.html).
 
+**24 Dec: Mistral 5 Nano, a 95B model with about half its experts in RAM.** On Scream-P100's `engine-m5n` as it was that day: 18 of 21 hard coding
+tasks at low reasoning, 44 of 44 agent tasks in 580 s, about 100 tok/s writing. The engine held one conversation; a
+[patch](results/m5n-nano/parking/README.md) that keeps several in RAM took an hour of three conversations from 192 requests to 637. Not
+adopted. The engine has become much faster since and now does that by itself: [results/m5n-nano/](results/m5n-nano/README.md). Write-up:
+[A 95B model on two old cards](https://lawrie.co.nz/posts/p100-nano.html).
+
 **30 Dec: the same model on the same two cards, writing 1.6 to 1.7 times as fast.** Junk GPU Lab rewrote the writing part of
 Scream-P100's q4e engine for this card ([404 Engine](https://github.com/junkgpulab/404-engine)), and Scream-P100 took it in. Against the
 setup served since 7 Dec: fresh replies 244 tok/s against 143, stories at temperature 0.7 197 against 123, the same 14 of 21 on the hard
@@ -130,6 +136,7 @@ with the full tables, the script that ran it and the raw output.
 | Scream-P100 at `90f961a` (22 Dec) against `d1fbd26`, Qwen4 | Sampled writing on q4e 7–8% faster (stories 120 → 128 tok/s, code 152 → 164); everything greedy, the reads and `strata-split-2` unchanged | [results/scream-90f961a/](results/scream-90f961a/README.md) |
 | Muse Glimmer 1.5 30B on Scream-P100's `engine-mg` | 21 of 21 hard tasks at low reasoning (Qwen4: 12–14, thinking off or on); writes 54 tok/s, 66–107 with its drafter; reads 400 tok/s. Agent benchmark 44 of 44 in 1,624 s (serving Qwen4: 42 in 518 s); an hour's soak with no hang or garbage | [results/scream-90f961a/](results/scream-90f961a/README.md#muse-glimmer-15-30b-on-engine-mg) |
 | Scream-P100 at `6b94698` (23 Dec) against `90f961a` | Qwen4 on q4e reads 4–5% faster (10% at 239K); Muse Glimmer reads 5–8% faster and writes sampled prose 7% faster; 21 of 21 hard tasks again | [results/scream-6b94698/](results/scream-6b94698/README.md) |
+| Mistral 5 Nano 95B-A7B preview on Scream-P100's `engine-m5n` (24 Dec) | 18 of 21 hard tasks at low reasoning; writes 98–109 tok/s, reads 1,133–1,485; 44 of 44 agent tasks in 580 s; an hour's soak all correct, but it remembered one conversation only that day, so several at once re-read everything (our [parking patch](results/m5n-nano/parking/README.md) fixes that: 637 requests in the hour instead of 192); needs about 50 GB of RAM, up to 4 more with the patch | [results/m5n-nano/](results/m5n-nano/README.md) |
 | Project-Neo, one P100 | Stories 89–95 tok/s, reads about 1,000–1,150, 7/8, 14 of 21, 92 tok/s for 12 minutes: 60% over Strata on the same card | [results/project-neo/](results/project-neo/README.md) |
 | Project-Neo, three P100s (250 W) | 92 / 187 / 274 tok/s in all for one, two and three conversations; GPU 0 reaches 80 °C in 30 s | [results/project-neo/](results/project-neo/README.md#three-cards-250-w) |
 | P100-Strata-Special-Kernels, one P100, UD-Q4_K_XL | Stories 72–80 tok/s, reads about 1,030, 8/8, 13 of 21, 77 tok/s for 12 minutes | [results/special-kernels-p100/](results/special-kernels-p100/README.md) |

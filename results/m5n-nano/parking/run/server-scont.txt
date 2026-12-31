@@ -1,0 +1,531 @@
+m5n_server: starting /opt/scream/engine-m5n/m5n --serve --native /models/NemoChonk-Nano-95B-A7B-Preview-MXFP4.gguf --max-context 262144 --lookup 3
+m5n_server: mistral5-nano on 127.0.0.1:8090, ctx 262144
+m5n: 40 blocks, 28 MoE, ctx 262144, eps 1e-05 / 1e-06, scale 3.160
+m5n: this upload keeps the dense weights in Q8_0: used as stored (d * q, exact), ~half the bytes of BF16
+m5n: the router as BF16 (every value is a BF16)
+m5n: the K/V rows past 131072 positions in RAM: 2.1 GB for 262144
+m5n: copies between the cards card to card, 5.9 GB/s
+m5n: exchange card to card (P2P)
+m5n: chunks of 4096 tokens, read in FP16: 1601 MiB a card, from the expert slots while a prompt is read (staging 32 halves a group)
+m5n: verify windows of up to 4 tokens: 64 MiB a card
+m5n: card 0: 2.45 GiB of weights, 7713 expert slots (53.8 % of 14336) in an empty context, 6744 (47.0 %) in a full one (262144 positions)
+m5n: card 1: 2.45 GiB of weights, 7713 expert slots (53.8 % of 14336) in an empty context, 6744 (47.0 %) in a full one (262144 positions)
+m5n: loaded in 69.9 s
+m5n serve: drafts in windows of up to 4 tokens: from the conversation
+m5n_server: the engine is ready (READY 262144 stop)
+m5n: the context's rows 0 -> 4096 positions, 7666 expert slots (0 halves moved) in 0.2 ms
+m5n: the one-token path as 37 graphs a card
+q4e serve: prompt 16 = 0 reused + 16 read in 617 ms (25.9 tok/s), 4 generated in 89 ms (45.1 tok/s), 3 windows, drafts 0 of 0, length
+m5n_server: request: prompt 16 tokens (0 reused, 16 read in 0.6 s), tokenize 10 ms, 4 written in 0.1 s (45.1 tok/s), 0 tool calls, length
+m5n serve: back to position 0 (asked 1), 0 snapshots kept
+m5n serve: drafts of the last reply: 2 rounds; from the conversation 0 of 0 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.2 15.5 20.0 24.0 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 4096 -> 8192 positions, 7641 expert slots (25 halves moved) in 0.6 ms
+q4e serve: prompt 5769 = 0 reused + 5769 read in 5709 ms (1010.5 tok/s), 29 generated in 458 ms (63.3 tok/s), 26 windows, drafts 2 of 5, stop
+m5n_server: request: prompt 5769 tokens (0 reused, 5769 read in 5.7 s), tokenize 20 ms, 29 written in 0.5 s (63.3 tok/s), 1 tool calls, stop
+m5n serve: back to position 5769 (asked 5769), 2 snapshots kept
+m5n serve: drafts of the last reply: 26 rounds; from the conversation 2 of 5 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.0 18.1 20.9 24.0 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 8192 -> 12288 positions, 7614 expert slots (27 halves moved) in 0.9 ms
+q4e serve: prompt 7826 = 5769 reused + 2057 read in 2058 ms (999.4 tok/s), 300 generated in 3056 ms (98.2 tok/s), 242 windows, drafts 57 of 66, length
+m5n_server: request: prompt 7826 tokens (5769 reused, 2057 read in 2.1 s), tokenize 12 ms, 300 written in 3.1 s (98.2 tok/s), 0 tool calls, length
+m5n serve: back to position 7826 (asked 7826), 3 snapshots kept
+m5n serve: drafts of the last reply: 241 rounds; from the conversation 54 of 63 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.3 17.9 20.7 22.0 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 7909 = 7826 reused + 83 read in 275 ms (301.7 tok/s), 103 generated in 1194 ms (86.3 tok/s), 98 windows, drafts 4 of 9, stop
+m5n_server: request: prompt 7909 tokens (7826 reused, 83 read in 0.3 s), tokenize 25 ms, 103 written in 1.2 s (86.3 tok/s), 1 tool calls, stop
+m5n serve: back to position 7909 (asked 7909), 4 snapshots kept
+m5n serve: drafts of the last reply: 98 rounds; from the conversation 4 of 9 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.6 17.9 20.7 23.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9953 = 7909 reused + 2044 read in 2196 ms (930.6 tok/s), 250 generated in 2746 ms (91.1 tok/s), 226 windows, drafts 23 of 41, stop
+m5n_server: request: prompt 9953 tokens (7909 reused, 2044 read in 2.2 s), tokenize 34 ms, 250 written in 2.7 s (91.1 tok/s), 0 tool calls, stop
+m5n serve: back to position 9953 (asked 9953), 6 snapshots kept
+m5n serve: drafts of the last reply: 226 rounds; from the conversation 22 of 38 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.2 17.0 20.7 22.9 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 10023 = 9953 reused + 70 read in 228 ms (307.2 tok/s), 109 generated in 1224 ms (89.0 tok/s), 103 windows, drafts 5 of 11, stop
+m5n_server: request: prompt 10023 tokens (9953 reused, 70 read in 0.2 s), tokenize 35 ms, 109 written in 1.2 s (89.0 tok/s), 1 tool calls, stop
+m5n serve: back to position 10023 (asked 10023), 7 snapshots kept
+m5n serve: drafts of the last reply: 103 rounds; from the conversation 5 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.4 16.8 20.7 24.1 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 12288 -> 16384 positions, 7588 expert slots (26 halves moved) in 1.1 ms
+q4e serve: prompt 12066 = 10023 reused + 2043 read in 1801 ms (1134.2 tok/s), 175 generated in 1927 ms (90.8 tok/s), 147 windows, drafts 27 of 38, stop
+m5n_server: request: prompt 12066 tokens (10023 reused, 2043 read in 1.8 s), tokenize 21 ms, 175 written in 1.9 s (90.8 tok/s), 0 tool calls, stop
+m5n serve: back to position 12066 (asked 12066), 8 snapshots kept
+m5n serve: drafts of the last reply: 147 rounds; from the conversation 25 of 36 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.5 16.4 20.4 24.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 12133 = 12066 reused + 67 read in 237 ms (283.2 tok/s), 64 generated in 698 ms (91.7 tok/s), 56 windows, drafts 7 of 12, stop
+m5n_server: request: prompt 12133 tokens (12066 reused, 67 read in 0.2 s), tokenize 20 ms, 64 written in 0.7 s (91.7 tok/s), 1 tool calls, stop
+m5n serve: back to position 12133 (asked 12133), 9 snapshots kept
+m5n serve: drafts of the last reply: 56 rounds; from the conversation 7 of 12 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.4 16.2 20.7 24.5 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14175 = 12133 reused + 2042 read in 2147 ms (951.0 tok/s), 126 generated in 1539 ms (81.9 tok/s), 115 windows, drafts 10 of 21, stop
+m5n_server: request: prompt 14175 tokens (12133 reused, 2042 read in 2.1 s), tokenize 20 ms, 126 written in 1.5 s (81.9 tok/s), 0 tool calls, stop
+m5n serve: back to position 14175 (asked 14175), 11 snapshots kept
+m5n serve: drafts of the last reply: 115 rounds; from the conversation 10 of 21 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.1 16.7 20.7 24.5 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14223 = 14175 reused + 48 read in 213 ms (225.3 tok/s), 66 generated in 726 ms (90.9 tok/s), 58 windows, drafts 7 of 11, stop
+m5n_server: request: prompt 14223 tokens (14175 reused, 48 read in 0.2 s), tokenize 45 ms, 66 written in 0.7 s (90.9 tok/s), 1 tool calls, stop
+m5n serve: back to position 14223 (asked 14223), 12 snapshots kept
+m5n serve: drafts of the last reply: 58 rounds; from the conversation 7 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.6 16.5 20.9 24.7 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 16384 -> 20480 positions, 7566 expert slots (22 halves moved) in 1.0 ms
+q4e serve: prompt 16264 = 14223 reused + 2041 read in 1790 ms (1139.9 tok/s), 300 generated in 3339 ms (89.9 tok/s), 296 windows, drafts 3 of 15, length
+m5n_server: request: prompt 16264 tokens (14223 reused, 2041 read in 1.8 s), tokenize 51 ms, 300 written in 3.3 s (89.9 tok/s), 0 tool calls, length
+m5n serve: back to position 16264 (asked 16264), 12 snapshots kept
+m5n serve: drafts of the last reply: 295 rounds; from the conversation 3 of 15 stood, from the MTP head 0 of 0; a window of 1-4 tokens 9.9 16.9 21.0 24.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16283 = 16264 reused + 19 read in 173 ms (110.0 tok/s), 200 generated in 2036 ms (98.2 tok/s), 173 windows, drafts 26 of 34, length
+m5n_server: request: prompt 16283 tokens (16264 reused, 19 read in 0.2 s), tokenize 52 ms, 200 written in 2.0 s (98.2 tok/s), 0 tool calls, length
+m5n serve: back to position 16264 (asked 16282), 11 snapshots kept
+m5n serve: drafts of the last reply: 172 rounds; from the conversation 26 of 34 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.4 16.9 20.1 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16283 = 16264 reused + 19 read in 130 ms (146.5 tok/s), 200 generated in 1980 ms (101.0 tok/s), 183 windows, drafts 16 of 24, length
+m5n_server: request: prompt 16283 tokens (16264 reused, 19 read in 0.1 s), tokenize 29 ms, 200 written in 2.0 s (101.0 tok/s), 0 tool calls, length
+m5n serve: back to position 16264 (asked 16282), 11 snapshots kept
+m5n serve: drafts of the last reply: 182 rounds; from the conversation 16 of 24 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.1 16.9 19.4 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16283 = 16264 reused + 19 read in 130 ms (146.5 tok/s), 200 generated in 1863 ms (107.4 tok/s), 169 windows, drafts 30 of 35, length
+m5n_server: request: prompt 16283 tokens (16264 reused, 19 read in 0.1 s), tokenize 50 ms, 200 written in 1.9 s (107.4 tok/s), 0 tool calls, length
+m5n serve: back to position 16264 (asked 16282), 11 snapshots kept
+m5n serve: drafts of the last reply: 169 rounds; from the conversation 29 of 34 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.3 16.9 18.5 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16283 = 16264 reused + 19 read in 130 ms (146.6 tok/s), 200 generated in 1927 ms (103.8 tok/s), 186 windows, drafts 13 of 16, length
+m5n_server: request: prompt 16283 tokens (16264 reused, 19 read in 0.1 s), tokenize 36 ms, 200 written in 1.9 s (103.8 tok/s), 0 tool calls, length
+m5n serve: back to position 16264 (asked 16282), 11 snapshots kept
+m5n serve: drafts of the last reply: 185 rounds; from the conversation 13 of 16 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.1 16.9 18.2 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16283 = 16264 reused + 19 read in 130 ms (146.1 tok/s), 200 generated in 1925 ms (103.9 tok/s), 186 windows, drafts 13 of 16, length
+m5n_server: request: prompt 16283 tokens (16264 reused, 19 read in 0.1 s), tokenize 23 ms, 200 written in 1.9 s (103.9 tok/s), 0 tool calls, length
+m5n serve: back to position 0 (asked 29), 0 snapshots kept
+m5n serve: drafts of the last reply: 185 rounds; from the conversation 13 of 16 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.1 16.9 17.9 25.4 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 20480 -> 8192 positions, 7641 expert slots (0 halves moved) in 0.5 ms
+q4e serve: prompt 5760 = 0 reused + 5760 read in 4642 ms (1240.8 tok/s), 29 generated in 424 ms (68.3 tok/s), 26 windows, drafts 2 of 5, stop
+m5n_server: request: prompt 5760 tokens (0 reused, 5760 read in 4.6 s), tokenize 8 ms, 29 written in 0.4 s (68.3 tok/s), 1 tool calls, stop
+m5n serve: back to position 5760 (asked 5760), 2 snapshots kept
+m5n serve: drafts of the last reply: 26 rounds; from the conversation 2 of 5 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.5 17.6 19.3 25.4 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 8192 -> 12288 positions, 7614 expert slots (27 halves moved) in 1.0 ms
+q4e serve: prompt 7814 = 5760 reused + 2054 read in 2028 ms (1012.8 tok/s), 157 generated in 1884 ms (83.3 tok/s), 152 windows, drafts 4 of 9, stop
+m5n_server: request: prompt 7814 tokens (5760 reused, 2054 read in 2.0 s), tokenize 13 ms, 157 written in 1.9 s (83.3 tok/s), 0 tool calls, stop
+m5n serve: back to position 7814 (asked 7814), 3 snapshots kept
+m5n serve: drafts of the last reply: 152 rounds; from the conversation 4 of 9 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.6 17.4 20.1 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 7866 = 7814 reused + 52 read in 221 ms (234.8 tok/s), 102 generated in 1108 ms (92.1 tok/s), 97 windows, drafts 4 of 6, stop
+m5n_server: request: prompt 7866 tokens (7814 reused, 52 read in 0.2 s), tokenize 11 ms, 102 written in 1.1 s (92.1 tok/s), 1 tool calls, stop
+m5n serve: back to position 7866 (asked 7866), 4 snapshots kept
+m5n serve: drafts of the last reply: 97 rounds; from the conversation 4 of 6 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.2 17.4 21.0 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9909 = 7866 reused + 2043 read in 2206 ms (926.2 tok/s), 96 generated in 1201 ms (79.9 tok/s), 85 windows, drafts 10 of 19, stop
+m5n_server: request: prompt 9909 tokens (7866 reused, 2043 read in 2.2 s), tokenize 20 ms, 96 written in 1.2 s (79.9 tok/s), 0 tool calls, stop
+m5n serve: back to position 9909 (asked 9909), 6 snapshots kept
+m5n serve: drafts of the last reply: 85 rounds; from the conversation 10 of 19 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.9 17.6 21.5 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9961 = 9909 reused + 52 read in 211 ms (246.8 tok/s), 73 generated in 829 ms (88.1 tok/s), 65 windows, drafts 7 of 11, stop
+m5n_server: request: prompt 9961 tokens (9909 reused, 52 read in 0.2 s), tokenize 15 ms, 73 written in 0.8 s (88.1 tok/s), 1 tool calls, stop
+m5n serve: back to position 9961 (asked 9961), 7 snapshots kept
+m5n serve: drafts of the last reply: 65 rounds; from the conversation 7 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.7 17.3 22.0 25.6 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 12288 -> 16384 positions, 7588 expert slots (26 halves moved) in 1.0 ms
+q4e serve: prompt 12003 = 9961 reused + 2042 read in 1812 ms (1127.1 tok/s), 154 generated in 1783 ms (86.4 tok/s), 136 windows, drafts 17 of 29, stop
+m5n_server: request: prompt 12003 tokens (9961 reused, 2042 read in 1.8 s), tokenize 20 ms, 154 written in 1.8 s (86.4 tok/s), 0 tool calls, stop
+m5n serve: back to position 12003 (asked 12003), 8 snapshots kept
+m5n serve: drafts of the last reply: 136 rounds; from the conversation 17 of 29 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.0 16.1 22.2 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 12079 = 12003 reused + 76 read in 248 ms (306.9 tok/s), 69 generated in 761 ms (90.7 tok/s), 61 windows, drafts 7 of 9, stop
+m5n_server: request: prompt 12079 tokens (12003 reused, 76 read in 0.2 s), tokenize 17 ms, 69 written in 0.8 s (90.7 tok/s), 1 tool calls, stop
+m5n serve: back to position 12079 (asked 12079), 9 snapshots kept
+m5n serve: drafts of the last reply: 61 rounds; from the conversation 7 of 9 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.7 16.2 22.2 25.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14123 = 12079 reused + 2044 read in 2169 ms (942.5 tok/s), 108 generated in 1364 ms (79.2 tok/s), 98 windows, drafts 9 of 19, stop
+m5n_server: request: prompt 14123 tokens (12079 reused, 2044 read in 2.2 s), tokenize 21 ms, 108 written in 1.4 s (79.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 14123 (asked 14123), 11 snapshots kept
+m5n serve: drafts of the last reply: 98 rounds; from the conversation 9 of 19 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.0 16.9 22.2 25.6 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14170 = 14123 reused + 47 read in 207 ms (226.5 tok/s), 69 generated in 748 ms (92.2 tok/s), 61 windows, drafts 7 of 9, stop
+m5n_server: request: prompt 14170 tokens (14123 reused, 47 read in 0.2 s), tokenize 23 ms, 69 written in 0.7 s (92.2 tok/s), 1 tool calls, stop
+m5n serve: back to position 14170 (asked 14170), 12 snapshots kept
+m5n serve: drafts of the last reply: 61 rounds; from the conversation 7 of 9 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.7 16.7 22.2 25.9 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 16384 -> 20480 positions, 7566 expert slots (22 halves moved) in 0.9 ms
+q4e serve: prompt 16211 = 14170 reused + 2041 read in 1802 ms (1132.8 tok/s), 138 generated in 1636 ms (84.4 tok/s), 116 windows, drafts 21 of 39, stop
+m5n_server: request: prompt 16211 tokens (14170 reused, 2041 read in 1.8 s), tokenize 28 ms, 138 written in 1.6 s (84.4 tok/s), 0 tool calls, stop
+m5n serve: back to position 16211 (asked 16211), 12 snapshots kept
+m5n serve: drafts of the last reply: 116 rounds; from the conversation 21 of 39 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.9 17.1 21.7 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16281 = 16211 reused + 70 read in 270 ms (259.7 tok/s), 200 generated in 2167 ms (92.3 tok/s), 190 windows, drafts 9 of 17, length
+m5n_server: request: prompt 16281 tokens (16211 reused, 70 read in 0.3 s), tokenize 24 ms, 200 written in 2.2 s (92.3 tok/s), 0 tool calls, length
+m5n serve: back to position 16211 (asked 16280), 11 snapshots kept
+m5n serve: drafts of the last reply: 189 rounds; from the conversation 9 of 17 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.5 16.3 22.3 25.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16281 = 16211 reused + 70 read in 188 ms (373.2 tok/s), 200 generated in 2031 ms (98.5 tok/s), 179 windows, drafts 20 of 29, length
+m5n_server: request: prompt 16281 tokens (16211 reused, 70 read in 0.2 s), tokenize 24 ms, 200 written in 2.0 s (98.5 tok/s), 0 tool calls, length
+m5n serve: back to position 16211 (asked 16280), 11 snapshots kept
+m5n serve: drafts of the last reply: 178 rounds; from the conversation 20 of 29 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.8 15.4 22.3 25.1 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16281 = 16211 reused + 70 read in 222 ms (315.9 tok/s), 53 generated in 529 ms (100.2 tok/s), 41 windows, drafts 11 of 13, stop
+m5n_server: request: prompt 16281 tokens (16211 reused, 70 read in 0.2 s), tokenize 23 ms, 53 written in 0.5 s (100.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 16211 (asked 16280), 11 snapshots kept
+m5n serve: drafts of the last reply: 41 rounds; from the conversation 11 of 12 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.1 15.3 22.3 25.6 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16281 = 16211 reused + 70 read in 163 ms (429.6 tok/s), 200 generated in 2006 ms (99.7 tok/s), 165 windows, drafts 34 of 47, length
+m5n_server: request: prompt 16281 tokens (16211 reused, 70 read in 0.2 s), tokenize 51 ms, 200 written in 2.0 s (99.7 tok/s), 0 tool calls, length
+m5n serve: back to position 16211 (asked 16280), 11 snapshots kept
+m5n serve: drafts of the last reply: 164 rounds; from the conversation 34 of 47 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.2 15.1 22.3 24.6 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16281 = 16211 reused + 70 read in 214 ms (327.7 tok/s), 54 generated in 535 ms (100.9 tok/s), 42 windows, drafts 11 of 14, stop
+m5n_server: request: prompt 16281 tokens (16211 reused, 70 read in 0.2 s), tokenize 28 ms, 54 written in 0.5 s (100.9 tok/s), 0 tool calls, stop
+m5n serve: back to position 0 (asked 29), 0 snapshots kept
+m5n serve: drafts of the last reply: 42 rounds; from the conversation 11 of 13 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.1 15.1 22.3 24.9 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 20480 -> 8192 positions, 7641 expert slots (0 halves moved) in 0.5 ms
+q4e serve: prompt 5769 = 0 reused + 5769 read in 4691 ms (1229.9 tok/s), 29 generated in 417 ms (69.5 tok/s), 25 windows, drafts 3 of 7, stop
+m5n_server: request: prompt 5769 tokens (0 reused, 5769 read in 4.7 s), tokenize 18 ms, 29 written in 0.4 s (69.5 tok/s), 1 tool calls, stop
+m5n serve: back to position 5769 (asked 5769), 2 snapshots kept
+m5n serve: drafts of the last reply: 25 rounds; from the conversation 3 of 7 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.0 17.0 22.3 24.9 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 8192 -> 12288 positions, 7614 expert slots (27 halves moved) in 1.0 ms
+q4e serve: prompt 7821 = 5769 reused + 2052 read in 2020 ms (1016.1 tok/s), 203 generated in 2393 ms (84.8 tok/s), 197 windows, drafts 5 of 15, stop
+m5n_server: request: prompt 7821 tokens (5769 reused, 2052 read in 2.0 s), tokenize 26 ms, 203 written in 2.4 s (84.8 tok/s), 0 tool calls, stop
+m5n serve: back to position 7821 (asked 7821), 3 snapshots kept
+m5n serve: drafts of the last reply: 197 rounds; from the conversation 5 of 15 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.5 17.7 22.3 24.8 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 7873 = 7821 reused + 52 read in 216 ms (240.4 tok/s), 107 generated in 1166 ms (91.7 tok/s), 102 windows, drafts 4 of 9, stop
+m5n_server: request: prompt 7873 tokens (7821 reused, 52 read in 0.2 s), tokenize 27 ms, 107 written in 1.2 s (91.7 tok/s), 1 tool calls, stop
+m5n serve: back to position 7873 (asked 7873), 4 snapshots kept
+m5n serve: drafts of the last reply: 102 rounds; from the conversation 4 of 9 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.0 17.7 22.3 26.1 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9920 = 7873 reused + 2047 read in 2218 ms (923.1 tok/s), 116 generated in 1411 ms (82.2 tok/s), 104 windows, drafts 11 of 19, stop
+m5n_server: request: prompt 9920 tokens (7873 reused, 2047 read in 2.2 s), tokenize 31 ms, 116 written in 1.4 s (82.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 9920 (asked 9920), 6 snapshots kept
+m5n serve: drafts of the last reply: 104 rounds; from the conversation 11 of 19 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.3 17.2 22.3 26.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9961 = 9920 reused + 41 read in 203 ms (201.8 tok/s), 69 generated in 753 ms (91.6 tok/s), 61 windows, drafts 7 of 11, stop
+m5n_server: request: prompt 9961 tokens (9920 reused, 41 read in 0.2 s), tokenize 20 ms, 69 written in 0.8 s (91.6 tok/s), 1 tool calls, stop
+m5n serve: back to position 9961 (asked 9961), 7 snapshots kept
+m5n serve: drafts of the last reply: 61 rounds; from the conversation 7 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.6 16.9 22.3 26.6 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 12288 -> 16384 positions, 7588 expert slots (26 halves moved) in 0.9 ms
+q4e serve: prompt 12002 = 9961 reused + 2041 read in 1825 ms (1118.1 tok/s), 179 generated in 2112 ms (84.8 tok/s), 168 windows, drafts 10 of 22, stop
+m5n_server: request: prompt 12002 tokens (9961 reused, 2041 read in 1.8 s), tokenize 37 ms, 179 written in 2.1 s (84.8 tok/s), 0 tool calls, stop
+m5n serve: back to position 12002 (asked 12002), 8 snapshots kept
+m5n serve: drafts of the last reply: 168 rounds; from the conversation 10 of 22 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.3 16.5 22.3 26.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 12063 = 12002 reused + 61 read in 239 ms (255.2 tok/s), 99 generated in 1089 ms (90.9 tok/s), 92 windows, drafts 6 of 9, stop
+m5n_server: request: prompt 12063 tokens (12002 reused, 61 read in 0.2 s), tokenize 39 ms, 99 written in 1.1 s (90.9 tok/s), 1 tool calls, stop
+m5n serve: back to position 12063 (asked 12063), 9 snapshots kept
+m5n serve: drafts of the last reply: 92 rounds; from the conversation 6 of 9 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.5 16.6 22.3 27.0 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14111 = 12063 reused + 2048 read in 2206 ms (928.3 tok/s), 118 generated in 1458 ms (80.9 tok/s), 100 windows, drafts 17 of 46, stop
+m5n_server: request: prompt 14111 tokens (12063 reused, 2048 read in 2.2 s), tokenize 29 ms, 118 written in 1.5 s (80.9 tok/s), 0 tool calls, stop
+m5n serve: back to position 14111 (asked 14111), 11 snapshots kept
+m5n serve: drafts of the last reply: 100 rounds; from the conversation 17 of 46 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.4 15.1 22.0 27.3 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14163 = 14111 reused + 52 read in 204 ms (254.7 tok/s), 93 generated in 1083 ms (85.8 tok/s), 82 windows, drafts 10 of 20, stop
+m5n_server: request: prompt 14163 tokens (14111 reused, 52 read in 0.2 s), tokenize 28 ms, 93 written in 1.1 s (85.8 tok/s), 1 tool calls, stop
+m5n serve: back to position 14163 (asked 14163), 12 snapshots kept
+m5n serve: drafts of the last reply: 82 rounds; from the conversation 10 of 20 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.9 16.2 22.1 27.3 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 16384 -> 20480 positions, 7566 expert slots (22 halves moved) in 0.9 ms
+q4e serve: prompt 16203 = 14163 reused + 2040 read in 1817 ms (1122.9 tok/s), 104 generated in 1316 ms (79.0 tok/s), 91 windows, drafts 12 of 26, stop
+m5n_server: request: prompt 16203 tokens (14163 reused, 2040 read in 1.8 s), tokenize 56 ms, 104 written in 1.3 s (79.0 tok/s), 0 tool calls, stop
+m5n serve: back to position 16203 (asked 16203), 12 snapshots kept
+m5n serve: drafts of the last reply: 91 rounds; from the conversation 12 of 26 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.9 16.4 22.1 27.3 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16246 = 16203 reused + 43 read in 231 ms (186.3 tok/s), 54 generated in 549 ms (98.3 tok/s), 42 windows, drafts 11 of 17, stop
+m5n_server: request: prompt 16246 tokens (16203 reused, 43 read in 0.2 s), tokenize 51 ms, 54 written in 0.5 s (98.3 tok/s), 0 tool calls, stop
+m5n serve: back to position 16203 (asked 16245), 11 snapshots kept
+m5n serve: drafts of the last reply: 42 rounds; from the conversation 10 of 16 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.3 16.0 22.2 27.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16246 = 16203 reused + 43 read in 147 ms (293.2 tok/s), 54 generated in 491 ms (110.0 tok/s), 42 windows, drafts 11 of 15, stop
+m5n_server: request: prompt 16246 tokens (16203 reused, 43 read in 0.1 s), tokenize 28 ms, 54 written in 0.5 s (110.0 tok/s), 0 tool calls, stop
+m5n serve: back to position 16203 (asked 16245), 11 snapshots kept
+m5n serve: drafts of the last reply: 42 rounds; from the conversation 10 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.4 15.6 22.0 26.9 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16246 = 16203 reused + 43 read in 148 ms (291.3 tok/s), 119 generated in 1190 ms (100.0 tok/s), 104 windows, drafts 14 of 21, stop
+m5n_server: request: prompt 16246 tokens (16203 reused, 43 read in 0.1 s), tokenize 32 ms, 119 written in 1.2 s (100.0 tok/s), 0 tool calls, stop
+m5n serve: back to position 16203 (asked 16245), 11 snapshots kept
+m5n serve: drafts of the last reply: 104 rounds; from the conversation 13 of 20 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.5 15.2 21.7 26.1 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16246 = 16203 reused + 43 read in 147 ms (291.9 tok/s), 53 generated in 483 ms (109.7 tok/s), 41 windows, drafts 11 of 16, stop
+m5n_server: request: prompt 16246 tokens (16203 reused, 43 read in 0.1 s), tokenize 28 ms, 53 written in 0.5 s (109.7 tok/s), 0 tool calls, stop
+m5n serve: back to position 16203 (asked 16245), 11 snapshots kept
+m5n serve: drafts of the last reply: 41 rounds; from the conversation 10 of 15 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.2 15.0 21.7 25.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16246 = 16203 reused + 43 read in 147 ms (292.6 tok/s), 72 generated in 671 ms (107.3 tok/s), 59 windows, drafts 12 of 15, stop
+m5n_server: request: prompt 16246 tokens (16203 reused, 43 read in 0.1 s), tokenize 57 ms, 72 written in 0.7 s (107.3 tok/s), 0 tool calls, stop
+m5n serve: back to position 0 (asked 29), 0 snapshots kept
+m5n serve: drafts of the last reply: 59 rounds; from the conversation 11 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 10.3 14.8 21.7 24.8 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 20480 -> 8192 positions, 7641 expert slots (0 halves moved) in 0.5 ms
+q4e serve: prompt 5756 = 0 reused + 5756 read in 4693 ms (1226.5 tok/s), 29 generated in 419 ms (69.1 tok/s), 25 windows, drafts 3 of 7, stop
+m5n_server: request: prompt 5756 tokens (0 reused, 5756 read in 4.7 s), tokenize 10 ms, 29 written in 0.4 s (69.1 tok/s), 1 tool calls, stop
+m5n serve: back to position 5756 (asked 5756), 2 snapshots kept
+m5n serve: drafts of the last reply: 25 rounds; from the conversation 3 of 7 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.8 16.8 21.7 24.8 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 8192 -> 12288 positions, 7614 expert slots (27 halves moved) in 0.9 ms
+q4e serve: prompt 7814 = 5756 reused + 2058 read in 2045 ms (1006.2 tok/s), 123 generated in 1497 ms (82.2 tok/s), 108 windows, drafts 14 of 28, stop
+m5n_server: request: prompt 7814 tokens (5756 reused, 2058 read in 2.0 s), tokenize 27 ms, 123 written in 1.5 s (82.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 7814 (asked 7814), 3 snapshots kept
+m5n serve: drafts of the last reply: 108 rounds; from the conversation 14 of 28 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.6 16.7 21.7 24.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 7855 = 7814 reused + 41 read in 199 ms (205.5 tok/s), 117 generated in 1301 ms (89.9 tok/s), 105 windows, drafts 11 of 20, stop
+m5n_server: request: prompt 7855 tokens (7814 reused, 41 read in 0.2 s), tokenize 13 ms, 117 written in 1.3 s (89.9 tok/s), 1 tool calls, stop
+m5n serve: back to position 7855 (asked 7855), 4 snapshots kept
+m5n serve: drafts of the last reply: 105 rounds; from the conversation 11 of 20 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.6 16.5 21.7 25.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9897 = 7855 reused + 2042 read in 2267 ms (900.8 tok/s), 162 generated in 1939 ms (83.6 tok/s), 143 windows, drafts 18 of 46, stop
+m5n_server: request: prompt 9897 tokens (7855 reused, 2042 read in 2.3 s), tokenize 17 ms, 162 written in 1.9 s (83.6 tok/s), 0 tool calls, stop
+m5n serve: back to position 9897 (asked 9897), 6 snapshots kept
+m5n serve: drafts of the last reply: 143 rounds; from the conversation 18 of 46 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.1 16.0 21.4 25.1 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9943 = 9897 reused + 46 read in 205 ms (224.2 tok/s), 69 generated in 762 ms (90.6 tok/s), 61 windows, drafts 7 of 9, stop
+m5n_server: request: prompt 9943 tokens (9897 reused, 46 read in 0.2 s), tokenize 17 ms, 69 written in 0.8 s (90.6 tok/s), 1 tool calls, stop
+m5n serve: back to position 9943 (asked 9943), 7 snapshots kept
+m5n serve: drafts of the last reply: 61 rounds; from the conversation 7 of 9 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.8 16.0 21.4 25.3 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 12288 -> 16384 positions, 7588 expert slots (26 halves moved) in 1.0 ms
+q4e serve: prompt 11989 = 9943 reused + 2046 read in 1888 ms (1083.7 tok/s), 120 generated in 1564 ms (76.7 tok/s), 105 windows, drafts 14 of 36, stop
+m5n_server: request: prompt 11989 tokens (9943 reused, 2046 read in 1.9 s), tokenize 18 ms, 120 written in 1.6 s (76.7 tok/s), 0 tool calls, stop
+m5n serve: back to position 11989 (asked 11989), 8 snapshots kept
+m5n serve: drafts of the last reply: 105 rounds; from the conversation 14 of 36 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.1 17.2 21.1 25.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 12030 = 11989 reused + 41 read in 201 ms (204.2 tok/s), 85 generated in 953 ms (89.2 tok/s), 77 windows, drafts 7 of 10, stop
+m5n_server: request: prompt 12030 tokens (11989 reused, 41 read in 0.2 s), tokenize 38 ms, 85 written in 1.0 s (89.2 tok/s), 1 tool calls, stop
+m5n serve: back to position 12030 (asked 12030), 9 snapshots kept
+m5n serve: drafts of the last reply: 77 rounds; from the conversation 7 of 10 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.6 16.9 22.1 25.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14073 = 12030 reused + 2043 read in 2260 ms (903.9 tok/s), 49 generated in 675 ms (72.6 tok/s), 37 windows, drafts 11 of 18, stop
+m5n_server: request: prompt 14073 tokens (12030 reused, 2043 read in 2.3 s), tokenize 23 ms, 49 written in 0.7 s (72.6 tok/s), 0 tool calls, stop
+m5n serve: back to position 14073 (asked 14073), 11 snapshots kept
+m5n serve: drafts of the last reply: 37 rounds; from the conversation 11 of 18 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.5 18.6 22.8 26.5 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14114 = 14073 reused + 41 read in 205 ms (199.5 tok/s), 85 generated in 1031 ms (82.4 tok/s), 77 windows, drafts 7 of 12, stop
+m5n_server: request: prompt 14114 tokens (14073 reused, 41 read in 0.2 s), tokenize 49 ms, 85 written in 1.0 s (82.4 tok/s), 1 tool calls, stop
+m5n serve: back to position 14114 (asked 14114), 12 snapshots kept
+m5n serve: drafts of the last reply: 77 rounds; from the conversation 7 of 12 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.3 18.3 22.8 27.4 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 16384 -> 20480 positions, 7566 expert slots (22 halves moved) in 0.9 ms
+q4e serve: prompt 16164 = 14114 reused + 2050 read in 2112 ms (970.5 tok/s), 153 generated in 1884 ms (81.2 tok/s), 141 windows, drafts 11 of 29, stop
+m5n_server: request: prompt 16164 tokens (14114 reused, 2050 read in 2.1 s), tokenize 31 ms, 153 written in 1.9 s (81.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 16164 (asked 16164), 12 snapshots kept
+m5n serve: drafts of the last reply: 141 rounds; from the conversation 11 of 29 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.3 17.0 22.5 27.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16224 = 16164 reused + 60 read in 269 ms (223.3 tok/s), 54 generated in 577 ms (93.6 tok/s), 42 windows, drafts 11 of 15, stop
+m5n_server: request: prompt 16224 tokens (16164 reused, 60 read in 0.3 s), tokenize 53 ms, 54 written in 0.6 s (93.6 tok/s), 0 tool calls, stop
+m5n serve: back to position 16164 (asked 16223), 11 snapshots kept
+m5n serve: drafts of the last reply: 42 rounds; from the conversation 10 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.7 16.7 22.7 27.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16224 = 16164 reused + 60 read in 164 ms (365.6 tok/s), 79 generated in 879 ms (89.9 tok/s), 67 windows, drafts 11 of 15, stop
+m5n_server: request: prompt 16224 tokens (16164 reused, 60 read in 0.2 s), tokenize 51 ms, 79 written in 0.9 s (89.9 tok/s), 0 tool calls, stop
+m5n serve: back to position 16164 (asked 16223), 11 snapshots kept
+m5n serve: drafts of the last reply: 67 rounds; from the conversation 10 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.3 16.6 22.5 27.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16224 = 16164 reused + 60 read in 175 ms (343.4 tok/s), 69 generated in 778 ms (88.7 tok/s), 57 windows, drafts 11 of 14, stop
+m5n_server: request: prompt 16224 tokens (16164 reused, 60 read in 0.2 s), tokenize 31 ms, 69 written in 0.8 s (88.7 tok/s), 0 tool calls, stop
+m5n serve: back to position 16164 (asked 16223), 11 snapshots kept
+m5n serve: drafts of the last reply: 57 rounds; from the conversation 10 of 13 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.6 16.8 22.4 27.3 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16224 = 16164 reused + 60 read in 173 ms (346.1 tok/s), 79 generated in 905 ms (87.3 tok/s), 64 windows, drafts 14 of 22, stop
+m5n_server: request: prompt 16224 tokens (16164 reused, 60 read in 0.2 s), tokenize 57 ms, 79 written in 0.9 s (87.3 tok/s), 0 tool calls, stop
+m5n serve: back to position 16164 (asked 16223), 11 snapshots kept
+m5n serve: drafts of the last reply: 64 rounds; from the conversation 13 of 21 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.5 17.2 22.3 27.1 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16224 = 16164 reused + 60 read in 176 ms (340.8 tok/s), 54 generated in 576 ms (93.7 tok/s), 42 windows, drafts 11 of 13, stop
+m5n_server: request: prompt 16224 tokens (16164 reused, 60 read in 0.2 s), tokenize 51 ms, 54 written in 0.6 s (93.7 tok/s), 0 tool calls, stop
+m5n serve: back to position 0 (asked 29), 0 snapshots kept
+m5n serve: drafts of the last reply: 42 rounds; from the conversation 10 of 12 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.2 17.3 22.2 27.1 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 20480 -> 8192 positions, 7641 expert slots (0 halves moved) in 0.5 ms
+q4e serve: prompt 5756 = 0 reused + 5756 read in 6857 ms (839.5 tok/s), 29 generated in 453 ms (64.0 tok/s), 25 windows, drafts 3 of 8, stop
+m5n_server: request: prompt 5756 tokens (0 reused, 5756 read in 6.9 s), tokenize 18 ms, 29 written in 0.5 s (64.0 tok/s), 1 tool calls, stop
+m5n serve: back to position 5756 (asked 5756), 2 snapshots kept
+m5n serve: drafts of the last reply: 25 rounds; from the conversation 3 of 8 stood, from the MTP head 0 of 0; a window of 1-4 tokens 14.1 18.7 22.5 27.1 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 8192 -> 12288 positions, 7614 expert slots (27 halves moved) in 1.0 ms
+q4e serve: prompt 7810 = 5756 reused + 2054 read in 2501 ms (821.2 tok/s), 110 generated in 1535 ms (71.7 tok/s), 107 windows, drafts 2 of 12, stop
+m5n_server: request: prompt 7810 tokens (5756 reused, 2054 read in 2.5 s), tokenize 27 ms, 110 written in 1.5 s (71.7 tok/s), 0 tool calls, stop
+m5n serve: back to position 7810 (asked 7810), 3 snapshots kept
+m5n serve: drafts of the last reply: 107 rounds; from the conversation 2 of 10 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.7 18.7 22.5 27.1 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 7851 = 7810 reused + 41 read in 205 ms (199.9 tok/s), 114 generated in 1395 ms (81.7 tok/s), 104 windows, drafts 9 of 14, stop
+m5n_server: request: prompt 7851 tokens (7810 reused, 41 read in 0.2 s), tokenize 27 ms, 114 written in 1.4 s (81.7 tok/s), 1 tool calls, stop
+m5n serve: back to position 7851 (asked 7851), 4 snapshots kept
+m5n serve: drafts of the last reply: 104 rounds; from the conversation 9 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.7 18.4 23.5 27.1 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9894 = 7851 reused + 2043 read in 2925 ms (698.5 tok/s), 166 generated in 2125 ms (78.1 tok/s), 143 windows, drafts 22 of 41, stop
+m5n_server: request: prompt 9894 tokens (7851 reused, 2043 read in 2.9 s), tokenize 21 ms, 166 written in 2.1 s (78.1 tok/s), 0 tool calls, stop
+m5n serve: back to position 9894 (asked 9894), 6 snapshots kept
+m5n serve: drafts of the last reply: 143 rounds; from the conversation 22 of 41 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.6 18.3 22.8 27.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9942 = 9894 reused + 48 read in 213 ms (225.2 tok/s), 73 generated in 887 ms (82.3 tok/s), 65 windows, drafts 7 of 10, stop
+m5n_server: request: prompt 9942 tokens (9894 reused, 48 read in 0.2 s), tokenize 42 ms, 73 written in 0.9 s (82.3 tok/s), 1 tool calls, stop
+m5n serve: back to position 9942 (asked 9942), 7 snapshots kept
+m5n serve: drafts of the last reply: 65 rounds; from the conversation 7 of 10 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.0 18.2 23.4 27.2 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 12288 -> 16384 positions, 7588 expert slots (26 halves moved) in 1.0 ms
+q4e serve: prompt 11983 = 9942 reused + 2041 read in 2524 ms (808.8 tok/s), 159 generated in 2116 ms (75.1 tok/s), 145 windows, drafts 13 of 32, stop
+m5n_server: request: prompt 11983 tokens (9942 reused, 2041 read in 2.5 s), tokenize 42 ms, 159 written in 2.1 s (75.1 tok/s), 0 tool calls, stop
+m5n serve: back to position 11983 (asked 11983), 8 snapshots kept
+m5n serve: drafts of the last reply: 145 rounds; from the conversation 13 of 32 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.6 18.1 23.1 27.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 12039 = 11983 reused + 56 read in 230 ms (243.1 tok/s), 96 generated in 1203 ms (79.8 tok/s), 88 windows, drafts 7 of 11, stop
+m5n_server: request: prompt 12039 tokens (11983 reused, 56 read in 0.2 s), tokenize 21 ms, 96 written in 1.2 s (79.8 tok/s), 1 tool calls, stop
+m5n serve: back to position 12039 (asked 12039), 9 snapshots kept
+m5n serve: drafts of the last reply: 88 rounds; from the conversation 7 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.1 18.1 23.7 27.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14083 = 12039 reused + 2044 read in 2879 ms (709.9 tok/s), 134 generated in 1801 ms (74.4 tok/s), 120 windows, drafts 13 of 30, stop
+m5n_server: request: prompt 14083 tokens (12039 reused, 2044 read in 2.9 s), tokenize 23 ms, 134 written in 1.8 s (74.4 tok/s), 0 tool calls, stop
+m5n serve: back to position 14083 (asked 14083), 11 snapshots kept
+m5n serve: drafts of the last reply: 120 rounds; from the conversation 13 of 30 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.9 18.3 23.5 27.8 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14136 = 14083 reused + 53 read in 236 ms (224.5 tok/s), 98 generated in 1210 ms (81.0 tok/s), 90 windows, drafts 7 of 11, stop
+m5n_server: request: prompt 14136 tokens (14083 reused, 53 read in 0.2 s), tokenize 49 ms, 98 written in 1.2 s (81.0 tok/s), 1 tool calls, stop
+m5n serve: back to position 14136 (asked 14136), 12 snapshots kept
+m5n serve: drafts of the last reply: 90 rounds; from the conversation 7 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.9 18.2 23.5 28.2 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 16384 -> 20480 positions, 7566 expert slots (22 halves moved) in 0.9 ms
+q4e serve: prompt 16171 = 14136 reused + 2035 read in 2540 ms (801.1 tok/s), 135 generated in 1777 ms (76.0 tok/s), 115 windows, drafts 19 of 40, stop
+m5n_server: request: prompt 16171 tokens (14136 reused, 2035 read in 2.5 s), tokenize 56 ms, 135 written in 1.8 s (76.0 tok/s), 0 tool calls, stop
+m5n serve: back to position 16171 (asked 16171), 12 snapshots kept
+m5n serve: drafts of the last reply: 115 rounds; from the conversation 19 of 39 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.9 17.5 23.4 28.0 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16229 = 16171 reused + 58 read in 269 ms (215.3 tok/s), 105 generated in 1253 ms (83.8 tok/s), 95 windows, drafts 9 of 14, stop
+m5n_server: request: prompt 16229 tokens (16171 reused, 58 read in 0.3 s), tokenize 52 ms, 105 written in 1.3 s (83.8 tok/s), 0 tool calls, stop
+m5n serve: back to position 16171 (asked 16228), 11 snapshots kept
+m5n serve: drafts of the last reply: 95 rounds; from the conversation 8 of 13 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.3 17.4 23.3 28.5 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16229 = 16171 reused + 58 read in 174 ms (333.7 tok/s), 91 generated in 1067 ms (85.2 tok/s), 81 windows, drafts 9 of 13, stop
+m5n_server: request: prompt 16229 tokens (16171 reused, 58 read in 0.2 s), tokenize 51 ms, 91 written in 1.1 s (85.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 16171 (asked 16228), 11 snapshots kept
+m5n serve: drafts of the last reply: 81 rounds; from the conversation 8 of 12 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.4 17.6 23.3 28.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16229 = 16171 reused + 58 read in 176 ms (329.0 tok/s), 50 generated in 548 ms (91.2 tok/s), 40 windows, drafts 9 of 12, stop
+m5n_server: request: prompt 16229 tokens (16171 reused, 58 read in 0.2 s), tokenize 56 ms, 50 written in 0.5 s (91.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 16171 (asked 16228), 11 snapshots kept
+m5n serve: drafts of the last reply: 40 rounds; from the conversation 8 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.1 17.6 23.2 28.3 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16229 = 16171 reused + 58 read in 176 ms (329.4 tok/s), 200 generated in 2433 ms (82.2 tok/s), 180 windows, drafts 19 of 30, length
+m5n_server: request: prompt 16229 tokens (16171 reused, 58 read in 0.2 s), tokenize 28 ms, 200 written in 2.4 s (82.2 tok/s), 0 tool calls, length
+m5n serve: back to position 16171 (asked 16228), 11 snapshots kept
+m5n serve: drafts of the last reply: 179 rounds; from the conversation 19 of 30 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.7 17.7 23.0 28.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16229 = 16171 reused + 58 read in 191 ms (304.4 tok/s), 89 generated in 1048 ms (85.0 tok/s), 77 windows, drafts 11 of 15, stop
+m5n_server: request: prompt 16229 tokens (16171 reused, 58 read in 0.2 s), tokenize 52 ms, 89 written in 1.0 s (85.0 tok/s), 0 tool calls, stop
+m5n serve: back to position 0 (asked 32), 0 snapshots kept
+m5n serve: drafts of the last reply: 77 rounds; from the conversation 10 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.7 17.8 23.0 28.2 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 20480 -> 8192 positions, 7641 expert slots (0 halves moved) in 0.5 ms
+q4e serve: prompt 5764 = 0 reused + 5764 read in 6936 ms (831.0 tok/s), 29 generated in 442 ms (65.7 tok/s), 25 windows, drafts 3 of 7, stop
+m5n_server: request: prompt 5764 tokens (0 reused, 5764 read in 6.9 s), tokenize 18 ms, 29 written in 0.4 s (65.7 tok/s), 1 tool calls, stop
+m5n serve: back to position 5764 (asked 5764), 2 snapshots kept
+m5n serve: drafts of the last reply: 25 rounds; from the conversation 3 of 7 stood, from the MTP head 0 of 0; a window of 1-4 tokens 14.2 19.1 23.0 28.2 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 8192 -> 12288 positions, 7614 expert slots (27 halves moved) in 0.9 ms
+q4e serve: prompt 7824 = 5764 reused + 2060 read in 2525 ms (816.0 tok/s), 120 generated in 1619 ms (74.1 tok/s), 112 windows, drafts 7 of 17, stop
+m5n_server: request: prompt 7824 tokens (5764 reused, 2060 read in 2.5 s), tokenize 11 ms, 120 written in 1.6 s (74.1 tok/s), 0 tool calls, stop
+m5n serve: back to position 7824 (asked 7824), 3 snapshots kept
+m5n serve: drafts of the last reply: 112 rounds; from the conversation 7 of 17 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.7 19.4 22.8 28.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 7865 = 7824 reused + 41 read in 193 ms (212.6 tok/s), 115 generated in 1423 ms (80.8 tok/s), 105 windows, drafts 9 of 13, stop
+m5n_server: request: prompt 7865 tokens (7824 reused, 41 read in 0.2 s), tokenize 27 ms, 115 written in 1.4 s (80.8 tok/s), 1 tool calls, stop
+m5n serve: back to position 7865 (asked 7865), 4 snapshots kept
+m5n serve: drafts of the last reply: 105 rounds; from the conversation 9 of 13 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.1 18.8 23.5 28.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9914 = 7865 reused + 2049 read in 2922 ms (701.1 tok/s), 87 generated in 1206 ms (72.2 tok/s), 77 windows, drafts 9 of 18, stop
+m5n_server: request: prompt 9914 tokens (7865 reused, 2049 read in 2.9 s), tokenize 21 ms, 87 written in 1.2 s (72.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 9914 (asked 9914), 6 snapshots kept
+m5n serve: drafts of the last reply: 77 rounds; from the conversation 9 of 18 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.2 19.3 23.8 28.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9966 = 9914 reused + 52 read in 218 ms (238.5 tok/s), 69 generated in 840 ms (82.2 tok/s), 61 windows, drafts 7 of 10, stop
+m5n_server: request: prompt 9966 tokens (9914 reused, 52 read in 0.2 s), tokenize 16 ms, 69 written in 0.8 s (82.2 tok/s), 1 tool calls, stop
+m5n serve: back to position 9966 (asked 9966), 7 snapshots kept
+m5n serve: drafts of the last reply: 61 rounds; from the conversation 7 of 10 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.0 18.9 24.2 28.2 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 12288 -> 16384 positions, 7588 expert slots (26 halves moved) in 0.9 ms
+q4e serve: prompt 12008 = 9966 reused + 2042 read in 2521 ms (809.9 tok/s), 137 generated in 1672 ms (81.9 tok/s), 109 windows, drafts 27 of 37, stop
+m5n_server: request: prompt 12008 tokens (9966 reused, 2042 read in 2.5 s), tokenize 26 ms, 137 written in 1.7 s (81.9 tok/s), 0 tool calls, stop
+m5n serve: back to position 12008 (asked 12008), 8 snapshots kept
+m5n serve: drafts of the last reply: 109 rounds; from the conversation 27 of 37 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.9 18.5 24.0 27.5 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 12049 = 12008 reused + 41 read in 201 ms (204.2 tok/s), 115 generated in 1408 ms (81.7 tok/s), 106 windows, drafts 8 of 11, stop
+m5n_server: request: prompt 12049 tokens (12008 reused, 41 read in 0.2 s), tokenize 42 ms, 115 written in 1.4 s (81.7 tok/s), 1 tool calls, stop
+m5n serve: back to position 12049 (asked 12049), 9 snapshots kept
+m5n serve: drafts of the last reply: 106 rounds; from the conversation 8 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.8 18.6 24.0 28.0 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14095 = 12049 reused + 2046 read in 2904 ms (704.5 tok/s), 214 generated in 2633 ms (81.3 tok/s), 184 windows, drafts 29 of 46, stop
+m5n_server: request: prompt 14095 tokens (12049 reused, 2046 read in 2.9 s), tokenize 20 ms, 214 written in 2.6 s (81.3 tok/s), 0 tool calls, stop
+m5n serve: back to position 14095 (asked 14095), 11 snapshots kept
+m5n serve: drafts of the last reply: 184 rounds; from the conversation 29 of 46 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.5 17.6 23.7 27.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14162 = 14095 reused + 67 read in 237 ms (282.4 tok/s), 101 generated in 1289 ms (78.4 tok/s), 93 windows, drafts 7 of 11, stop
+m5n_server: request: prompt 14162 tokens (14095 reused, 67 read in 0.2 s), tokenize 49 ms, 101 written in 1.3 s (78.4 tok/s), 1 tool calls, stop
+m5n serve: back to position 14162 (asked 14162), 12 snapshots kept
+m5n serve: drafts of the last reply: 93 rounds; from the conversation 7 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.1 18.0 23.7 28.2 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 16384 -> 20480 positions, 7566 expert slots (22 halves moved) in 1.0 ms
+q4e serve: prompt 16199 = 14162 reused + 2037 read in 3396 ms (599.8 tok/s), 118 generated in 1509 ms (78.2 tok/s), 101 windows, drafts 16 of 31, stop
+m5n_server: request: prompt 16199 tokens (14162 reused, 2037 read in 3.4 s), tokenize 51 ms, 118 written in 1.5 s (78.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 16199 (asked 16199), 12 snapshots kept
+m5n serve: drafts of the last reply: 101 rounds; from the conversation 16 of 30 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.4 17.3 23.5 27.8 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16256 = 16199 reused + 57 read in 254 ms (224.1 tok/s), 54 generated in 568 ms (95.0 tok/s), 42 windows, drafts 11 of 13, stop
+m5n_server: request: prompt 16256 tokens (16199 reused, 57 read in 0.3 s), tokenize 52 ms, 54 written in 0.6 s (95.0 tok/s), 0 tool calls, stop
+m5n serve: back to position 16199 (asked 16255), 11 snapshots kept
+m5n serve: drafts of the last reply: 42 rounds; from the conversation 11 of 12 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.7 16.9 23.7 28.5 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16256 = 16199 reused + 57 read in 164 ms (348.6 tok/s), 54 generated in 607 ms (88.9 tok/s), 43 windows, drafts 10 of 13, stop
+m5n_server: request: prompt 16256 tokens (16199 reused, 57 read in 0.2 s), tokenize 52 ms, 54 written in 0.6 s (88.9 tok/s), 0 tool calls, stop
+m5n serve: back to position 16199 (asked 16255), 11 snapshots kept
+m5n serve: drafts of the last reply: 43 rounds; from the conversation 10 of 12 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.9 17.2 23.7 28.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16256 = 16199 reused + 57 read in 187 ms (304.2 tok/s), 52 generated in 631 ms (82.4 tok/s), 39 windows, drafts 12 of 18, stop
+m5n_server: request: prompt 16256 tokens (16199 reused, 57 read in 0.2 s), tokenize 23 ms, 52 written in 0.6 s (82.4 tok/s), 0 tool calls, stop
+m5n serve: back to position 16199 (asked 16255), 11 snapshots kept
+m5n serve: drafts of the last reply: 39 rounds; from the conversation 11 of 17 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.4 17.9 23.8 28.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16256 = 16199 reused + 57 read in 182 ms (312.7 tok/s), 54 generated in 686 ms (78.8 tok/s), 41 windows, drafts 12 of 20, stop
+m5n_server: request: prompt 16256 tokens (16199 reused, 57 read in 0.2 s), tokenize 51 ms, 54 written in 0.7 s (78.8 tok/s), 0 tool calls, stop
+m5n serve: back to position 16199 (asked 16255), 11 snapshots kept
+m5n serve: drafts of the last reply: 41 rounds; from the conversation 11 of 19 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.8 18.7 23.9 28.6 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16256 = 16199 reused + 57 read in 181 ms (314.1 tok/s), 71 generated in 939 ms (75.6 tok/s), 58 windows, drafts 12 of 23, stop
+m5n_server: request: prompt 16256 tokens (16199 reused, 57 read in 0.2 s), tokenize 29 ms, 71 written in 0.9 s (75.6 tok/s), 0 tool calls, stop
+m5n serve: back to position 0 (asked 29), 0 snapshots kept
+m5n serve: drafts of the last reply: 58 rounds; from the conversation 11 of 22 stood, from the MTP head 0 of 0; a window of 1-4 tokens 14.1 19.1 24.0 28.8 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 20480 -> 8192 positions, 7641 expert slots (0 halves moved) in 0.5 ms
+q4e serve: prompt 5754 = 0 reused + 5754 read in 6923 ms (831.2 tok/s), 29 generated in 445 ms (65.2 tok/s), 25 windows, drafts 3 of 8, stop
+m5n_server: request: prompt 5754 tokens (0 reused, 5754 read in 6.9 s), tokenize 8 ms, 29 written in 0.4 s (65.2 tok/s), 1 tool calls, stop
+m5n serve: back to position 5754 (asked 5754), 2 snapshots kept
+m5n serve: drafts of the last reply: 25 rounds; from the conversation 3 of 8 stood, from the MTP head 0 of 0; a window of 1-4 tokens 14.6 19.6 24.8 28.8 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 8192 -> 12288 positions, 7614 expert slots (27 halves moved) in 0.9 ms
+q4e serve: prompt 7812 = 5754 reused + 2058 read in 2312 ms (890.0 tok/s), 156 generated in 1981 ms (78.8 tok/s), 148 windows, drafts 7 of 17, stop
+m5n_server: request: prompt 7812 tokens (5754 reused, 2058 read in 2.3 s), tokenize 26 ms, 156 written in 2.0 s (78.8 tok/s), 0 tool calls, stop
+m5n serve: back to position 7812 (asked 7812), 3 snapshots kept
+m5n serve: drafts of the last reply: 148 rounds; from the conversation 7 of 17 stood, from the MTP head 0 of 0; a window of 1-4 tokens 11.3 19.2 24.6 28.5 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 7864 = 7812 reused + 52 read in 228 ms (228.0 tok/s), 106 generated in 1552 ms (68.3 tok/s), 98 windows, drafts 7 of 19, stop
+m5n_server: request: prompt 7864 tokens (7812 reused, 52 read in 0.2 s), tokenize 12 ms, 106 written in 1.6 s (68.3 tok/s), 1 tool calls, stop
+m5n serve: back to position 7864 (asked 7864), 4 snapshots kept
+m5n serve: drafts of the last reply: 98 rounds; from the conversation 7 of 19 stood, from the MTP head 0 of 0; a window of 1-4 tokens 14.8 20.1 24.6 29.5 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9907 = 7864 reused + 2043 read in 3830 ms (533.4 tok/s), 104 generated in 1325 ms (78.5 tok/s), 92 windows, drafts 11 of 17, stop
+m5n_server: request: prompt 9907 tokens (7864 reused, 2043 read in 3.8 s), tokenize 31 ms, 104 written in 1.3 s (78.5 tok/s), 0 tool calls, stop
+m5n serve: back to position 9907 (asked 9907), 6 snapshots kept
+m5n serve: drafts of the last reply: 92 rounds; from the conversation 11 of 17 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.6 19.5 25.0 29.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9948 = 9907 reused + 41 read in 206 ms (199.3 tok/s), 66 generated in 988 ms (66.8 tok/s), 58 windows, drafts 7 of 13, stop
+m5n_server: request: prompt 9948 tokens (9907 reused, 41 read in 0.2 s), tokenize 23 ms, 66 written in 1.0 s (66.8 tok/s), 1 tool calls, stop
+m5n serve: back to position 9948 (asked 9948), 7 snapshots kept
+m5n serve: drafts of the last reply: 58 rounds; from the conversation 7 of 13 stood, from the MTP head 0 of 0; a window of 1-4 tokens 15.8 20.9 25.3 30.0 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 12288 -> 16384 positions, 7588 expert slots (26 halves moved) in 0.9 ms
+q4e serve: prompt 11988 = 9948 reused + 2040 read in 3083 ms (661.7 tok/s), 109 generated in 1417 ms (76.9 tok/s), 99 windows, drafts 9 of 21, stop
+m5n_server: request: prompt 11988 tokens (9948 reused, 2040 read in 3.1 s), tokenize 38 ms, 109 written in 1.4 s (76.9 tok/s), 0 tool calls, stop
+m5n serve: back to position 11988 (asked 11988), 8 snapshots kept
+m5n serve: drafts of the last reply: 99 rounds; from the conversation 9 of 21 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.6 19.0 26.0 29.8 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 12029 = 11988 reused + 41 read in 196 ms (208.8 tok/s), 94 generated in 1215 ms (77.4 tok/s), 88 windows, drafts 5 of 7, stop
+m5n_server: request: prompt 12029 tokens (11988 reused, 41 read in 0.2 s), tokenize 42 ms, 94 written in 1.2 s (77.4 tok/s), 1 tool calls, stop
+m5n serve: back to position 12029 (asked 12029), 9 snapshots kept
+m5n serve: drafts of the last reply: 88 rounds; from the conversation 5 of 7 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.7 19.2 26.0 30.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14069 = 12029 reused + 2040 read in 3075 ms (663.4 tok/s), 129 generated in 1856 ms (69.5 tok/s), 120 windows, drafts 8 of 23, stop
+m5n_server: request: prompt 14069 tokens (12029 reused, 2040 read in 3.1 s), tokenize 29 ms, 129 written in 1.9 s (69.5 tok/s), 0 tool calls, stop
+m5n serve: back to position 14069 (asked 14069), 11 snapshots kept
+m5n serve: drafts of the last reply: 120 rounds; from the conversation 8 of 23 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.2 19.8 26.0 30.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14136 = 14069 reused + 67 read in 243 ms (276.0 tok/s), 79 generated in 1035 ms (76.3 tok/s), 71 windows, drafts 7 of 9, stop
+m5n_server: request: prompt 14136 tokens (14069 reused, 67 read in 0.2 s), tokenize 28 ms, 79 written in 1.0 s (76.3 tok/s), 1 tool calls, stop
+m5n serve: back to position 14136 (asked 14136), 12 snapshots kept
+m5n serve: drafts of the last reply: 71 rounds; from the conversation 7 of 9 stood, from the MTP head 0 of 0; a window of 1-4 tokens 14.1 19.7 26.0 30.7 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 16384 -> 20480 positions, 7566 expert slots (21 halves moved) in 0.8 ms
+q4e serve: prompt 16185 = 14136 reused + 2049 read in 2748 ms (745.7 tok/s), 117 generated in 1679 ms (69.7 tok/s), 105 windows, drafts 11 of 26, stop
+m5n_server: request: prompt 16185 tokens (14136 reused, 2049 read in 2.7 s), tokenize 50 ms, 117 written in 1.7 s (69.7 tok/s), 0 tool calls, stop
+m5n serve: back to position 16185 (asked 16185), 12 snapshots kept
+m5n serve: drafts of the last reply: 105 rounds; from the conversation 11 of 26 stood, from the MTP head 0 of 0; a window of 1-4 tokens 14.1 19.6 25.8 31.1 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16228 = 16185 reused + 43 read in 240 ms (179.0 tok/s), 51 generated in 612 ms (83.3 tok/s), 41 windows, drafts 9 of 12, stop
+m5n_server: request: prompt 16228 tokens (16185 reused, 43 read in 0.2 s), tokenize 32 ms, 51 written in 0.6 s (83.3 tok/s), 0 tool calls, stop
+m5n serve: back to position 16185 (asked 16227), 11 snapshots kept
+m5n serve: drafts of the last reply: 41 rounds; from the conversation 8 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.3 19.5 25.6 31.5 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16228 = 16185 reused + 43 read in 166 ms (258.9 tok/s), 51 generated in 607 ms (84.1 tok/s), 41 windows, drafts 9 of 12, stop
+m5n_server: request: prompt 16228 tokens (16185 reused, 43 read in 0.2 s), tokenize 51 ms, 51 written in 0.6 s (84.1 tok/s), 0 tool calls, stop
+m5n serve: back to position 16185 (asked 16227), 11 snapshots kept
+m5n serve: drafts of the last reply: 41 rounds; from the conversation 8 of 11 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.4 19.4 25.5 31.3 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16228 = 16185 reused + 43 read in 163 ms (264.2 tok/s), 50 generated in 575 ms (87.0 tok/s), 40 windows, drafts 9 of 11, stop
+m5n_server: request: prompt 16228 tokens (16185 reused, 43 read in 0.2 s), tokenize 51 ms, 50 written in 0.6 s (87.0 tok/s), 0 tool calls, stop
+m5n serve: back to position 16185 (asked 16227), 11 snapshots kept
+m5n serve: drafts of the last reply: 40 rounds; from the conversation 8 of 10 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.1 19.2 25.4 31.1 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16228 = 16185 reused + 43 read in 164 ms (262.1 tok/s), 79 generated in 1011 ms (78.1 tok/s), 68 windows, drafts 10 of 15, stop
+m5n_server: request: prompt 16228 tokens (16185 reused, 43 read in 0.2 s), tokenize 51 ms, 79 written in 1.0 s (78.1 tok/s), 0 tool calls, stop
+m5n serve: back to position 16185 (asked 16227), 11 snapshots kept
+m5n serve: drafts of the last reply: 68 rounds; from the conversation 9 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.8 19.3 25.2 30.9 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16228 = 16185 reused + 43 read in 163 ms (263.4 tok/s), 69 generated in 847 ms (81.5 tok/s), 58 windows, drafts 10 of 15, stop
+m5n_server: request: prompt 16228 tokens (16185 reused, 43 read in 0.2 s), tokenize 51 ms, 69 written in 0.8 s (81.5 tok/s), 0 tool calls, stop
+m5n serve: back to position 0 (asked 32), 0 snapshots kept
+m5n serve: drafts of the last reply: 58 rounds; from the conversation 9 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.5 19.1 25.1 30.8 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 20480 -> 8192 positions, 7641 expert slots (0 halves moved) in 0.5 ms
+q4e serve: prompt 5766 = 0 reused + 5766 read in 7784 ms (740.8 tok/s), 29 generated in 430 ms (67.4 tok/s), 25 windows, drafts 3 of 6, stop
+m5n_server: request: prompt 5766 tokens (0 reused, 5766 read in 7.8 s), tokenize 20 ms, 29 written in 0.4 s (67.4 tok/s), 1 tool calls, stop
+m5n serve: back to position 5766 (asked 5766), 2 snapshots kept
+m5n serve: drafts of the last reply: 25 rounds; from the conversation 3 of 6 stood, from the MTP head 0 of 0; a window of 1-4 tokens 14.3 20.1 25.1 30.8 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 8192 -> 12288 positions, 7614 expert slots (27 halves moved) in 0.9 ms
+q4e serve: prompt 7823 = 5766 reused + 2057 read in 2257 ms (911.5 tok/s), 173 generated in 2496 ms (69.3 tok/s), 162 windows, drafts 10 of 30, stop
+m5n_server: request: prompt 7823 tokens (5766 reused, 2057 read in 2.3 s), tokenize 26 ms, 173 written in 2.5 s (69.3 tok/s), 0 tool calls, stop
+m5n serve: back to position 7823 (asked 7823), 3 snapshots kept
+m5n serve: drafts of the last reply: 162 rounds; from the conversation 10 of 30 stood, from the MTP head 0 of 0; a window of 1-4 tokens 15.2 20.0 25.2 30.8 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 7864 = 7823 reused + 41 read in 216 ms (189.7 tok/s), 107 generated in 1607 ms (66.6 tok/s), 98 windows, drafts 8 of 16, stop
+m5n_server: request: prompt 7864 tokens (7823 reused, 41 read in 0.2 s), tokenize 27 ms, 107 written in 1.6 s (66.6 tok/s), 1 tool calls, stop
+m5n serve: back to position 7864 (asked 7864), 4 snapshots kept
+m5n serve: drafts of the last reply: 98 rounds; from the conversation 8 of 16 stood, from the MTP head 0 of 0; a window of 1-4 tokens 15.8 21.0 26.0 30.8 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9905 = 7864 reused + 2041 read in 3426 ms (595.8 tok/s), 113 generated in 1467 ms (77.0 tok/s), 110 windows, drafts 2 of 5, stop
+m5n_server: request: prompt 9905 tokens (7864 reused, 2041 read in 3.4 s), tokenize 14 ms, 113 written in 1.5 s (77.0 tok/s), 0 tool calls, stop
+m5n serve: back to position 9905 (asked 9905), 6 snapshots kept
+m5n serve: drafts of the last reply: 110 rounds; from the conversation 2 of 5 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.1 20.1 26.0 30.8 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 9958 = 9905 reused + 53 read in 223 ms (237.9 tok/s), 69 generated in 860 ms (80.2 tok/s), 63 windows, drafts 5 of 6, stop
+m5n_server: request: prompt 9958 tokens (9905 reused, 53 read in 0.2 s), tokenize 34 ms, 69 written in 0.9 s (80.2 tok/s), 1 tool calls, stop
+m5n serve: back to position 9958 (asked 9958), 7 snapshots kept
+m5n serve: drafts of the last reply: 63 rounds; from the conversation 5 of 6 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.2 19.9 26.0 31.0 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 12288 -> 16384 positions, 7588 expert slots (26 halves moved) in 1.1 ms
+q4e serve: prompt 11999 = 9958 reused + 2041 read in 2484 ms (821.7 tok/s), 195 generated in 2487 ms (78.4 tok/s), 177 windows, drafts 17 of 27, stop
+m5n_server: request: prompt 11999 tokens (9958 reused, 2041 read in 2.5 s), tokenize 22 ms, 195 written in 2.5 s (78.4 tok/s), 0 tool calls, stop
+m5n serve: back to position 11999 (asked 11999), 8 snapshots kept
+m5n serve: drafts of the last reply: 177 rounds; from the conversation 17 of 27 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.3 18.2 26.0 30.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 12075 = 11999 reused + 76 read in 253 ms (300.6 tok/s), 99 generated in 1214 ms (81.5 tok/s), 91 windows, drafts 7 of 10, stop
+m5n_server: request: prompt 12075 tokens (11999 reused, 76 read in 0.3 s), tokenize 23 ms, 99 written in 1.2 s (81.5 tok/s), 1 tool calls, stop
+m5n serve: back to position 12075 (asked 12075), 9 snapshots kept
+m5n serve: drafts of the last reply: 91 rounds; from the conversation 7 of 10 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.8 18.2 26.0 31.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14120 = 12075 reused + 2045 read in 2899 ms (705.4 tok/s), 95 generated in 1299 ms (73.1 tok/s), 82 windows, drafts 12 of 28, stop
+m5n_server: request: prompt 14120 tokens (12075 reused, 2045 read in 2.9 s), tokenize 49 ms, 95 written in 1.3 s (73.2 tok/s), 0 tool calls, stop
+m5n serve: back to position 14120 (asked 14120), 11 snapshots kept
+m5n serve: drafts of the last reply: 82 rounds; from the conversation 12 of 28 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.2 18.2 26.0 30.7 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 14161 = 14120 reused + 41 read in 199 ms (206.0 tok/s), 91 generated in 1160 ms (78.4 tok/s), 83 windows, drafts 7 of 10, stop
+m5n_server: request: prompt 14161 tokens (14120 reused, 41 read in 0.2 s), tokenize 45 ms, 91 written in 1.2 s (78.4 tok/s), 1 tool calls, stop
+m5n serve: back to position 14161 (asked 14161), 12 snapshots kept
+m5n serve: drafts of the last reply: 83 rounds; from the conversation 7 of 10 stood, from the MTP head 0 of 0; a window of 1-4 tokens 13.5 18.5 26.0 31.2 ms, the head 1.5 + 1.3 ms
+m5n: the context's rows 16384 -> 20480 positions, 7566 expert slots (22 halves moved) in 0.9 ms
+q4e serve: prompt 16204 = 14161 reused + 2043 read in 3569 ms (572.4 tok/s), 97 generated in 1247 ms (77.8 tok/s), 84 windows, drafts 12 of 21, stop
+m5n_server: request: prompt 16204 tokens (14161 reused, 2043 read in 3.6 s), tokenize 39 ms, 97 written in 1.2 s (77.8 tok/s), 0 tool calls, stop
+m5n serve: back to position 16204 (asked 16204), 12 snapshots kept
+m5n serve: drafts of the last reply: 84 rounds; from the conversation 12 of 21 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.6 18.3 26.0 30.6 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16247 = 16204 reused + 43 read in 231 ms (186.2 tok/s), 71 generated in 822 ms (86.4 tok/s), 60 windows, drafts 10 of 14, stop
+m5n_server: request: prompt 16247 tokens (16204 reused, 43 read in 0.2 s), tokenize 51 ms, 71 written in 0.8 s (86.4 tok/s), 0 tool calls, stop
+m5n serve: back to position 16204 (asked 16246), 11 snapshots kept
+m5n serve: drafts of the last reply: 60 rounds; from the conversation 9 of 13 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.7 17.9 26.0 30.8 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16247 = 16204 reused + 43 read in 162 ms (265.6 tok/s), 71 generated in 829 ms (85.6 tok/s), 60 windows, drafts 10 of 15, stop
+m5n_server: request: prompt 16247 tokens (16204 reused, 43 read in 0.2 s), tokenize 32 ms, 71 written in 0.8 s (85.6 tok/s), 0 tool calls, stop
+m5n serve: back to position 16204 (asked 16246), 11 snapshots kept
+m5n serve: drafts of the last reply: 60 rounds; from the conversation 9 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.8 17.7 26.0 30.4 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16247 = 16204 reused + 43 read in 157 ms (274.5 tok/s), 53 generated in 579 ms (91.5 tok/s), 42 windows, drafts 10 of 11, stop
+m5n_server: request: prompt 16247 tokens (16204 reused, 43 read in 0.2 s), tokenize 52 ms, 53 written in 0.6 s (91.5 tok/s), 0 tool calls, stop
+m5n serve: back to position 16204 (asked 16246), 11 snapshots kept
+m5n serve: drafts of the last reply: 42 rounds; from the conversation 9 of 10 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.6 17.6 26.0 30.2 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16247 = 16204 reused + 43 read in 162 ms (265.6 tok/s), 76 generated in 904 ms (84.1 tok/s), 65 windows, drafts 10 of 15, stop
+m5n_server: request: prompt 16247 tokens (16204 reused, 43 read in 0.2 s), tokenize 28 ms, 76 written in 0.9 s (84.1 tok/s), 0 tool calls, stop
+m5n serve: back to position 16204 (asked 16246), 11 snapshots kept
+m5n serve: drafts of the last reply: 65 rounds; from the conversation 9 of 14 stood, from the MTP head 0 of 0; a window of 1-4 tokens 12.9 17.7 26.0 29.9 ms, the head 1.5 + 1.3 ms
+q4e serve: prompt 16247 = 16204 reused + 43 read in 162 ms (264.9 tok/s), 54 generated in 593 ms (91.1 tok/s), 43 windows, drafts 10 of 12, stop
+m5n_server: request: prompt 16247 tokens (16204 reused, 43 read in 0.2 s), tokenize 23 ms, 54 written in 0.6 s (91.1 tok/s), 0 tool calls, stop

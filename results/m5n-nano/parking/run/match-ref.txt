@@ -1,0 +1,2 @@
+L1 134960 reused 0 read 93.94 s wall 97.7 s
+L2 135048 reused 134960 read 0.29 s wall 3.4 s

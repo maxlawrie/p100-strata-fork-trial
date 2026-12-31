@@ -1,0 +1,9 @@
+10:17:14 power limit 140.00 W 140.00 W 140.00 W 
+10:17:14 load, GPU C 46 38 42 
+10:19:01 chat, GPU C 46 40 44 
+10:19:10 bench
+10:21:08 sampled
+10:22:22 code1
+10:37:01 needle
+10:43:01 tests done, GPU C 50 66 78 
+10:44:13 serving: Up 59 seconds (health: starting) CHAIN-DONE

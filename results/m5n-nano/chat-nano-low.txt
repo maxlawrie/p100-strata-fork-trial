@@ -1,0 +1,19 @@
+=== 1 question (low effort, greedy): 4.9 s
+reasoning: I need respond to user: "What is the longest river in Austria, and which large towns does it flow through?" Should determine longest river in Austria and large towns it flows through. Should be careful: Danube is longest river in Austria? Danube length in Austria 350 km, longest river flowing through Austria. Inn? Morava? Enns? The Danube is longest river in Austria (and Europe second longest). It
+content: The **Danube** is Austria’s longest river. Within Austria, it flows through the major cities of **Linz** and **Vienna**, as well as past towns such as Melk and Krems.
+tool_calls: None
+finish: stop timings: {"prompt_n": 43, "cache_n": 0, "prompt_ms": 628.5, "prompt_per_second": 68.41686555290374, "predicted_n": 434, "predicted_ms": 4202.8, "predicted_per_second": 103.26449033977349, "draft_n": 0, "draft_n_accepted": 0}
+assistant message going back: {"role": "assistant", "content": "The **Danube** is Austria’s longest river. Within Austria, it flows through the major cities of **Linz** and **Vienna**, as well as past towns such as Melk and Krems.", "reasoning_content": "I need respond to user: \"What is the longest river in Austria, and which large towns does it flow through?\" Should determine longest river in Austria and large towns it flows through. Should be careful: Danube is longest river in Austria? Danube length in Austria 350 km, longest river flowing through Austria. Inn? Morava? Enns? The Danube is longest river in Austria (and
+=== 2 next turn (streamed): 1.8 s
+{"parts": {"reasoning_content": "I need respond to user \"How long is that river?\" Context Danube. Should respond with length. Danube total length about 2,850 km (1,770 mi), second-longest river in Europe after Volga. Within Austria about 350 km (217 mi). Should be concise. Could say \"The Danube is about 2,850 km (1,770 miles) long overall; roughly 350 km (217 miles) of it runs through Austria.\" Make sure exact numbers: Danube length 2,850 km (1,770 mi), drainage basin 801,463 km2. Some sources 2,860 km. Common 2,850 km. Austria section 350 km. Good. Respond brief.", "content": "The Danube is about **2,850 km (1,770 miles)** long overall. Roughly **350 km (217 miles)** of it flows through Austria.", "tool_calls": []}, "finish": "stop", "timings": {"prompt_n": 9, "cache_n": 476, "prompt_ms": 89.5, "prompt_per_second": 100.55865921787709, "predicted_n": 188, "predicted_ms": 1700.8, "predicted_per_second": 110.5362182502352, "draft_n": 0, "draft_n_accepted": 0}, "first": 0.10436129570007324}
+=== 3 tool call: 0.9 s
+reasoning: I should respond to user weather Graz right now. I have weather tool. I'll call.
+content: 
+tool_calls: [{'id': 'call_c0330fbc96ea44e885deaae3', 'type': 'function', 'function': {'name': 'weather', 'arguments': '{"town": "Graz"}'}}]
+finish: tool_calls timings: {"prompt_n": 103, "cache_n": 0, "prompt_ms": 559.2, "prompt_per_second": 184.19170243204576, "predicted_n": 32, "predicted_ms": 365.7, "predicted_per_second": 87.50341810226962, "draft_n": 0, "draft_n_accepted": 0}
+=== 4 after the tool's result: 0.9 s
+reasoning: I should respond briefly. Weather in Graz right now: 4°C, cloudy with light rain. Could say "It’s 4°C in Graz, with cloudy skies and light rain." No extra.
+content: It’s **4°C** in Graz right now, with **cloudy skies and light rain**.
+tool_calls: None
+finish: stop timings: {"prompt_n": 36, "cache_n": 103, "prompt_ms": 225.5, "prompt_per_second": 159.6452328159645, "predicted_n": 66, "predicted_ms": 671.2, "predicted_per_second": 98.33134684147795, "draft_n": 0, "draft_n_accepted": 0}
+[{"id": 0, "id_task": 5, "n_ctx": 262144, "is_processing": false, "n_prompt_tokens": 139, "n_prompt_tokens_processed": 36, "n_prompt_tokens_cache": 103, "n_prompt_tokens_total": 139, "next_token": [{"n_decoded": 66, "has_next_token": false}]}]

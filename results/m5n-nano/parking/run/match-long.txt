@@ -1,0 +1,10 @@
+A1 10542 reused 0 read 8.44 s wall 10.3 s
+C1 21632 reused 0 read 14.21 s wall 17.2 s
+A2 10610 reused 10542 read 0.24 s wall 3.3 s
+C2 21711 reused 21632 read 0.22 s wall 4.2 s
+L1 134960 reused 0 read 102.79 s wall 106.7 s
+L2 135048 reused 134960 read 0.31 s wall 3.5 s
+A3 10693 reused 10610 read 0.34 s wall 2.7 s
+C3 21732 reused 21711 read 0.14 s wall 5.2 s
+A4 10748 reused 10693 read 0.23 s wall 2.4 s
+C4 21749 reused 21732 read 0.13 s wall 3.7 s

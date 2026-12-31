@@ -1,0 +1,20 @@
+{
+ "L1": {
+  "think": "I need respond to user asking \"What is this text about? Two sentences.\" Should summarize huge pasted text in two sentences. Should understand content. It's a collection of docs/code for Strata local AI app: audit fixes, UI redesign, annotations, native engine integration, persona reviews. Should have concise two sentences. I should mention it's project documentation and implementation scripts for Strata, covering UI fixes, model/engine pages, onboarding, settings, serving, dark mode, native integration, plus simulated persona design reviews. Second sentence perhaps emphasizes verification and boundaries: simulated/demo data, tests/builds, real native engine integration deferred. Make sure two sentences exactly. Could say: \"This is a large collection of Strata local-AI app documentation and implementation scripts covering UI audits and fixes, model/engine/onboarding redesigns, settings and serving, dark mode, and native-engine integration. It also records tests, screenshots, and simulated persona design reviews, while clearly distinguishing demo/fixture behavior from real model execution and deferred production integration.\" That's two sentences. Good. Should have no extra.",
+  "text": "This is a collection of Strata local-AI app documentation and implementation scripts covering UI audits and fixes, model/engine/onboarding redesigns, settings, serving, dark mode, and native-engine integration. It also records tests, screenshots, and simulated persona design reviews, while distinguishing demo/fixture behavior from real model execution and deferred production integration.",
+  "prompt": 134960,
+  "written": 292,
+  "reused": 0,
+  "read_s": 93.93860000000001,
+  "wall": 97.69079494476318
+ },
+ "L2": {
+  "think": "I'll respond briefly. User asks name three functions files or terms from it and say what each is for. I'll pick from provided text. Could name formatModelName, ErrorNotice, versionFit. Explain each. Ensure accurate. formatModelName in src/lib/format.ts formats loaded model identity family quant version. ErrorNotice shared error component sanitizes Fixture prefixes, cause recovery retry role alert. versionFit in src/lib/model-versions.ts estimates memory and classifies fit fast slower too-big unknown based hardware context. Three bullets concise. No extra.",
+  "text": "- **`formatModelName()`** — `src/lib/format.ts`: formats the loaded model’s family, version, and quantization into one consistent display name.\n- **`ErrorNotice`** — `src/components/ui.tsx`: displays announced errors with a sanitized cause, recovery guidance, and an optional retry action.\n- **`versionFit()`** — `src/lib/model-versions.ts`: estimates a model version’s memory needs and classifies its fit as `fast`, `slower`, `too-big`, or `unknown`.",
+  "prompt": 135048,
+  "written": 223,
+  "reused": 134960,
+  "read_s": 0.2927,
+  "wall": 3.3621909618377686
+ }
+}
