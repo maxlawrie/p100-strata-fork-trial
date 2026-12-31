@@ -39,6 +39,18 @@ had the two-card engine the rig already serves finish first, with no engine scor
 [18 Dec](#18-dec). Write-up:
 [A copy of the model on each card](https://lawrie.co.nz/posts/p100-neo-day.html).
 
+**30 Dec: the same model on the same two cards, writing 1.6 to 1.7 times as fast.** Junk GPU Lab rewrote the writing part of
+Scream-P100's q4e engine for this card ([404 Engine](https://github.com/junkgpulab/404-engine)), and Scream-P100 took it in. Against the
+setup served since 7 Dec: fresh replies 244 tok/s against 143, stories at temperature 0.7 197 against 123, the same 14 of 21 on the hard
+coding set, and the agent benchmark in 237 s against 304. An hour's soak at 125 W gave 688 of 688 replies as expected. The rig now serves
+it: [results/scream-2837ffa/](results/scream-2837ffa/README.md). Write-up:
+[The same two cards, 1.6 times as fast](https://lawrie.co.nz/posts/p100-404-kernels.html).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/q4e-kernels-dark.svg">
+  <img src="charts/q4e-kernels-light.svg" alt="Writing speed in tokens per second, before and after. Fresh replies 143 and 244. Stories at temperature 0.7 123 and 197. Editing a Python file 267 and 421" width="720" height="380">
+</picture>
+
 ## Since the rig was built
 
 What the rig served at each step, from the first model in October to today. The cards, board and CPU are the same
@@ -68,8 +80,9 @@ gives a range the bar goes to its midpoint.
 | 12 Oct | Strata 0.1 to 0.2.1 | Flash-Next 125B IQ3_S, 256K | 3 | 32–36 | 366 |
 | 10 Nov | Strata 0.2.2, qr0n's fork | Flash-Next 125B IQ3_S, 256K | 3 | 41–45 | 366 |
 | 7 Dec | Scream-P100 `strata-split-2` | Qwen4-35B-A3B UD-Q4_K_XL, 768K | 2 | 122–130 | 1,791 |
+| 30 Dec | Scream-P100 `q4e` at `2837ffa` | The same | 2 | not run; 1.6 to 1.7 times the row above in [other tests](results/scream-2837ffa/README.md) | not run; 38.8K at 1,877 against 1,712 |
 
-The first two rows are the decode speeds reported in the first post; the others are the three 300-token stories of
+The first two rows are the decode speeds reported in the first post; those from 12 Oct to 7 Dec are the three 300-token stories of
 [`bench/bench.sh`](bench/bench.sh). The eight-task timing was first recorded on 10 Nov.
 
 ## After the switch, 8–11 Dec

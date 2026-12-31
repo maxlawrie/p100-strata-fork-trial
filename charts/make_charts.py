@@ -70,6 +70,19 @@ CHARTS = {
             ("Four sent, three slots", "64, 71, 77; the fourth waits", 177, "177", False),
         ],
     },
+    "q4e-kernels": {
+        "title": "Writing speed before and after, tokens per second",
+        "sub": "Qwen4-35B-A3B on two P100s at 140 W, 30 Dec. One run each.",
+        "ticks": [0, 100, 200, 300, 400, 500],
+        "rows": [
+            ("Fresh replies, before", "strata-split-2, served since 7 Dec", 143, "143", False),
+            ("Fresh replies, after", "q4e at 2837ffa, --lookup 4", 244, "244", True),
+            ("Stories, before", "temperature 0.7", 123, "123", False),
+            ("Stories, after", "temperature 0.7", 197, "197", True),
+            ("Editing a Python file, before", "most of the file is copied", 267, "267", False),
+            ("Editing a Python file, after", "most of the file is copied", 421, "421", True),
+        ],
+    },
 }
 
 W, LEFT, RIGHT, TOP, ROW, BAR = 720, 268, 78, 70, 46, 20

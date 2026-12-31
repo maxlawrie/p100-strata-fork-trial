@@ -11,12 +11,13 @@
 Every request has thinking on. Each one is checked: the tool call names the right tool with the right arguments,
 the answer holds this conversation's own number or code word (so a reply from another slot would show). A request
 that takes longer than 15 minutes counts as a hang and ends the run. One JSON line a request in OUT.jsonl; a
-summary at the end. Pauses when a card reaches 88 C until all are under 75 C."""
-import json, random, subprocess, sys, threading, time, urllib.request
+summary at the end. Starts no new request once a card reaches HOT_C (81) until all are under COOL_C (74)."""
+import json, os, random, subprocess, sys, threading, time, urllib.request
 
 URL, KEY, MINUTES, OUT = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
 END = time.time() + MINUTES * 60
 HANG_S = 900
+HOT_C, COOL_C = int(os.environ.get("HOT_C", "81")), int(os.environ.get("COOL_C", "74"))   # a P100 slows at 82 C and shuts down at 85
 lock, stop, hot = threading.Lock(), threading.Event(), threading.Event()
 out = open(OUT, "a")
 TOOLS = [
@@ -157,13 +158,13 @@ def heat():
         try:
             t = [int(x) for x in subprocess.check_output(
                 ["nvidia-smi", "--query-gpu=temperature.gpu", "--format=csv,noheader,nounits"]).split()]
-            if max(t) >= 88 and not hot.is_set():
+            if max(t) >= HOT_C and not hot.is_set():
                 hot.set(); log(who="heat", ok=True, pause=t)
-            elif hot.is_set() and max(t) < 75:
+            elif hot.is_set() and max(t) < COOL_C:
                 hot.clear(); log(who="heat", ok=True, resume=t)
         except Exception:
             pass
-        time.sleep(10)
+        time.sleep(3)
 
 
 th = [threading.Thread(target=big, args=("big",)), threading.Thread(target=chat, args=("chat1",)),

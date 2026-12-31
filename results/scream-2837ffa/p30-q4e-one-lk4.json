@@ -1,0 +1,51 @@
+{
+ "tokenizer": "/data/prep/tokenizer",
+ "model_name": "qwen4-35b-a3b-ud-q4_k_xl",
+ "family": "qwen4",
+ "port": 8080,
+ "gpu": "1,2",
+ "drafting": "mtp",
+ "lib_dirs": [],
+ "exe": "/opt/scream/engine-q4e/build/q4e",
+ "cwd": "/opt/scream/engine-q4e",
+ "log": "/data/logs/q4e.log",
+ "vision": {
+  "exe": "/data/strata-v0.2.9/build-vision/bin/strata-vision",
+  "mmproj": "/data/models/mmproj-F16.gguf",
+  "model": "/data/models/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+  "gpu": true,
+  "max_tokens": 1024,
+  "cuda_device": 0
+ },
+ "args": [
+  "--native",
+  "/data/models-abl/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+  "--mtp",
+  "nextn",
+  "--draft-vocab",
+  "/opt/scream/engine/data/draft_vocab_sl.bin",
+  "--max-context",
+  "786432",
+  "--spec",
+  "7",
+  "--lookup",
+  "4",
+  "--conversation-cache-mib",
+  "0",
+  "--vision"
+ ],
+ "env": {
+  "Q4E_SLOT_TIER": "auto",
+  "Q4E_KV_KEEP_TIER_MIB": "1500",
+  "Q4E_PF_CHUNK": "4096",
+  "Q4E_KV_MIN_CACHE": "20480",
+  "Q4E_PF_HCSPLIT": "1",
+  "Q4E_PF_TSKIP": "1",
+  "Q4E_PF_GDNSIDE": "2",
+  "Q4E_SELR": "2",
+  "Q4E_PF_QSA2": "1",
+  "Q4E_ON": "qhead,rec,att1,joint,gdns,leap,leapflow@1-5,mix5,moez,solo,ehw,khead,dhead,kdense,kple,i2f@2-8,routerw,ehtwo,couple",
+  "Q4E_COUPLE": "1",
+  "Q4E_DRAFT_RATE": "1"
+ }
+}

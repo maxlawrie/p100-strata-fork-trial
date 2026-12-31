@@ -1,0 +1,8 @@
+error.png    ok       3 s  The error code is **0x7F3A91C4**, and the file it names is **/etc/net/vmbr2.conf** (specifically line 14, where the parse error occurs).  These appear under the
+receipt.png  ok       3 s  The total on the receipt is **187.35**, and **7** of the 6204-2RS bearings were bought (7 × 11.50 = 80.50).
+chart.png    ok       3 s  **May** used the most power. Its bar is the tallest, rising above the 400 kWh gridline to roughly **420 kWh**.
+gauge.png    ok      21 s  The dial runs from 0 to 100 psi, with the red needle pointing halfway between the 60 and 80 marks.  **Reading: 70 psi.**
+label.png    ok       2 s  NTK-4471-0B8Q
+smudge.png   ok       6 s  The serial number line reads **SN 5830** (the brown oval/stain covers the area after the last digit, so the readable serial number is **5830**).
+shapes.png   ok       4 s  Counting red circles row by row:  - **Row 1:** 1 red circle (the second shape) - **Row 2:** 3 red circles (second, third, fifth shapes) - **Row 3:** 3 red circl
+pictures: 7 of 7

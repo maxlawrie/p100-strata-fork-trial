@@ -1,0 +1,35 @@
+18:15:21 == quick; power limit 140.00 W 140.00 W 140.00 W 
+18:15:31 new: load (local/scream-p100:q4e-2837ffa, p30-q4e-one.json), GPU C 51 44 50 
+18:17:08 new: loaded, 49.35GiB / 58GiB, cards 10681 MiB 15945 MiB 15945 MiB 
+18:17:08 new: megla, GPU C 51 44 49 
+18:18:08 new: sampled, GPU C 51 61 66 
+18:18:35 new: pics, GPU C 51 65 71 
+18:19:08 new: agent, GPU C 52 67 75 
+18:24:16 new: code, GPU C 61 72 79 
+18:27:46 new: needle, GPU C 55 62 74 
+18:32:49 new: done, failures in the server's log: 0
+18:36:01 serving: load (local/scream-p100:q35-20e8f0b, profile-abl-pictures-gpu-nodraft.json), GPU C 53 49 60 
+18:36:01 serving: DID NOT START
+18:36:01 new-lk4: load (local/scream-p100:q4e-2837ffa, p30-q4e-one-lk4.json), GPU C 52 49 60 
+18:37:34 new-lk4: loaded, 41.09GiB / 58GiB, cards 10681 MiB 15945 MiB 15945 MiB 
+18:37:34 new-lk4: edit, GPU C 52 47 57 
+18:38:09 new-lk4: sampled, GPU C 52 59 68 
+18:38:46 new-lk4: done, failures in the server's log: 0
+18:39:53 serving: Up 55 seconds (health: starting), loaded yes. DONE
+18:40:21 == serving; power limit 140.00 W 140.00 W 140.00 W 
+18:41:01 serving: load (local/scream-p100:q35-20e8f0b, profile-abl-pictures-gpu-nodraft.json), GPU C 52 50 60 
+18:41:58 serving: loaded, 33.33GiB / 58GiB, cards 10681 MiB 15897 MiB 15897 MiB 
+18:41:58 serving: megla, GPU C 52 49 59 
+18:43:19 serving: sampled, GPU C 52 65 76 
+18:45:24 serving: pics, GPU C 52 64 76 
+18:46:11 serving: agent, GPU C 53 69 79 
+18:53:16 serving: code, GPU C 52 72 79 
+18:59:12 serving: done, failures in the server's log: 0
+19:00:21 serving: Up 55 seconds (health: starting), loaded yes. DONE
+19:04:29 == soak; power limit 140.00 W 140.00 W 140.00 W 
+19:04:38 power limit 125.00 W 125.00 W 125.00 W 
+19:04:38 soak: load (local/scream-p100:q4e-2837ffa, p30-q4e-one-lk4.json), GPU C 52 46 56 
+19:06:11 soak: loaded, 40.87GiB / 58GiB, cards 10681 MiB 15945 MiB 15945 MiB 
+19:06:11 soak: soak, GPU C 52 45 54 
+20:06:44 soak: done, failures in the server's log: 0
+20:10:01 serving: Up About a minute (health: starting), loaded yes. DONE

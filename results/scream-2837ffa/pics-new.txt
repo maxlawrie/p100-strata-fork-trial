@@ -1,0 +1,8 @@
+error.png    ok       2 s  **Error code:** `0x7F3A91C4` (shown on the line `bridge: fatal, code 0x7F3A91C4`)  **File named:** `/etc/net/vmbr2.conf` (the parse error is reported at line 14
+receipt.png  ok       2 s  The total on the receipt is **187.35**, and **7** of the 6204 bearings were bought (7 × 11.50 = 80.50).
+chart.png    ok       2 s  **May** used the most power. Its bar is the only one that rises above the 400 kWh gridline, reaching roughly **420 kWh**. All other months fall below 400 kWh (J
+gauge.png    ok      14 s  The needle points to the major tick halfway between the 60 and 80 markings, i.e. the 70 mark.  **Reading: 70 psi.**
+label.png    ok       2 s  NTK-4471-0B8Q
+smudge.png   WRONG    4 s  The serial number shown on the plate is **5830** (the line reads "SN 5830"; the brown oval sits over the blank area to the right and does not conceal any furthe
+shapes.png   ok       3 s  There are **7 red circles**.  Breakdown by row: - **Row 1:** 1 red circle (the second shape) - **Row 2:** 3 red circles (second, third, and fifth shapes) - **Ro
+pictures: 6 of 7
